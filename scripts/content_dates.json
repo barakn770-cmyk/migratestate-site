@@ -72,8 +72,8 @@
     "hash": "b1a825124dcd8cfc"
   },
   "buying-property-france": {
-    "date": "2026-10-25",
-    "hash": "67b6e534fdaf1305"
+    "date": "2026-11-28",
+    "hash": "c628314eb7d2856f"
   },
   "buying-property-germany": {
     "date": "2026-10-25",
@@ -240,12 +240,12 @@
     "hash": "86d7f1bdcf3f7dcd"
   },
   "france-guides": {
-    "date": "2026-11-25",
-    "hash": "bd00099176a2f431"
+    "date": "2026-11-28",
+    "hash": "07f0cbe313959374"
   },
   "general-guides": {
-    "date": "2026-11-25",
-    "hash": "a425347158d6f813"
+    "date": "2026-11-28",
+    "hash": "926cef3600dce9a5"
   },
   "germany-guides": {
     "date": "2026-11-25",
@@ -276,8 +276,8 @@
     "hash": "38d130bc7ad84d82"
   },
   "greece-guides": {
-    "date": "2026-11-27",
-    "hash": "fd5b16689654898e"
+    "date": "2026-11-28",
+    "hash": "7664c26e0eac4a59"
   },
   "greece-vs-portugal-golden-visa": {
     "date": "2026-11-27",
@@ -422,6 +422,10 @@
   "self-directed-ira-foreign-real-estate": {
     "date": "2026-11-21",
     "hash": "73606dd587979b80"
+  },
+  "selling-property-france-us-citizen": {
+    "date": "2026-11-28",
+    "hash": "40e183af05806bc4"
   },
   "selling-property-greece-us-citizen": {
     "date": "2026-10-19",

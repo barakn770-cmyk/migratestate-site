@@ -2362,6 +2362,48 @@
         "n": "IRS — Report of Foreign Bank and Financial Accounts (FBAR), $10,000 aggregate",
         "u": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar"
       }
+    ],
+    "selling-property-france-us-citizen": [
+      {
+        "n": "DGFiP — Plus-values immobilières des non-résidents (19% and 17.2%)",
+        "u": "https://www.impots.gouv.fr/international-particulier/plus-values-immobilieres"
+      },
+      {
+        "n": "BOFIP — BOI-RFPI-PVI-20-20 (holding-period allowance, 22 and 30 years)",
+        "u": "https://bofip.impots.gouv.fr/bofip/292-PGP.html/identifiant%3DBOI-RFPI-PVI-20-20-20230718"
+      },
+      {
+        "n": "BOFIP — BOI-RFPI-PVINR-20-20 (19% rate and the social-levy exception)",
+        "u": "https://bofip.impots.gouv.fr/bofip/7508-PGP.html/identifiant%3DBOI-RFPI-PVINR-20-20-20220629"
+      },
+      {
+        "n": "BOFIP — BOI-RFPI-TPVIE-20 (surtax on gains above €50,000)",
+        "u": "https://bofip.impots.gouv.fr/bofip/8597-PGP.html/identifiant%3DBOI-RFPI-TPVIE-20-20230718"
+      },
+      {
+        "n": "DGFiP — Représentant fiscal du non-résident (page modified 27 January 2026)",
+        "u": "https://www.impots.gouv.fr/international-particulier/questions/je-vends-un-bien-immobilier-en-france-ou-je-suis-non-resident"
+      },
+      {
+        "n": "IRS — US-France income-tax convention (Articles 13, 24, and 29)",
+        "u": "https://www.irs.gov/pub/irs-trty/france.pdf"
+      }
+    ],
+    "greece-guides": [
+      {
+        "n": "Ministry of Migration — Circular 9 of 24 September 2024 (Golden Visa zones and the single-property rule)",
+        "u": "https://migration.gov.gr/wp-content/uploads/2024/10/9%CE%95%CE%B3%CE%BA%CF%8D%CE%BA%CE%BB%CE%B9%CE%BF%CF%82-Golden-24.9.2024-FINAL.pdf"
+      },
+      {
+        "n": "Ministry of Economy and Finance — Capital taxation (transfer tax of 3% under Law 5219/2025)",
+        "u": "https://minfin.gov.gr/en/tax-policy/tax-guide/capital-taxation/"
+      }
+    ],
+    "general-guides": [
+      {
+        "n": "Ministry of Migration — Circular 9 of 24 September 2024 (Golden Visa zones)",
+        "u": "https://migration.gov.gr/wp-content/uploads/2024/10/9%CE%95%CE%B3%CE%BA%CF%8D%CE%BA%CE%BB%CE%B9%CE%BF%CF%82-Golden-24.9.2024-FINAL.pdf"
+      }
     ]
   },
   "rules": [
