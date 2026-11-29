@@ -269,8 +269,16 @@
         "u": "https://investorvisa.mise.gov.it/index.php/en/"
       },
       {
-        "n": "Investor Visa for Italy — how it works",
-        "u": "https://investorvisa.mise.gov.it/index.php/en/investor-visa-how-it-works"
+        "n": "MIMIT — Investor Visa for Italy (Nulla Osta within 30 days; thresholds)",
+        "u": "https://www.mimit.gov.it/it/impresa/competitivita-e-nuove-imprese/investor-visa"
+      },
+      {
+        "n": "Gazzetta Ufficiale — art. 35 amending art. 26-bis (company or venture-capital fund at €500,000)",
+        "u": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=24G00215&art.dataPubblicazioneGazzetta=2024-12-17&art.flagTipoArticolo=0&art.idArticolo=35&art.idGruppo=9&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1"
+      },
+      {
+        "n": "eCFR — 31 CFR 1010.821 (FBAR penalties assessed on or after 17 January 2025)",
+        "u": "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1010/subpart-H/section-1010.821"
       },
       {
         "n": "Agenzia delle Entrate — Opzione per i neo residenti (art. 24-bis TUIR): €300,000 from 1 Jan 2026, €50,000 per family member",
@@ -1091,6 +1099,10 @@
         "u": "https://www.irs.gov/instructions/i706"
       },
       {
+        "n": "IRS — Instructions for Form 706-NA (September 2025): $60,000 filing threshold and $13,000 unified credit",
+        "u": "https://www.irs.gov/instructions/i706na"
+      },
+      {
         "n": "IRS — Estate tax",
         "u": "https://www.irs.gov/businesses/small-businesses-self-employed/estate-tax"
       },
@@ -1425,8 +1437,12 @@
         "u": "https://consnewyork.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/visas-to-enter-italy/elective-residency/"
       },
       {
-        "n": "Consolato Generale d'Italia a Chicago — Elective residence visa (8-day permesso rule)",
-        "u": "https://conschicago.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/visa-categories-and-requirements/elective-residence-national-long-term-visa/"
+        "n": "Ambasciata d'Italia a Washington — La rete consolare negli Stati Uniti",
+        "u": "https://ambwashingtondc.esteri.it/it/chi-siamo/la-rete-consolare/"
+      },
+      {
+        "n": "Ambasciata d'Italia a Washington — tabella diritti consolari, 1 Oct–31 Dec 2026 (national visa €116)",
+        "u": "https://ambwashingtondc.esteri.it/wp-content/uploads/2026/09/20261001-20261231-Estratto-tabella-consolare-IV-trimestre-2026_dal-01.10.2026-al-31.12.2026_POS.pdf"
       },
       {
         "n": "Agenzia delle Entrate — Circolare 20/2024 (2024 individual tax residency reform)",
@@ -1435,10 +1451,6 @@
       {
         "n": "IRS — United States-Italy Income Tax Convention",
         "u": "https://www.irs.gov/pub/irs-trty/italy.pdf"
-      },
-      {
-        "n": "IRS — Foreign Earned Income Exclusion",
-        "u": "https://www.irs.gov/individuals/international-taxpayers/foreign-earned-income-exclusion"
       },
       {
         "n": "IRS — Report of Foreign Bank and Financial Accounts (FBAR)",
@@ -2361,6 +2373,46 @@
       {
         "n": "IRS — Report of Foreign Bank and Financial Accounts (FBAR), $10,000 aggregate",
         "u": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar"
+      }
+    ],
+    "currency-exchange-buying-property-abroad": [
+      {
+        "n": "IRS — IR-2026-48, proposed regulations on the section 4475 remittance transfer tax",
+        "u": "https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-on-the-new-remittance-transfer-tax-established-under-the-one-big-beautiful-bill"
+      },
+      {
+        "n": "IRS — Notice 2025-55 (1% tax after 31 December 2025; physical-instrument limit in section 4475(c))",
+        "u": "https://www.irs.gov/pub/irs-drop/n-25-55.pdf"
+      },
+      {
+        "n": "31 USC 5324 — structuring transactions to evade a reporting requirement",
+        "u": "https://uscode.house.gov/us/usc/119-124/t31/s5324/"
+      },
+      {
+        "n": "eCFR — Treas. Reg. § 1.988-1 (debt, forwards, and the individual section 162/212 limit)",
+        "u": "https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/subject-group-ECFRc5ac1659a3792c9/section-1.988-1"
+      },
+      {
+        "n": "IRS — Report of Foreign Bank and Financial Accounts (FBAR), aggregate over $10,000",
+        "u": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar"
+      },
+      {
+        "n": "IRS — Summary of FATCA reporting for US taxpayers (Form 8938 thresholds)",
+        "u": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers"
+      }
+    ],
+    "indonesia-guides": [
+      {
+        "n": "UU Nomor 1 Tahun 2022 — BPHTB capped at 5% (art. 47) and the acquisition base (art. 46)",
+        "u": "https://peraturan.go.id/files/uu1-2022bt.pdf"
+      },
+      {
+        "n": "Direktorat Jenderal Pajak — PP 34 Tahun 2016, PPh final 2.5% on a land transfer",
+        "u": "https://pajak.go.id/id/peraturan/pajak-penghasilan-atas-penghasilan-dari-pengalihan-hak-atas-tanah-danatau-bangunan-dan"
+      },
+      {
+        "n": "PP Nomor 18 Tahun 2021 — Hak Pakai term (art. 52) and the immigration document for a foreign residence (art. 69)",
+        "u": "https://jdih.setkab.go.id/PUUdoc/176371/PP_Nomor_18_Tahun_2021.pdf"
       }
     ],
     "selling-property-france-us-citizen": [
