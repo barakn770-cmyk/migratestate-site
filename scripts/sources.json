@@ -1575,6 +1575,14 @@
       {
         "n": "Bank of Japan — reporting system under the Foreign Exchange and Foreign Trade Act",
         "u": "https://www.boj.or.jp/about/services/tame/t_seido.htm"
+      },
+      {
+        "n": "Ministry of Finance — FEFTA real-property report, within 20 days via the Bank of Japan",
+        "u": "https://www.mof.go.jp/english/policy/international_policy/real_property/index.html"
+      },
+      {
+        "n": "Ministry of Finance — FEFTA real-property FAQ (20-day deadline; post-transaction system from the 1998 amendment)",
+        "u": "https://www.mof.go.jp/english/policy/international_policy/real_property/faq.pdf"
       }
     ],
     "italy-guides": [
@@ -1737,6 +1745,10 @@
       {
         "n": "IRS — Revenue Ruling 2013-14 (Mexican land trust / fideicomiso not a foreign trust)",
         "u": "https://www.irs.gov/pub/foia/ig/wi/wi-21-0720-0808_redacted.pdf"
+      },
+      {
+        "n": "Código Fiscal de la Federación, artículo 9 — Cámara de Diputados (casa habitación and centro de intereses vitales)",
+        "u": "https://www.diputados.gob.mx/LeyesBiblio/doc/CFF.doc"
       }
     ],
     "turkey-guides": [
@@ -2449,6 +2461,24 @@
       {
         "n": "Ministry of Economy and Finance — Capital taxation (transfer tax of 3% under Law 5219/2025)",
         "u": "https://minfin.gov.gr/en/tax-policy/tax-guide/capital-taxation/"
+      }
+    ],
+    "airbnb-income-abroad-us-tax": [
+      {
+        "n": "IRS — Publication 527 (2025), Residential Rental Property (substantial services; less-than-15-day rule)",
+        "u": "https://www.irs.gov/publications/p527"
+      },
+      {
+        "n": "IRS — Publication 925 (2025), Passive Activity and At-Risk Rules (7-day average; $25,000 allowance)",
+        "u": "https://www.irs.gov/publications/p925"
+      },
+      {
+        "n": "IRS — Publication 946 (2025), How to Depreciate Property (27.5-year and 30-year residential rental periods)",
+        "u": "https://www.irs.gov/publications/p946"
+      },
+      {
+        "n": "Agencia Tributaria — Rent from Spanish real estate without a permanent establishment (19% and 24%)",
+        "u": "https://sede.agenciatributaria.gob.es/Sede/no-residentes/irnr-sin-establecimiento-permanente/cuestiones-especificas-sobre-tributacion-inmuebles/rendimientos-inmuebles-arrendados.html"
       }
     ],
     "general-guides": [

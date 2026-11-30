@@ -343,6 +343,7 @@
   },
   {
     "slug": "airbnb-income-abroad-us-tax",
+    "status": "done",
     "title": "Airbnb Income Abroad: How the IRS Taxes Your Foreign Short-Term Rental",
     "hub": "general-guides.html",
     "template": "foreign-rental-income-us-tax.html",
