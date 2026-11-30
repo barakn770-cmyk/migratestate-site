@@ -3,6 +3,10 @@
     "date": "2026-10-23",
     "hash": "ec0cff5ec5c91f55"
   },
+  "airbnb-income-abroad-us-tax": {
+    "date": "2026-11-30",
+    "hash": "c626b46ab5c64d89"
+  },
   "annual-property-taxes-abroad": {
     "date": "2026-10-23",
     "hash": "0fe86be18dfde51b"
@@ -228,8 +232,8 @@
     "hash": "99806b23ad3342c8"
   },
   "foreign-rental-income-us-tax": {
-    "date": "2026-09-18",
-    "hash": "0054092cc237f318"
+    "date": "2026-11-30",
+    "hash": "022d0052f9998f89"
   },
   "foreign-tax-credit-property-abroad": {
     "date": "2026-07-24",
@@ -248,8 +252,8 @@
     "hash": "07f0cbe313959374"
   },
   "general-guides": {
-    "date": "2026-11-29",
-    "hash": "1a611a8277f974b1"
+    "date": "2026-11-30",
+    "hash": "2603ba12d9bdc39e"
   },
   "germany-guides": {
     "date": "2026-11-25",
@@ -332,16 +336,16 @@
     "hash": "29101c925e64c8ae"
   },
   "japan-guides": {
-    "date": "2026-10-14",
-    "hash": "e61760a8e2110597"
+    "date": "2026-11-30",
+    "hash": "82d79834fee9bf64"
   },
   "malaysia-guides": {
     "date": "2026-10-14",
     "hash": "d80adf7267b26155"
   },
   "malaysia-mm2h-visa": {
-    "date": "2026-10-19",
-    "hash": "43f65e571353be5a"
+    "date": "2026-11-30",
+    "hash": "0ed41b94204a1bbc"
   },
   "malta-golden-visa": {
     "date": "2026-10-15",
@@ -352,8 +356,8 @@
     "hash": "c952212038193c49"
   },
   "mexico-guides": {
-    "date": "2026-11-01",
-    "hash": "8a60747917b310dc"
+    "date": "2026-11-30",
+    "hash": "ae257c8754b70ca7"
   },
   "mexico-temporary-resident-visa": {
     "date": "2026-10-18",
@@ -500,8 +504,8 @@
     "hash": "35d2a047ea858467"
   },
   "us-tax-foreign-property": {
-    "date": "2026-10-19",
-    "hash": "de238385c38ba0fb"
+    "date": "2026-11-30",
+    "hash": "02f0848be51fd8c2"
   },
   "us-taxes-property-mexico": {
     "date": "2026-09-21",
