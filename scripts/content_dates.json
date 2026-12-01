@@ -5,7 +5,7 @@
   },
   "airbnb-income-abroad-us-tax": {
     "date": "2026-11-30",
-    "hash": "c626b46ab5c64d89"
+    "hash": "a6e8e14641916239"
   },
   "annual-property-taxes-abroad": {
     "date": "2026-10-23",
@@ -74,6 +74,10 @@
   "buying-property-dubai": {
     "date": "2026-10-19",
     "hash": "b1a825124dcd8cfc"
+  },
+  "buying-property-ecuador": {
+    "date": "2026-12-01",
+    "hash": "cdb9b74db5196567"
   },
   "buying-property-france": {
     "date": "2026-11-28",
@@ -184,8 +188,8 @@
     "hash": "9ee32e6f009144d5"
   },
   "currency-exchange-buying-property-abroad": {
-    "date": "2026-11-29",
-    "hash": "07548a556ac29e30"
+    "date": "2026-12-01",
+    "hash": "d4abee1a7a764a98"
   },
   "cyprus-guides": {
     "date": "2026-11-21",
@@ -252,8 +256,8 @@
     "hash": "07f0cbe313959374"
   },
   "general-guides": {
-    "date": "2026-11-30",
-    "hash": "2603ba12d9bdc39e"
+    "date": "2026-12-01",
+    "hash": "42a8db8215504ab9"
   },
   "germany-guides": {
     "date": "2026-11-25",
@@ -468,8 +472,8 @@
     "hash": "73b8d97ccb89cd74"
   },
   "spain-guides": {
-    "date": "2026-11-12",
-    "hash": "9c40455e916b3614"
+    "date": "2026-12-01",
+    "hash": "b470a2ea9aad7f3f"
   },
   "spain-non-lucrative-visa": {
     "date": "2026-10-21",
@@ -488,8 +492,8 @@
     "hash": "9e4a48a6d07f870a"
   },
   "turkey-guides": {
-    "date": "2026-10-14",
-    "hash": "a0d3b478a56c5fac"
+    "date": "2026-12-01",
+    "hash": "557a06624b84561f"
   },
   "ultimate-guide-golden-visa": {
     "date": "2026-10-21",

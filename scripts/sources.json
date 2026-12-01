@@ -379,6 +379,28 @@
         "u": "https://dubailand.gov.ae/en/eservices/request-for-investor-visa/"
       }
     ],
+    "buying-property-ecuador": [
+      {
+        "n": "Código Civil (gob.ec, última reforma 2025) — arts. 15, 43, 702, 703, 1740 and 1745",
+        "u": "https://www.gob.ec/sites/default/files/regulations/2025-09/Documento_C%C3%B3digo-Civil-2025.pdf"
+      },
+      {
+        "n": "COOTAD (gob.ec, reforma 23 February 2026) — alcabala 1%, utility tax 10%, predial bands",
+        "u": "https://www.gob.ec/sites/default/files/regulations/2026-03/C%C3%93DIGO%20ORG%C3%81NICO%20DE%20ORGANIZACION%20TERRITORIAL%2C%20AUTONOM%C3%8DA%20Y%20DESCENTRALIZACI%C3%93N%20-%20COOTAD.pdf"
+      },
+      {
+        "n": "Ministerio de Relaciones Exteriores — visa de residencia temporal inversionista (100 salarios básicos)",
+        "u": "https://www.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-inversionista"
+      },
+      {
+        "n": "Ministerio del Trabajo — Acuerdo Ministerial MDT-2025-195 (salario básico 2026, USD 482)",
+        "u": "https://www.trabajo.gob.ec/wp-content/uploads/downloads/2026/01/ACUERDO-MINISTERIAL-MDT-2025-195.pdf"
+      },
+      {
+        "n": "IRS — Report of Foreign Bank and Financial Accounts (FBAR), aggregate over $10,000",
+        "u": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar"
+      }
+    ],
     "buying-property-dubai": [
       {
         "n": "Dubai Land Department — Regulation No. (3) of 2006 (freehold areas)",
@@ -1733,12 +1755,32 @@
       {
         "n": "Agência Tributária e Aduaneira — Código do IMT, artigo 17.º",
         "u": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cimt/Pages/cimt17.aspx"
+      },
+      {
+        "n": "Portal das Comunidades Portuguesas — meios de subsistência for 2026 (RMMG €920)",
+        "u": "https://vistos.mne.gov.pt/pt/vistos-nacionais/documentacao-instrutoria/meios-de-subsistencia"
       }
     ],
     "spain-guides": [
       {
         "n": "La Moncloa (Gobierno de España) — fin de la Golden Visa, en vigor 3 de abril de 2025",
         "u": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/Paginas/2025/020425-fin-golden-visa.aspx"
+      },
+      {
+        "n": "Agencia Tributaria Valenciana — ITP 9% from 1 June 2026, 11% above €1,000,000",
+        "u": "https://atv.gva.es/va/he-comprat-un-inmoble"
+      },
+      {
+        "n": "BOE — Real Decreto 806/2026, disolución de las Cortes (en vigor el 6 de octubre de 2026)",
+        "u": "https://www.boe.es/eli/es/rd/2026/10/05/806"
+      },
+      {
+        "n": "BOE — reforma del Reglamento del Congreso, artículo 207 (caducidad al disolverse la Cámara)",
+        "u": "https://www.boe.es/eli/es/reg/2025/07/22/(1)"
+      },
+      {
+        "n": "BOCG — Proposición de Ley 122/000196, impuesto complementario a no residentes en la UE",
+        "u": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-229-1.PDF"
       }
     ],
     "mexico-guides": [
@@ -1755,6 +1797,14 @@
       {
         "n": "T.B.M.M. (Turkish Grand National Assembly) — bill justification citing the USD 400,000 real-estate citizenship threshold",
         "u": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y1/T2/WebOnergeMetni/588ce2a4-859e-494b-bfda-ccdd4361e323.pdf"
+      },
+      {
+        "n": "Gelir İdaresi Başkanlığı — 2026 değer artışı istisnası 150.000 TL (332 seri no.lu tebliğ)",
+        "u": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv%2Fyardim-kaynaklar%2Fyararli-bilgiler%2Fdeger-artisi-kazanclarina-iliskin-istisna-tutari.pdf"
+      },
+      {
+        "n": "Mevzuat — Türk Vatandaşlığı Kanununun Uygulanmasına İlişkin Yönetmelik, madde 20 (400.000 ABD doları, üç yıl şerh)",
+        "u": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.2010139.pdf"
       }
     ],
     "uruguay-guides": [
@@ -2389,8 +2439,8 @@
     ],
     "currency-exchange-buying-property-abroad": [
       {
-        "n": "IRS — IR-2026-48, proposed regulations on the section 4475 remittance transfer tax",
-        "u": "https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-on-the-new-remittance-transfer-tax-established-under-the-one-big-beautiful-bill"
+        "n": "26 USC 4475 — 1% remittance tax, physical-instrument limit, and the account and card rule in subsection (d)",
+        "u": "https://uscode.house.gov/us/usc/119-149/t26/s4475/"
       },
       {
         "n": "IRS — Notice 2025-55 (1% tax after 31 December 2025; physical-instrument limit in section 4475(c))",
