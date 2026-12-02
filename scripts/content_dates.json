@@ -256,8 +256,8 @@
     "hash": "07f0cbe313959374"
   },
   "general-guides": {
-    "date": "2026-12-01",
-    "hash": "42a8db8215504ab9"
+    "date": "2026-12-02",
+    "hash": "b5ff60a1a377230e"
   },
   "germany-guides": {
     "date": "2026-11-25",
@@ -268,8 +268,8 @@
     "hash": "baea2b07f97e1fe8"
   },
   "golden-visa-index-americans": {
-    "date": "2026-10-18",
-    "hash": "0bdc238101018582"
+    "date": "2026-12-02",
+    "hash": "a191512c3f1ca8ab"
   },
   "golden-visa-vs-second-passport": {
     "date": "2026-10-19",
@@ -352,8 +352,8 @@
     "hash": "0ed41b94204a1bbc"
   },
   "malta-golden-visa": {
-    "date": "2026-10-15",
-    "hash": "9d697499368da9de"
+    "date": "2026-12-02",
+    "hash": "0ca0e5d45b7be703"
   },
   "mexico": {
     "date": "2026-11-25",
@@ -364,8 +364,8 @@
     "hash": "ae257c8754b70ca7"
   },
   "mexico-temporary-resident-visa": {
-    "date": "2026-10-18",
-    "hash": "439c881d2a87c7f5"
+    "date": "2026-12-02",
+    "hash": "136872b2b590a31f"
   },
   "mexico-vs-costa-rica-vs-panama-property": {
     "date": "2026-11-21",
@@ -479,6 +479,10 @@
     "date": "2026-10-21",
     "hash": "71061a03e8aec1ad"
   },
+  "tax-residency-183-day-rule": {
+    "date": "2026-12-02",
+    "hash": "7458f7b6bbbccefe"
+  },
   "thailand-guides": {
     "date": "2026-10-21",
     "hash": "a3d62c9274655381"
@@ -500,8 +504,8 @@
     "hash": "1a159aef126b7e90"
   },
   "uruguay-guides": {
-    "date": "2026-10-14",
-    "hash": "83029f9485dc3229"
+    "date": "2026-12-02",
+    "hash": "662196a9738f1d76"
   },
   "us-estate-tax-foreign-property": {
     "date": "2026-11-25",
