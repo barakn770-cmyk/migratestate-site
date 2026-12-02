@@ -77,8 +77,9 @@
     "selling-property-france-us-citizen",
     "currency-exchange-buying-property-abroad",
     "airbnb-income-abroad-us-tax",
-    "buying-property-ecuador"
+    "buying-property-ecuador",
+    "tax-residency-183-day-rule"
   ],
-  "lastRun": "2026-12-01",
-  "lastSlug": "buying-property-ecuador"
+  "lastRun": "2026-12-02",
+  "lastSlug": "tax-residency-183-day-rule"
 }

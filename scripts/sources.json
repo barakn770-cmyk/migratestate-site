@@ -327,6 +327,10 @@
       {
         "n": "Malta Commissioner for Revenue",
         "u": "https://cfr.gov.mt/"
+      },
+      {
+        "n": "Legislation Malta — S.L. 217.26, Malta Permanent Residence Programme Regulations (as amended by L.N. 146 of 2025)",
+        "u": "https://legislation.mt/eli/sl/217.26/eng/pdf"
       }
     ],
     "hungary-golden-visa": [
@@ -1405,8 +1409,8 @@
         "u": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf"
       },
       {
-        "n": "Embajada de México en España — Visa de residente temporal por adquisición de inmuebles",
-        "u": "https://embamex.sre.gob.mx/espana/index.php/visas/541"
+        "n": "Consulado de México en Tecún Umán — residencia temporal por ahorros o ingresos (11,460 días de UMA; 680 días de UMA), actualizado 9 de agosto de 2025",
+        "u": "https://consulmex.sre.gob.mx/tecunuman/images/stories/PDF/RTporIngresos_ahorros09082025.pdf"
       }
     ],
     "costa-rica-pensionado-visa": [
@@ -1711,8 +1715,8 @@
         "u": "https://pressroom.oecs.int/caribbean-countries-pressing-forward-with-the-implementation-of-the-memorandum-of-agreement-on-citizenship-by-investment-programmes"
       },
       {
-        "n": "Ministry of Migration and Asylum (Greece) — Golden Visa",
-        "u": "https://migration.gov.gr/en/?p=954"
+        "n": "Ministry of Migration and Asylum — Circular 9 of 24 September 2024 (Golden Visa thresholds, Law 5100/2024)",
+        "u": "https://migration.gov.gr/wp-content/uploads/2024/10/9%CE%95%CE%B3%CE%BA%CF%8D%CE%BA%CE%BB%CE%B9%CE%BF%CF%82-Golden-24.9.2024-FINAL.pdf"
       },
       {
         "n": "Investor Visa for Italy — official programme site",
@@ -1811,6 +1815,26 @@
       {
         "n": "Presidencia de la República (Uruguay) — decreto reglamentario, régimen de impatriados bajo Ley 20.446 (umbral de 12.500.000 UI desde 1/1/2026)",
         "u": "https://medios.presidencia.gub.uy/legal/2026/decretos/08/mef_442.pdf"
+      },
+      {
+        "n": "IMPO — Ley 20.446, artículo 24-BIS (régimen de impatriados)",
+        "u": "https://www.impo.com.uy/bases/leyes-originales/20446-2025/648"
+      },
+      {
+        "n": "DGI — Causales de residencia fiscal",
+        "u": "https://www.gub.uy/direccion-general-impositiva/comunicacion/publicaciones/causales-residencia-fiscal"
+      },
+      {
+        "n": "IMPO — Texto Ordenado 2023, Título 19, artículo 7 (ITP 2% / 2%)",
+        "u": "https://www.impo.com.uy/bases/todgi2023/101-2024/7_T19"
+      },
+      {
+        "n": "Dirección General de Registros — Impuesto a las Transmisiones Patrimoniales",
+        "u": "https://portal.dgr.gub.uy/normativa/normas%20de%20interes/Impuesto-Trans-Patrimoniales.html"
+      },
+      {
+        "n": "IMPO — Texto Ordenado 2023, Título 8 IRNR, artículo 18 (restantes rentas 12%)",
+        "u": "https://www.impo.com.uy/bases/todgi-2023/8-2024"
       }
     ],
     "mexico-vs-costa-rica-vs-panama-property": [
@@ -2535,6 +2559,32 @@
       {
         "n": "Ministry of Migration — Circular 9 of 24 September 2024 (Golden Visa zones)",
         "u": "https://migration.gov.gr/wp-content/uploads/2024/10/9%CE%95%CE%B3%CE%BA%CF%8D%CE%BA%CE%BB%CE%B9%CE%BF%CF%82-Golden-24.9.2024-FINAL.pdf"
+      }
+    ],
+    "tax-residency-183-day-rule": [
+      {
+        "n": "IRS — Substantial presence test",
+        "u": "https://www.irs.gov/individuals/international-taxpayers/substantial-presence-test"
+      },
+      {
+        "n": "IRS — Closer connection exception to the substantial presence test",
+        "u": "https://www.irs.gov/individuals/international-taxpayers/closer-connection-exception-to-the-substantial-presence-test"
+      },
+      {
+        "n": "IRS — Frequently asked questions about international individual tax matters",
+        "u": "https://www.irs.gov/individuals/international-taxpayers/frequently-asked-questions-about-international-individual-tax-matters"
+      },
+      {
+        "n": "US Treasury — 2016 Model Income Tax Convention, Articles 1 and 4",
+        "u": "https://home.treasury.gov/system/files/131/Treaty-US-Model-2016_1.pdf"
+      },
+      {
+        "n": "Autoridade Tributária — CIRS artigo 16.º (residência)",
+        "u": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs16.aspx"
+      },
+      {
+        "n": "Agencia Tributaria — Residencia habitual en territorio español (artículo 9 Ley IRPF)",
+        "u": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c02-irpf-cuestiones-generales/sujecion-irpf-aspectos-personales/residencia-habitual-territorio-espanol.html"
       }
     ]
   },
