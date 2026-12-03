@@ -433,16 +433,16 @@
         "u": "https://www.irs.gov/pub/irs-drop/rr-13-14.pdf"
       },
       {
-        "n": "SRE — Costos y tiempos (Art. 27 fideicomiso permit fee: $19,950 MXN, 5 business days)",
-        "u": "https://sre.gob.mx/costos-tiempos"
+        "n": "Ventanilla Única — permiso para constituir fideicomiso en zona restringida (MXN 21,650, Resolución Miscelánea Fiscal 2026)",
+        "u": "https://ventanillaunica.economia.gob.mx/procedure/360/step/544?l=es"
       },
       {
         "n": "Código Fiscal de la Ciudad de México — Art. 113 ISAI rate table (Tesorería CDMX)",
         "u": "https://transparencia.finanzas.cdmx.gob.mx/repositorio/public/upload/repositorio/Tesoreria/123/b/Criterio_9/123_XV_Impuesto_sobre_adquisicion_de_inmuebles_2024.pdf"
       },
       {
-        "n": "Registro Agrario Nacional (RAN) — trámites y consulta de dominio pleno",
-        "u": "https://www.gob.mx/ran/acciones-y-programas/tramites-y-servicios-27379"
+        "n": "Diario Oficial de la Federación, 16 June 2026 — acuerdo de simplificación SRE (permiso de fideicomiso, plazo máximo 3 días hábiles)",
+        "u": "https://dof.gob.mx/nota_detalle_popup.php?codigo=5790679"
       },
       {
         "n": "Código Fiscal de la Federación, Artículo 9 — Cámara de Diputados",
@@ -553,16 +553,16 @@
     ],
     "panama-friendly-nations-visa": [
       {
+        "n": "Servicio Nacional de Migración — requisitos de residente provisional, países específicos (September 2025 PDF)",
+        "u": "https://www.migracion.gob.pa/wp-content/uploads/2025/09/02-PAISES-ESPECIFICOS.pdf"
+      },
+      {
+        "n": "Gaceta Oficial No. 29335 — Decreto Ejecutivo No. 226 de 20 de julio de 2021",
+        "u": "https://gacetaoficial.gob.pa/storage/gacetas/2021/07/29335/GacetaNo_29335_20210721.pdf"
+      },
+      {
         "n": "Servicio Nacional de Migración (Panama) — visas",
         "u": "https://www.migracion.gob.pa/"
-      },
-      {
-        "n": "Gaceta Oficial de Panamá",
-        "u": "https://www.gacetaoficial.gob.pa/"
-      },
-      {
-        "n": "Servicio Nacional de Migración — Friendly Nations / specific-countries visa requirements (official)",
-        "u": "https://www.migracion.gob.pa/wp-content/uploads/02-PAISES-ESPECIFICOS.pdf"
       }
     ],
     "buying-property-colombia": [
@@ -1865,12 +1865,12 @@
         "u": "https://www.difccourts.ae/difc-courts-wills/services"
       },
       {
-        "n": "Deloitte Cyprus — Permanent Residence (Regulation 6(2)) requirements",
-        "u": "https://www.deloitte.com/cy/en/services/tax/perspectives/permanent-residence-in-cyprus.html"
+        "n": "Cyprus Migration Department — Immigration permits for investors, Regulation 6(2), 4th revision (posted 29 December 2025)",
+        "u": "https://www.gov.cy/mip-md/en/documents/companies-investors-permanent-residence-3/immigration-permits-for-investors/"
       },
       {
-        "n": "Cyprus Ministry of Interior — Civil Registry & Migration Department",
-        "u": "https://www.moi.gov.cy/"
+        "n": "ICP — UAE Golden Residency guide (real-estate investors, 10 years; updated 10 September 2026)",
+        "u": "https://icp.gov.ae/en/services/uae-golden-residency/"
       },
       {
         "n": "IRS — Cyprus Tax Treaty Documents (in force since 1984)",
@@ -1887,16 +1887,20 @@
         "u": "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/09/30613/GacetaNo_30613_20260916.pdf"
       },
       {
-        "n": "Servicio Nacional de Migración (Panama) — official portal",
-        "u": "https://www.migracion.gob.pa/"
+        "n": "Tribunal Electoral — Constitución vigente, artículos 20, 47 y 291",
+        "u": "https://constitucion.te.gob.pa/constitucion-vigente/"
+      },
+      {
+        "n": "Dirección General de Ingresos — impuesto de inmuebles, tarifas de patrimonio familiar y vivienda principal",
+        "u": "https://dgi.mef.gob.pa/INM/INM"
       },
       {
         "n": "Servicio Nacional de Migración — Jubilado/Pensionado permanent residence requirements (official)",
         "u": "https://www.migracion.gob.pa/wp-content/uploads/02-JUBILADO-PENSIONADO.pdf"
       },
       {
-        "n": "Servicio Nacional de Migración — Friendly Nations / specific-countries visa requirements (official)",
-        "u": "https://www.migracion.gob.pa/wp-content/uploads/02-PAISES-ESPECIFICOS.pdf"
+        "n": "Servicio Nacional de Migración — Friendly Nations / specific-countries visa requirements (September 2025 PDF)",
+        "u": "https://www.migracion.gob.pa/wp-content/uploads/2025/09/02-PAISES-ESPECIFICOS.pdf"
       }
     ],
     "healthcare-abroad-american-property-owners": [
@@ -2585,6 +2589,32 @@
       {
         "n": "Agencia Tributaria — Residencia habitual en territorio español (artículo 9 Ley IRPF)",
         "u": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c02-irpf-cuestiones-generales/sujecion-irpf-aspectos-personales/residencia-habitual-territorio-espanol.html"
+      }
+    ],
+    "spain-beckham-law-us-citizens": [
+      {
+        "n": "Agencia Tributaria — Régimen especial impatriados, artículo 93 de la Ley del IRPF",
+        "u": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/manual-tributacion-no-residentes/regimenes-opcionales/regimen-especial-impatriados.html"
+      },
+      {
+        "n": "Agencia Tributaria — Escalas del artículo 93.2.e) (24% hasta 600.000 euros y 47% desde 600.000,01)",
+        "u": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c15-calculo-impuesto-determinacion-cuotas-integras/regimen-fiscal-especial-aplicable-trabajadores.html"
+      },
+      {
+        "n": "Agencia Tributaria — Plazo del modelo 149 (artículos 116 y 119 del Reglamento del IRPF)",
+        "u": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c02-irpf-cuestiones-generales/sujecion-irpf-aspectos-personales/regimen-fiscal-especial-aplicable-trabajadores-desplazados/regimen-aplicable-trabajadores-desplazados/ejercicio-opcion-regimen-especial/plazo-ejercicio-opcion-regimen-especial.html"
+      },
+      {
+        "n": "Agencia Tributaria — Novedades del artículo 93 por la Ley 28/2022",
+        "u": "https://sede.agenciatributaria.gob.es/static_files/Sede/Tema/NO_Residentes/IRNR_rentas_sin_EP/Novedades_normativa/Art93_LIRPF-Art14_TRLIRNR_Ley_28-2022.pdf"
+      },
+      {
+        "n": "IRS — Frequently asked questions about international individual tax matters",
+        "u": "https://www.irs.gov/individuals/international-taxpayers/frequently-asked-questions-about-international-individual-tax-matters"
+      },
+      {
+        "n": "IRS — Foreign Tax Credit (Form 1116)",
+        "u": "https://www.irs.gov/individuals/international-taxpayers/foreign-tax-credit"
       }
     ]
   },

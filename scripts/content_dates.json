@@ -212,8 +212,8 @@
     "hash": "c7b945858cdf1f1b"
   },
   "dubai-vs-cyprus-property-residency": {
-    "date": "2026-10-15",
-    "hash": "afdd453bbf9ca0e3"
+    "date": "2026-12-03",
+    "hash": "8f848c5b80e53c52"
   },
   "fbar-foreign-property-owners": {
     "date": "2026-10-30",
@@ -356,8 +356,8 @@
     "hash": "0ca0e5d45b7be703"
   },
   "mexico": {
-    "date": "2026-11-25",
-    "hash": "c952212038193c49"
+    "date": "2026-12-03",
+    "hash": "bd78b1e5364bc92e"
   },
   "mexico-guides": {
     "date": "2026-11-30",
@@ -376,12 +376,12 @@
     "hash": "193b691b69aa0337"
   },
   "panama-friendly-nations-visa": {
-    "date": "2026-10-23",
-    "hash": "804f582f2fb38c74"
+    "date": "2026-12-03",
+    "hash": "5fe50ae5aae029af"
   },
   "panama-guides": {
-    "date": "2026-10-16",
-    "hash": "b094aae6e46a2298"
+    "date": "2026-12-03",
+    "hash": "e133f8b67a2c9bab"
   },
   "panama-pensionado-visa": {
     "date": "2026-09-17",
@@ -463,17 +463,21 @@
     "date": "2026-10-23",
     "hash": "e12c399d37a8ae9e"
   },
+  "spain-beckham-law-us-citizens": {
+    "date": "2026-12-03",
+    "hash": "0b372875c97be160"
+  },
   "spain-digital-nomad-visa": {
-    "date": "2026-11-21",
-    "hash": "d917a9831d979059"
+    "date": "2026-12-03",
+    "hash": "1991ba1f597a1642"
   },
   "spain-golden-visa": {
     "date": "2026-11-12",
     "hash": "73b8d97ccb89cd74"
   },
   "spain-guides": {
-    "date": "2026-12-01",
-    "hash": "b470a2ea9aad7f3f"
+    "date": "2026-12-03",
+    "hash": "48a2f1bd03f84d0c"
   },
   "spain-non-lucrative-visa": {
     "date": "2026-10-21",
