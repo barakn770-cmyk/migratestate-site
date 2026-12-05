@@ -825,23 +825,27 @@
     ],
     "buying-property-bali": [
       {
-        "n": "Kementerian ATR/BPN — land agency (Indonesia)",
-        "u": "https://www.atrbpn.go.id/"
+        "n": "Government Regulation 18 of 2021 — Hak Pakai article 52 and article 69",
+        "u": "https://peraturan.go.id/files/pp18-2021bt.pdf"
       },
       {
-        "n": "Direktorat Jenderal Imigrasi (Indonesia)",
-        "u": "https://www.imigrasi.go.id/"
+        "n": "Government Regulation 18 of 2021 — elucidation of article 69 (visa, passport, or stay permit)",
+        "u": "https://peraturan.go.id/files/pp18-2021pjl.pdf"
       },
       {
-        "n": "Direktorat Jenderal Pajak (Indonesian tax)",
-        "u": "https://pajak.go.id/"
+        "n": "Government Regulation 34 of 2016 — final income tax on land and building transfers",
+        "u": "https://www.pajak.go.id/sites/default/files/d7/info-pajak/PP%2034%20Tahun%202016.pdf"
       },
       {
-        "n": "Direktorat Jenderal Pajak — BPHTB (max 5%) and PPh Final (2.5%) on property transfers",
+        "n": "Ministry of Finance (DJPK) — regional-tax handbook stating the BPHTB cap of 5%",
+        "u": "https://djpk.kemenkeu.go.id/wp-content/uploads/2023/07/Buku-Pedum-PDRD-Kabupaten-atau-Kota.pdf"
+      },
+      {
+        "n": "Direktorat Jenderal Pajak — BPHTB and PPh Final on a property purchase",
         "u": "https://www.pajak.go.id/id/artikel/mau-beli-tanah-apa-saja-pajaknya"
       },
       {
-        "n": "Sekretariat Kabinet RI — official notice on foreign Hak Pakai home ownership (30+20+30-year structure)",
+        "n": "Sekretariat Kabinet RI — notice on foreign Hak Pakai home ownership",
         "u": "https://setkab.go.id/?p=44692"
       }
     ],
@@ -1299,6 +1303,18 @@
     ],
     "buying-property-abroad-experts": [
       {
+        "n": "La Moncloa — El 3 de abril entra en vigor el fin de las Golden Visa (2 April 2025)",
+        "u": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/paginas/2025/020425-fin-golden-visa.aspx"
+      },
+      {
+        "n": "Agenzia delle Entrate — Regime opzionale per i neo-residenti",
+        "u": "https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/opzione-per-i-neo-residenti/infogen-opzionale-neo-residenti"
+      },
+      {
+        "n": "IRS — Instructions for Form 8854 (2026), section 877A exclusion of $910,000",
+        "u": "https://www.irs.gov/instructions/i8854"
+      },
+      {
         "n": "AIMA — ARI / Golden Visa FAQ (Portugal: real estate no longer qualifies)",
         "u": "https://aima.gov.pt/pt/a-aima/perguntas-frequentes-faqs/autorizacao-de-residencia-para-investimento-ari/faq-residence-permit-for-investment-activity-ari"
       },
@@ -1441,16 +1457,16 @@
     ],
     "panama-pensionado-visa": [
       {
-        "n": "Servicio Nacional de Migración — Jubilado/Pensionado permanent residence requirements (official)",
-        "u": "https://www.migracion.gob.pa/wp-content/uploads/02-JUBILADO-PENSIONADO-1.pdf"
+        "n": "Servicio Nacional de Migración — Jubilado/Pensionado requirements, April 2026 (PRP-JP)",
+        "u": "https://www.migracion.gob.pa/wp-content/uploads/2026/04/PE2.pdf"
       },
       {
-        "n": "Consulate General of Panama — Law 6 of 16 June 1987, retiree/pensioner benefits (official text)",
-        "u": "https://www.consulatgeneraldepanamamarseille.com/pdf/benefices-retraites-pensionnes.pdf"
+        "n": "Gaceta Oficial 26314-A — Texto Único of Law 6 of 1987 (30 June 2009)",
+        "u": "https://www.gacetaoficial.gob.pa/storage/gacetas/2009/06/26314_A/18494.pdf"
       },
       {
-        "n": "Servicio Nacional de Migración (Panama) — official portal",
-        "u": "https://www.migracion.gob.pa/"
+        "n": "Gaceta Oficial 30647 — Law 562 of 2026, amending Law 6, in force six months after promulgation",
+        "u": "https://gacetaoficial.gob.pa/storage/gacetas/2026/11/30647/106224.pdf"
       },
       {
         "n": "IRS — Publication 54, Tax Guide for U.S. Citizens and Resident Aliens Abroad",
@@ -1957,16 +1973,24 @@
     ],
     "brazil-guides": [
       {
-        "n": "Receita Federal do Brasil (CPF, taxes)",
-        "u": "https://www.gov.br/receitafederal/"
-      },
-      {
         "n": "Lei nº 5.709/1971 — Presidência da República (rural land acquisition by foreigners)",
-        "u": "http://www.planalto.gov.br/ccivil_03/leis/l5709.htm"
+        "u": "https://www.planalto.gov.br/ccivil_03/leis/l5709.htm"
       },
       {
-        "n": "Lei nº 8.981/1995 art. 21, as amended by Lei 13.259/2016 — Senado Federal (capital gains brackets)",
-        "u": "https://legis.senado.leg.br/norma/602484/publicacao/15631355"
+        "n": "Lei nº 8.981/1995 art. 21, as amended by Lei 13.259/2016 — Planalto (capital-gains brackets)",
+        "u": "https://www.planalto.gov.br/ccivil_03/leis/l8981.htm"
+      },
+      {
+        "n": "Receita Federal — Alíquotas do ganho de capital",
+        "u": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/pagamento/ganhos-de-capital/aliquotas"
+      },
+      {
+        "n": "Lei nº 6.634/1979 — Câmara dos Deputados (150 km border strip)",
+        "u": "https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6634-2-maio-1979-365762-normaatualizada-pl.pdf"
+      },
+      {
+        "n": "INCRA — Perguntas e respostas sobre aquisição de terras por estrangeiros",
+        "u": "https://www.gov.br/incra/pt-br/assuntos/governanca-fundiaria/perguntasrespostas_2018.pdf/@@display-file/file"
       },
       {
         "n": "Banco Central do Brasil — Lei 14.286/2021, Marco Legal do Câmbio",
@@ -2615,6 +2639,32 @@
       {
         "n": "IRS — Foreign Tax Credit (Form 1116)",
         "u": "https://www.irs.gov/individuals/international-taxpayers/foreign-tax-credit"
+      }
+    ],
+    "selling-property-costa-rica-us-citizen": [
+      {
+        "n": "SCIJ — Ley 9635 reforming Ley 7092 (capital-gains chapter, in force 1 July 2019)",
+        "u": "http://www.pgrweb.go.cr/DOCS/NORMAS/1/VIGENTE/L/2010-2019/2015-2019/2018/156A8/127E2D.HTML"
+      },
+      {
+        "n": "Ministerio de Hacienda — Tarifas de rentas y ganancias de capital, updated 18 September 2024",
+        "u": "https://www.hacienda.go.cr/docs/TarifasRentasCapital12_6.pdf"
+      },
+      {
+        "n": "Decreto Ejecutivo 41818 — self-assessment of the 2.25% first-sale election",
+        "u": "http://www.pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_articulo.aspx?nValor1=1&nValor2=89075&nValor3=116743&nValor5=3&param1=NRA"
+      },
+      {
+        "n": "Ministerio de Hacienda, 2025 — 1.5% transfer tax, joint payment within the following month",
+        "u": "http://www.pgrweb.go.cr/DOCS/NORMAS/1/VIGENTE/S/2020-2029/2025-2029/2025/19B41/17A43E.HTML"
+      },
+      {
+        "n": "IRS — Publication 516 (main home within or outside the United States)",
+        "u": "https://www.irs.gov/pub/irs-pdf/p516.pdf"
+      },
+      {
+        "n": "IRS — United States income tax treaties A to Z",
+        "u": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z"
       }
     ]
   },

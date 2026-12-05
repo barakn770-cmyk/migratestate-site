@@ -24,20 +24,20 @@
     "hash": "04f458256be584a6"
   },
   "brazil-guides": {
-    "date": "2026-10-18",
-    "hash": "8805efc075548951"
+    "date": "2026-12-05",
+    "hash": "9608ab574f2549df"
   },
   "buying-property-abroad-experts": {
-    "date": "2026-10-19",
-    "hash": "1fc81712f0dc5849"
+    "date": "2026-12-05",
+    "hash": "8eb34f5cb9d1d816"
   },
   "buying-property-algarve": {
     "date": "2026-10-22",
     "hash": "14a4304ecc96ae1f"
   },
   "buying-property-bali": {
-    "date": "2026-10-19",
-    "hash": "0b9326262520f2d4"
+    "date": "2026-12-05",
+    "hash": "c8c10a981dea1b24"
   },
   "buying-property-belize": {
     "date": "2026-10-19",
@@ -56,8 +56,8 @@
     "hash": "445d4f1b317e261f"
   },
   "buying-property-costa-rica": {
-    "date": "2026-11-21",
-    "hash": "f9c0bb70c9e11402"
+    "date": "2026-12-05",
+    "hash": "780495f39068d2c7"
   },
   "buying-property-croatia": {
     "date": "2026-10-22",
@@ -176,8 +176,8 @@
     "hash": "a44bca37261f37a5"
   },
   "costa-rica-guides": {
-    "date": "2026-11-21",
-    "hash": "37842ff076a423ff"
+    "date": "2026-12-05",
+    "hash": "4427df2b8094f396"
   },
   "costa-rica-pensionado-visa": {
     "date": "2026-11-03",
@@ -384,8 +384,8 @@
     "hash": "e133f8b67a2c9bab"
   },
   "panama-pensionado-visa": {
-    "date": "2026-09-17",
-    "hash": "5e2ac8e3dbb46ad1"
+    "date": "2026-12-05",
+    "hash": "0093fae2ac2d85da"
   },
   "philippines-guides": {
     "date": "2026-10-19",
@@ -434,6 +434,10 @@
   "self-directed-ira-foreign-real-estate": {
     "date": "2026-11-21",
     "hash": "73606dd587979b80"
+  },
+  "selling-property-costa-rica-us-citizen": {
+    "date": "2026-12-05",
+    "hash": "69963221284d03a5"
   },
   "selling-property-france-us-citizen": {
     "date": "2026-11-28",
