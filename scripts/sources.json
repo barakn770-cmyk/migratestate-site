@@ -617,6 +617,10 @@
       {
         "n": "Belize Judiciary — Laws of Belize, Aliens Landholding (Repeal) Act, 2001",
         "u": "https://belizejudiciary.org/download/Laws-of-Belize-Update-2011/VOLUME%209A/Cap%20179%20Aliens%20Landholding%20(Repeal)%20Act.pdf"
+      },
+      {
+        "n": "Attorney General's Ministry — Stamp Duties (Amendment) Act, 2025 (section 69 only; conveyance rates not amended)",
+        "u": "https://agm.gov.bz/uploads/laws/67fe7b9cbe743_Act_No._07_of_2025_Stamp_Duties__Amendment__Act__2025.pdf"
       }
     ],
     "buying-property-uruguay": [
@@ -639,10 +643,6 @@
         "u": "https://www.gov.br/receitafederal/"
       },
       {
-        "n": "Polícia Federal — immigration",
-        "u": "https://www.gov.br/pf/"
-      },
-      {
         "n": "Lei nº 5.709/1971 — Presidência da República (rural land acquisition by foreigners)",
         "u": "http://www.planalto.gov.br/ccivil_03/leis/l5709.htm"
       },
@@ -657,6 +657,10 @@
       {
         "n": "INCRA — Cartilha sobre Aquisição e Arrendamento de Terras por Estrangeiros",
         "u": "https://www.gov.br/incra/pt-br/assuntos/governanca-fundiaria/cartilha_final.pdf"
+      },
+      {
+        "n": "Banco Central do Brasil — Copom minutes, 15–16 September 2026 (Selic target 13.75%)",
+        "u": "https://www.bcb.gov.br/en/publications/copomminutes/16092026"
       }
     ],
     "buying-property-france": [
@@ -1723,6 +1727,10 @@
       {
         "n": "IRS — Report of Foreign Bank and Financial Accounts (FBAR)",
         "u": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar"
+      },
+      {
+        "n": "Philippine Retirement Authority — Citizen's Charter 2026, 2nd edition (SRRV deposits and fees)",
+        "u": "https://www.pra.gov.ph/Uploads/CitizensCharter/2026%20-%202nd%20Edition/Philippine%20Retirement%20Authority%20CC%202026%20-%202nd%20Edition.pdf"
       }
     ],
     "golden-visa-index-americans": [
@@ -2665,6 +2673,32 @@
       {
         "n": "IRS — United States income tax treaties A to Z",
         "u": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z"
+      }
+    ],
+    "buying-property-vietnam": [
+      {
+        "n": "Công báo — Luật Nhà ở số 27/2023/QH15 (hiệu lực 1/8/2024; Điều 16–20)",
+        "u": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/10/469209-1775794482_v1_1775811756_signed.pdf"
+      },
+      {
+        "n": "Công báo — Nghị định 95/2024/NĐ-CP (30% từng khối, 10.000 người, gia hạn một lần)",
+        "u": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/7/42427/51152-1-2024907-90895-2024-nd-cp.pdf"
+      },
+      {
+        "n": "Cổng Chính phủ — Luật 109/2025/QH15, thuế chuyển nhượng bất động sản 2% (18/2/2026)",
+        "u": "https://xaydungchinhsach.chinhphu.vn/quy-dinh-thue-thu-nhap-ca-nhan-doi-voi-thu-nhap-tu-chuyen-nhuong-bat-dong-san-119260327092916426.htm"
+      },
+      {
+        "n": "Cổng Chính phủ — Nghị định 253/2026/NĐ-CP, giá tính thuế chuyển nhượng (4/7/2026)",
+        "u": "https://xaydungchinhsach.chinhphu.vn/thue-thu-nhap-ca-nhan-doi-voi-thu-nhap-tu-chuyen-nhuong-bat-dong-san-119260704103908616.htm"
+      },
+      {
+        "n": "Công báo — Nghị định 10/2022/NĐ-CP, lệ phí trước bạ nhà, đất 0,5%",
+        "u": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2022/1/36658/39573-1-2022163-16410-2022-nd-cp.pdf"
+      },
+      {
+        "n": "Ngân hàng Nhà nước — Điều 7 Nghị định 70/2014/NĐ-CP, chuyển ngoại tệ ra nước ngoài",
+        "u": "https://sbv.gov.vn/vi/w/sbv526612"
       }
     ]
   },
