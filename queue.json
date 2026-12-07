@@ -401,7 +401,8 @@
     "hub": "portugal-guides.html",
     "template": "portugal-nif.html",
     "keywords": "portugal IFICI, NHR 2.0 requirements",
-    "angle": "Eligible professions/employers, 20% rate, what replaced NHR, application deadlines, US-citizen interplay."
+    "angle": "Eligible professions/employers, 20% rate, what replaced NHR, application deadlines, US-citizen interplay.",
+    "status": "done"
   },
   {
     "slug": "buying-property-montenegro",
