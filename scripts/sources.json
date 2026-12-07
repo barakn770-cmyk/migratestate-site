@@ -225,16 +225,20 @@
     ],
     "selling-property-greece-us-citizen": [
       {
-        "n": "AADE — Independent Authority for Public Revenue",
-        "u": "https://www.aade.gr/"
+        "n": "Ministry of Economy and Finance — Income taxation (capital-gains suspension through 31 December 2027, article 13 of Law 5355/2026)",
+        "u": "https://minfin.gov.gr/en/tax-policy/tax-guide/income-taxation/"
       },
       {
-        "n": "IRS — US income tax treaties A to Z (US–Greece treaty)",
+        "n": "AADE — Circular Ο.3055/2026 of 19 November 2026 (Law 5355/2026, article 13)",
+        "u": "https://www.aade.gr/sites/default/files/2026-11/O3055_2026_pro.pdf"
+      },
+      {
+        "n": "Ministry of Economy and Finance — Capital taxation (3% transfer tax; 15% from 1 July 2027 for a non-EU/EEA tax resident)",
+        "u": "https://minfin.gov.gr/en/tax-policy/tax-guide/capital-taxation/"
+      },
+      {
+        "n": "IRS — US income tax treaties A to Z",
         "u": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z"
-      },
-      {
-        "n": "AADE (Greek Tax Authority) — Circular Α.3064/2024: Law 5162/2024 provisions, incl. Art. 90 extension of the Art. 41 capital-gains suspension",
-        "u": "https://www.aade.gr/sites/default/files/2024-12/%CE%BF3064.pdf"
       }
     ],
     "greece-vs-portugal-golden-visa": [
@@ -1223,6 +1227,14 @@
       {
         "n": "IRS — About Schedule E (Form 1040)",
         "u": "https://www.irs.gov/forms-pubs/about-schedule-e-form-1040"
+      },
+      {
+        "n": "EUR-Lex — Regulation (EU) 2024/1028, applicable from 20 May 2026",
+        "u": "https://eur-lex.europa.eu/eli/reg/2024/1028/oj/eng"
+      },
+      {
+        "n": "Ministry of Migration — Law 5100/2024 as codified with Law 5167/2024 (article 100(7A) and article 64(4))",
+        "u": "https://migration.gov.gr/wp-content/uploads/2025/03/%CE%9D%CF%8C%CE%BC%CE%BF%CF%82-5100_2024-%CE%BA%CF%89%CE%B4%CE%B9%CE%BA%CE%BF%CF%80%CE%BF%CE%B9%CE%B7%CE%BC%CE%AD%CE%BD%CE%BF%CF%82-%CE%BC%CE%B5-%CF%84%CE%BF%CE%BD-5167_2024-%CE%A6%CE%95%CE%9A-%CE%91-49_5.4.2024.pdf"
       }
     ],
     "power-of-attorney-buying-property-abroad": [
@@ -1687,16 +1699,20 @@
     ],
     "thailand-ltr-visa": [
       {
-        "n": "Board of Investment (Thailand) — LTR Visa Program",
+        "n": "Board of Investment — Announcement No. Por. 3/2568 of 4 February 2025 (LTR qualifications)",
+        "u": "https://ltr.boi.go.th/documents/Announcement_of_the_Office_of_the_Board_of_Investment_No_Por_3_2568_%28EN%29.pdf"
+      },
+      {
+        "n": "Board of Investment — LTR Visa Program",
         "u": "https://ltr.boi.go.th/"
       },
       {
-        "n": "Revenue Department (Thailand)",
-        "u": "https://www.rd.go.th/english/"
+        "n": "Revenue Department — Royal Decree No. 743 (17% withholding and the foreign-income exemption)",
+        "u": "https://www.rd.go.th/fileadmin/user%5Fupload/kormor/newlaw/dc743.pdf"
       },
       {
-        "n": "Department of Lands (Thailand)",
-        "u": "https://www.dol.go.th/"
+        "n": "Government Public Relations Department — Cabinet instruction of 18 June 2024 (study of a 75% condo ceiling, not a cut)",
+        "u": "https://thailand.prd.go.th/en/content/category/detail/id/52/iid/300660"
       },
       {
         "n": "IRS — Publication 54, US citizens and resident aliens abroad",
@@ -1949,8 +1965,8 @@
         "u": "https://dhr.go.cr/images/ley-general-de-migracion-y-extranjeria/titulo_vi.pdf"
       },
       {
-        "n": "IMSS — Seguro de Salud para la Familia (official enrollment/fee page)",
-        "u": "https://imss.gob.mx/tramites/imss02014"
+        "n": "IMSS — Procedure 9210-003-611 (Seguro de Salud para la Familia; foreign residents with a CURP)",
+        "u": "http://reposipot.imss.gob.mx/normatividad/DNMR/Procedimiento/9210-003-611.pdf"
       }
     ],
     "italian-citizenship-by-descent-2025-changes": [
@@ -2699,6 +2715,32 @@
       {
         "n": "Ngân hàng Nhà nước — Điều 7 Nghị định 70/2014/NĐ-CP, chuyển ngoại tệ ra nước ngoài",
         "u": "https://sbv.gov.vn/vi/w/sbv526612"
+      }
+    ],
+    "portugal-ifici-nhr-2": [
+      {
+        "n": "Portal das Finanças — Estatuto dos Benefícios Fiscais, artigo 58.º-A (IFICI)",
+        "u": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/bf_rep/Pages/EBF58A.aspx"
+      },
+      {
+        "n": "Autoridade Tributária — Folheto IFICI",
+        "u": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/Folhetos_informativos/Documents/incentivos_investigacao.pdf"
+      },
+      {
+        "n": "Autoridade Tributária — Ofício Circulado n.º 20276/2025",
+        "u": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_Circulado_20276_2025.pdf"
+      },
+      {
+        "n": "Diário da República — Portaria n.º 352/2024/1 (consolidated)",
+        "u": "https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2024-908906772"
+      },
+      {
+        "n": "IRS — Publication 54, Tax Guide for U.S. Citizens and Resident Aliens Abroad",
+        "u": "https://www.irs.gov/publications/p54"
+      },
+      {
+        "n": "IRS — United States income tax treaties A to Z",
+        "u": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z"
       }
     ]
   },
