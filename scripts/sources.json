@@ -7,8 +7,8 @@
         "u": "https://aima.gov.pt/pt/viver/autorizacao-de-residencia-para-investimento-art-90-o-a/portal-ari"
       },
       {
-        "n": "AIMA — ARI / Golden Visa FAQ",
-        "u": "https://aima.gov.pt/pt/a-aima/perguntas-frequentes-faqs/autorizacao-de-residencia-para-investimento-ari/faq-residence-permit-for-investment-activity-ari"
+        "n": "Decreto Regulamentar n.º 84/2007 consolidated — article 65.º-C stay periods",
+        "u": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar/2007-116373592"
       },
       {
         "n": "Lei Orgânica n.º 1/2026 (Nationality Law amendment) — Diário da República, 18 May 2026",
@@ -19,12 +19,12 @@
         "u": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2007-34509975"
       },
       {
-        "n": "Portaria n.º 307/2023, de 13 de outubro (ARI/visa fee schedule) — Diário da República",
-        "u": "https://diariodarepublica.pt/dr/detalhe/portaria/307-2023-222779383"
+        "n": "AIMA — fee table updated 26 February 2026 (Portaria 307/2023; digital and in-person ARI fees)",
+        "u": "https://aima.gov.pt/documents/tabela-de-taxas-e-demais-encargos-a-cobrar-pelos-procedimentos-administrativos.pdf"
       },
       {
-        "n": "Portal das Finanças",
-        "u": "https://www.portaldasfinancas.gov.pt/"
+        "n": "Portal das Finanças — NHR repealed from 1 January 2024",
+        "u": "https://info.portaldasfinancas.gov.pt/en/tax-information/getting-started-in-portugal/non-habitual-resident/register-as-a-non-habitual-resident/Pages/default.aspx"
       }
     ],
     "portugal-d7-visa": [
@@ -39,6 +39,18 @@
       {
         "n": "Lei n.º 23/2007 (Foreigners' Law) — consolidated text",
         "u": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2007-34509975"
+      },
+      {
+        "n": "MNE — Meios de subsistência (2026 minimum wage €920, 100/50/30)",
+        "u": "https://vistos.mne.gov.pt/pt/vistos-nacionais/documentacao-instrutoria/meios-de-subsistencia"
+      },
+      {
+        "n": "Portal das Finanças — Register as a Non-Habitual Resident (repeal from 1 January 2024)",
+        "u": "https://info.portaldasfinancas.gov.pt/en/tax-information/getting-started-in-portugal/non-habitual-resident/register-as-a-non-habitual-resident/Pages/default.aspx"
+      },
+      {
+        "n": "Lei Orgânica n.º 1/2026 — Diário da República, 18 May 2026",
+        "u": "https://files.diariodarepublica.pt/1s/2026/05/09500/0000200020.pdf"
       }
     ],
     "portugal-nif": [
@@ -1983,16 +1995,16 @@
         "u": "https://consbrisbane.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/citizenship-by-descent-iure-sanguinis-new-rules/"
       },
       {
-        "n": "Consulate General of Italy, Adelaide — Citizenship by descent: official notice on DL 36/2025 and Law 74/2025",
-        "u": "https://consadelaide.esteri.it/en/?p=5392"
+        "n": "Gazzetta Ufficiale — Law 26/2026, replacing the minors' deadline with 31 May 2029",
+        "u": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=26G00044&art.dataPubblicazioneGazzetta=2026-02-28&art.flagTipoArticolo=1&art.idArticolo=1&art.idGruppo=0&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1"
       },
       {
-        "n": "IRS — Expatriation tax (Section 877A)",
-        "u": "https://www.irs.gov/individuals/international-taxpayers/expatriation-tax"
+        "n": "Gazzetta Ufficiale — Law 199/2025 (2026 budget), article 1, paragraph 513",
+        "u": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.codiceRedazionale=25G00212&atto.dataPubblicazioneGazzetta=2025-12-30&elenco30giorni=false"
       },
       {
-        "n": "U.S. Department of State — Dual nationality",
-        "u": "https://travel.state.gov/content/travel/en/legal/travel-legal-considerations/Advice-about-Possible-Loss-of-US-Nationality-Dual-Nationality/Dual-Nationality.html"
+        "n": "Embassy of Italy, Colombo — beneficio di legge: free from 1 January 2026, deadline 31 May 2029",
+        "u": "https://ambcolombo.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/acquisto-della-cittadinanza-per-beneficio-di-legge-figli-minori-nati-allestero/"
       }
     ],
     "brazil-guides": [
@@ -2029,6 +2041,10 @@
       {
         "n": "Philippine Retirement Authority (PRA) — SRRVisa official program/fee page",
         "u": "https://pra.gov.ph/srrvisa"
+      },
+      {
+        "n": "PRA — Citizen's Charter 2026, 2nd edition (Classic deposits and the US$1,500 fee)",
+        "u": "https://www.pra.gov.ph/Uploads/CitizensCharter/2026%20-%202nd%20Edition/Philippine%20Retirement%20Authority%20CC%202026%20-%202nd%20Edition.pdf"
       }
     ],
     "is-portugal-golden-visa-worth-it": [
@@ -2740,6 +2756,32 @@
       },
       {
         "n": "IRS — United States income tax treaties A to Z",
+        "u": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z"
+      }
+    ],
+    "buying-property-montenegro": [
+      {
+        "n": "Government of Montenegro — Law on Foreigners, English text (articles 43, 56, 63 and 64)",
+        "u": "https://wapi.gov.me/download/e8ac34ee-953a-457c-944a-f9568b1aab65?version="
+      },
+      {
+        "n": "Government of Montenegro — Temporary residence for disposal of real estate",
+        "u": "https://www.gov.me/en/article/temporary-residence"
+      },
+      {
+        "n": "Revenue Administration — transfer-tax brackets in force from 1 January 2024",
+        "u": "https://www.gov.me/clanak/izmjene-i-dopune-zakona-o-porezu-na-promet-nepokretnosti-u-primjeni-od-01012024"
+      },
+      {
+        "n": "Law on Immovable Property Tax — Službeni list 25/2019, 49/2022, 152/2022",
+        "u": "https://wapi.gov.me/download/56da308e-ee81-4a63-a6bf-89ab2fd486fb?version=1.0"
+      },
+      {
+        "n": "Government of Montenegro — draft amendment of 12 December 2025 (€200,000 tax-base proof, not gazetted in this run)",
+        "u": "https://www.gov.me/dokumenta/b9a9ecb6-353d-41cf-b770-70794d5c5184"
+      },
+      {
+        "n": "IRS — United States income tax treaties A to Z (no Montenegro entry)",
         "u": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z"
       }
     ]
