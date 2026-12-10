@@ -48,8 +48,8 @@
     "hash": "efca4a697ee57330"
   },
   "buying-property-colombia": {
-    "date": "2026-10-21",
-    "hash": "124fc692eefbb9f7"
+    "date": "2026-12-10",
+    "hash": "9c42f4098b9723c5"
   },
   "buying-property-costa-del-sol": {
     "date": "2026-11-25",
@@ -100,8 +100,8 @@
     "hash": "9f0bbd174a4190ae"
   },
   "buying-property-lisbon": {
-    "date": "2026-10-21",
-    "hash": "c3bfff6922db7e8d"
+    "date": "2026-12-10",
+    "hash": "a8d17355c6b815b6"
   },
   "buying-property-los-cabos": {
     "date": "2026-11-01",
@@ -264,8 +264,8 @@
     "hash": "07f0cbe313959374"
   },
   "general-guides": {
-    "date": "2026-12-09",
-    "hash": "8b08077148c005d4"
+    "date": "2026-12-10",
+    "hash": "02d96454fcfd8a68"
   },
   "germany-guides": {
     "date": "2026-11-25",
@@ -274,6 +274,10 @@
   "get-started": {
     "date": "2026-11-12",
     "hash": "baea2b07f97e1fe8"
+  },
+  "gifting-foreign-property-us-tax": {
+    "date": "2026-12-10",
+    "hash": "4aa0dba677ac6d3f"
   },
   "golden-visa-index-americans": {
     "date": "2026-12-02",
@@ -472,8 +476,8 @@
     "hash": "4cedcaa76f331636"
   },
   "selling-property-portugal-us-citizen": {
-    "date": "2026-10-20",
-    "hash": "4bba2c45c8d32aec"
+    "date": "2026-12-10",
+    "hash": "00ac2a0ad4495f3c"
   },
   "selling-property-spain-us-citizen": {
     "date": "2026-11-03",
@@ -500,8 +504,8 @@
     "hash": "48a2f1bd03f84d0c"
   },
   "spain-non-lucrative-visa": {
-    "date": "2026-10-21",
-    "hash": "71061a03e8aec1ad"
+    "date": "2026-12-10",
+    "hash": "ca3eca13f316b117"
   },
   "tax-residency-183-day-rule": {
     "date": "2026-12-02",

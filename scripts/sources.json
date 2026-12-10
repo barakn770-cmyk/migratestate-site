@@ -95,16 +95,28 @@
     ],
     "selling-property-portugal-us-citizen": [
       {
-        "n": "Portal das Finanças — IRS (Portuguese income tax) on capital gains",
-        "u": "https://www.portaldasfinancas.gov.pt/"
+        "n": "Portal das Finanças — CIRS artigo 68.º (2026 scale, Decreto-Lei n.º 212/2026)",
+        "u": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs68.aspx"
       },
       {
-        "n": "IRS — United States income tax treaties A to Z (US–Portugal treaty)",
-        "u": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z"
+        "n": "Portal das Finanças — Sistema Fiscal Português, taxas 2026 (artigo 68.º-A solidarity)",
+        "u": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/Folhetos_informativos/Documents/SFP-Taxas-2026.pdf"
       },
       {
-        "n": "AIMA — Agency for Integration, Migration and Asylum",
-        "u": "https://aima.gov.pt/"
+        "n": "Portal das Finanças — CIRS artigo 43.º (50% of the real-property gain)",
+        "u": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs43.aspx"
+      },
+      {
+        "n": "Autoridade Tributária — Ofício Circulado n.º 20255/2023 (non-resident real-property gains from 1 January 2023)",
+        "u": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_20255_2023.pdf"
+      },
+      {
+        "n": "Portal das Finanças — CIRS consolidated PDF (artigo 10.º n.º 5 reinvestment; artigo 50.º monetary correction)",
+        "u": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/Cod_download/Documents/CIRS.pdf"
+      },
+      {
+        "n": "Portal das Finanças — Decreto-Lei n.º 212/2026, de 4 de novembro",
+        "u": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/diplomas_legislativos/Documents/decreto-lei-212-2026.pdf"
       }
     ],
     "selling-property-spain-us-citizen": [
@@ -153,16 +165,24 @@
     ],
     "spain-non-lucrative-visa": [
       {
-        "n": "Ministerio de Inclusión — Residir sin trabajar (non-lucrative residence)",
-        "u": "https://www.inclusion.gob.es/en/web/migraciones/residir-sin-trabajar"
+        "n": "BOE — Real Decreto 1155/2024, consolidated (articles 61 to 64)",
+        "u": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-24099"
       },
       {
         "n": "Ministerio de Inclusión — Renewal of non-lucrative temporary residence (Hoja 7)",
         "u": "https://www.inclusion.gob.es/en/web/migraciones/w/renovacion-de-la-autorizacion-de-residencia-temporal-no-lucrativa"
       },
       {
-        "n": "Ministerio de Asuntos Exteriores — visas (consular portal)",
-        "u": "https://www.exteriores.gob.es/"
+        "n": "Ayuntamiento de Madrid — IPREM vigente, sheet reviewed 8 January 2026",
+        "u": "https://sede.madrid.es/UnidadWeb/UGBBDD/TramitesYGestiones/TarjetaAzul/ficheros/IPREMVigente_Dic2024.pdf"
+      },
+      {
+        "n": "BOE — Ley 35/2006, artículo 66 (state savings scale) and artículo 76 (autonomous savings scale)",
+        "u": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764"
+      },
+      {
+        "n": "Ministerio de Inclusión — Residir sin trabajar (non-lucrative residence)",
+        "u": "https://www.inclusion.gob.es/en/web/migraciones/residir-sin-trabajar"
       }
     ],
     "buying-property-spain": [
@@ -587,20 +607,24 @@
     ],
     "buying-property-colombia": [
       {
-        "n": "Cancillería de Colombia — Visas",
-        "u": "https://www.cancilleria.gov.co/tramites_servicios/visa"
-      },
-      {
-        "n": "Banco de la República — foreign-investment registration",
-        "u": "https://www.banrep.gov.co/"
-      },
-      {
-        "n": "DIAN — Dirección de Impuestos y Aduanas Nacionales",
-        "u": "https://www.dian.gov.co/"
-      },
-      {
-        "n": "Cancillería de Colombia — Visa M Inversionista (real estate M-10)",
+        "n": "Cancillería de Colombia — Visa M Inversionista (real estate, 350 SMLMV)",
         "u": "https://www.cancilleria.gov.co/node/26979"
+      },
+      {
+        "n": "Presidencia — Decreto 0159 de 19 de febrero de 2026 (salario mínimo transitorio)",
+        "u": "https://dapre.presidencia.gov.co/normativa/normativa/DECRETO%20No.%200159%20DEL%2019%20DE%20FEBRERO%20DE%202026.pdf"
+      },
+      {
+        "n": "DIAN — Resolución 238 de 15 de diciembre de 2025 (UVT 2026, COP 52,374)",
+        "u": "https://normograma.dian.gov.co/dian/compilacion/docs/resolucion_dian_0238_2025.htm"
+      },
+      {
+        "n": "DIAN — Concepto 18173 de 19 de octubre de 2026 (impuesto al patrimonio, 72,000 UVT)",
+        "u": "https://normograma.dian.gov.co/dian/compilacion/docs/oficio_dian_18173_2026.htm"
+      },
+      {
+        "n": "Superintendencia Financiera — TRM diaria (COP 3,486.37 for 10 December 2026)",
+        "u": "https://www.superfinanciera.gov.co/CargaDriver/"
       }
     ],
     "buying-property-dominican-republic": [
@@ -2095,8 +2119,8 @@
         "u": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1998-34448175"
       },
       {
-        "n": "INE — Município de Lisboa, perfil estatístico (preço mediano por m²)",
-        "u": "https://www.ine.pt/documentos/municipios/1106_2025.pdf"
+        "n": "INE — Estatísticas de Preços da Habitação ao nível local, 24 April 2026 (Lisbon 2025 median €4,875/m²)",
+        "u": "https://www.ine.pt/ngt_server/attachfileu.jsp?att_display=n&att_download=y&look_parentBoui=789055201"
       },
       {
         "n": "Diário da República — Decreto-Lei n.º 268/94 (texto consolidado), regime da propriedade horizontal / fundo comum de reserva",
@@ -2105,6 +2129,10 @@
       {
         "n": "Portal das Finanças — Decreto-Lei n.º 76/2024 (regime do Alojamento Local, zonas de contenção)",
         "u": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/diplomas_legislativos/Documents/Decreto_Lei_76_2024.pdf"
+      },
+      {
+        "n": "INE — municipal price table, twelve months ended December 2025 (Lisbon €4,875/m²; Q4 2025 €5,198/m²)",
+        "u": "https://www.ine.pt/ngt_server/attachfileu.jsp?att_display=n&att_download=y&look_parentBoui=789055751"
       }
     ],
     "thailand-guides": [
@@ -2821,6 +2849,32 @@
       {
         "n": "U.S. Department of State — Apostille requirements",
         "u": "https://travel.state.gov/content/travel/en/records-and-authentications/authenticate-your-document/apostille-requirements.html"
+      }
+    ],
+    "gifting-foreign-property-us-tax": [
+      {
+        "n": "IRS — Rev. Proc. 2025-32 (2026 annual exclusion $19,000; noncitizen spouse $194,000; basic exclusion $15,000,000; section 6039F threshold $20,573)",
+        "u": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf"
+      },
+      {
+        "n": "IRS — What's new, estate and gift tax (basic exclusion $15,000,000 for 2026; annual exclusion $19,000)",
+        "u": "https://www.irs.gov/businesses/small-businesses-self-employed/whats-new-estate-and-gift-tax"
+      },
+      {
+        "n": "IRS — 2026 Instructions for Form 709, early release (filing, 40% rate, credit $5,945,800, April 15)",
+        "u": "https://www.irs.gov/pub/irs-dft/i709--dft.pdf"
+      },
+      {
+        "n": "eCFR — 26 CFR § 25.2511-3 (real property of a nonresident not a citizen is US-situs only if it is physically in the United States)",
+        "u": "https://www.ecfr.gov/current/title-26/chapter-I/subchapter-B/part-25/section-25.2511-3"
+      },
+      {
+        "n": "IRS — Gifts from a foreign person (Form 3520: more than $100,000; foreign corporation or partnership threshold $20,573 for 2026)",
+        "u": "https://www.irs.gov/businesses/gifts-from-foreign-person"
+      },
+      {
+        "n": "United States Code — 26 USC § 1015 (basis of property acquired by gift)",
+        "u": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleA-chap1-subchapO-partII-sec1015.htm"
       }
     ]
   },
