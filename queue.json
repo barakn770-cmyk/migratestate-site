@@ -428,7 +428,8 @@
     "hub": "general-guides.html",
     "template": "inheritance-tax-property-abroad.html",
     "keywords": "gift tax foreign property, gifting overseas real estate",
-    "angle": "Annual/lifetime exclusions, Form 709, receiving gifts from foreign persons (Form 3520 $100k trigger), basis carryover."
+    "angle": "Annual/lifetime exclusions, Form 709, receiving gifts from foreign persons (Form 3520 $100k trigger), basis carryover.",
+    "status": "done"
   },
   {
     "slug": "buying-property-argentina",
