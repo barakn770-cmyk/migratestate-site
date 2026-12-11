@@ -771,6 +771,10 @@
       {
         "n": "Porezna uprava — Real Estate Transfer Tax (official, 3% rate, VAT-exempt acquisitions only)",
         "u": "https://porezna-uprava.gov.hr/en/real-estate-transfer-tax-7368/7368"
+      },
+      {
+        "n": "Ministry of Justice and Public Administration — reciprocity list (USA: 42 states and DC without a residence condition)",
+        "u": "https://mpudt.gov.hr/useful-information/acquisition-of-ownership-rights-in-real-estate-by-foreign-nationals/25361"
       }
     ],
     "buying-property-turkey": [
@@ -1345,20 +1349,24 @@
     ],
     "ultimate-guide-golden-visa": [
       {
+        "n": "PGDL — Decreto Regulamentar n.º 84/2007, artigo 65.º-C (7 days in year 1; 14 days in each later two-year period)",
+        "u": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?artigo_id=940A0065C&ficha=1&nid=940&nversao=&pagina=1&so_miolo=&tabela=leis"
+      },
+      {
+        "n": "Diário da República — Lei Orgânica n.º 1/2026 (article 6 periods; article 15 count; pending procedures)",
+        "u": "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996"
+      },
+      {
+        "n": "Ministry of Migration — Circular 9 of 24 September 2024 (Greek golden-visa zones)",
+        "u": "https://migration.gov.gr/wp-content/uploads/2024/10/9%CE%95%CE%B3%CE%BA%CF%8D%CE%BA%CE%BB%CE%B9%CE%BF%CF%82-Golden-24.9.2024-FINAL.pdf"
+      },
+      {
+        "n": "Portal das Finanças — Non-Habitual Resident registration (repealed 1 January 2024)",
+        "u": "https://info.portaldasfinancas.gov.pt/en/tax-information/getting-started-in-portugal/non-habitual-resident/register-as-a-non-habitual-resident/Pages/default.aspx"
+      },
+      {
         "n": "AIMA — Portal ARI (Portugal)",
         "u": "https://aima.gov.pt/pt/viver/autorizacao-de-residencia-para-investimento-art-90-o-a/portal-ari"
-      },
-      {
-        "n": "Ministry of Migration and Asylum (Greece)",
-        "u": "https://migration.gov.gr/en/"
-      },
-      {
-        "n": "u.ae — Golden visa (UAE)",
-        "u": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa"
-      },
-      {
-        "n": "IRS — Publication 54, US citizens and resident aliens abroad",
-        "u": "https://www.irs.gov/publications/p54"
       },
       {
         "n": "Embassy of Hungary — Guest Investor Visa (official routes)",
@@ -2151,6 +2159,10 @@
       {
         "n": "Board of Investment (Thailand) — LTR Visa Program",
         "u": "https://ltr.boi.go.th/"
+      },
+      {
+        "n": "Government Public Relations Department — foreign condominium ownership and transfer fees (49% of floor area; 2% transfer fee; 3.3% specific business tax; 0.5% stamp duty)",
+        "u": "https://www.prd.go.th/issue-focus-detail/010_014"
       }
     ],
     "buying-property-algarve": [
@@ -2159,8 +2171,8 @@
         "u": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2026-1124493227"
       },
       {
-        "n": "INE — Estatísticas de preços da habitação ao nível local (regional median, Algarve)",
-        "u": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770298635&DESTAQUESmodo=2&xlang=pt"
+        "n": "INE — Estatísticas de preços da habitação ao nível local, 24 April 2026 (Algarve 2025 median €3,139/m²; national €2,076/m²)",
+        "u": "https://www.ine.pt/ngt_server/attachfileu.jsp?att_display=n&att_download=y&look_parentBoui=789055201"
       },
       {
         "n": "Diário da República — Decreto-Lei n.º 39/2008 (regime jurídico dos empreendimentos turísticos, artigo 45.º)",
@@ -2875,6 +2887,32 @@
       {
         "n": "United States Code — 26 USC § 1015 (basis of property acquired by gift)",
         "u": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleA-chap1-subchapO-partII-sec1015.htm"
+      }
+    ],
+    "buying-property-argentina": [
+      {
+        "n": "InfoLEG — Ley 26.737, régimen de tierras rurales (15%, 30% of that allowance, 1,000 hectares in the core zone)",
+        "u": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/190000-194999/192150/norma.htm"
+      },
+      {
+        "n": "InfoLEG — Código Civil y Comercial, Ley 26.994 (articles 765, 1017 and 1892)",
+        "u": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/235000-239999/235975/norma.htm"
+      },
+      {
+        "n": "Boletín Oficial — Decreto 406/2026 (exemption from 1 January 2026 for human persons and undivided estates)",
+        "u": "https://www.boletinoficial.gob.ar/detalleAviso/primera/342624/20260601"
+      },
+      {
+        "n": "Argentina.gob.ar — derogation of the real-estate transfer tax, Law 27.743 article 67 (8 July 2024)",
+        "u": "https://www.argentina.gob.ar/noticias/derogacion-del-iti"
+      },
+      {
+        "n": "Argentina.gob.ar — certificado de habilitación for rural land (one per thousand of the deed)",
+        "u": "https://www.argentina.gob.ar/servicio/certificado-de-habilitacion-para-la-adquisicion-de-tierras"
+      },
+      {
+        "n": "InfoLEG — vigencia de 60 días del certificado de habilitación de tierras rurales",
+        "u": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/210000-214999/212008/norma.htm"
       }
     ]
   },
