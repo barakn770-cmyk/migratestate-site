@@ -1,7 +1,7 @@
 {
   "1031-exchange-foreign-property": {
-    "date": "2026-10-23",
-    "hash": "ec0cff5ec5c91f55"
+    "date": "2026-12-12",
+    "hash": "ba6f1b5e289e0326"
   },
   "airbnb-income-abroad-us-tax": {
     "date": "2026-11-30",
@@ -36,8 +36,8 @@
     "hash": "cbf565961e897f93"
   },
   "buying-property-argentina": {
-    "date": "2026-12-11",
-    "hash": "166c4fff22cf6db5"
+    "date": "2026-12-12",
+    "hash": "093e238893062ae2"
   },
   "buying-property-bali": {
     "date": "2026-12-05",
@@ -68,12 +68,12 @@
     "hash": "5c22c87c8e4a2d43"
   },
   "buying-property-cyprus": {
-    "date": "2026-10-22",
-    "hash": "2160fd4063e3e419"
+    "date": "2026-12-12",
+    "hash": "eed4dcf28e3058e2"
   },
   "buying-property-dominican-republic": {
-    "date": "2026-10-22",
-    "hash": "90dde4b6f929983e"
+    "date": "2026-12-12",
+    "hash": "c294d78d804ec6b4"
   },
   "buying-property-dubai": {
     "date": "2026-10-19",
@@ -227,6 +227,10 @@
     "date": "2026-12-03",
     "hash": "8f848c5b80e53c52"
   },
+  "due-diligence-checklist-buying-abroad": {
+    "date": "2026-12-12",
+    "hash": "7fbdc512af0e6f67"
+  },
   "fbar-foreign-property-owners": {
     "date": "2026-10-30",
     "hash": "c30222ca1194e2b2"
@@ -268,8 +272,8 @@
     "hash": "07f0cbe313959374"
   },
   "general-guides": {
-    "date": "2026-12-11",
-    "hash": "e8c2b98c431d1eb4"
+    "date": "2026-12-12",
+    "hash": "39cf57672d72d4ed"
   },
   "germany-guides": {
     "date": "2026-11-25",

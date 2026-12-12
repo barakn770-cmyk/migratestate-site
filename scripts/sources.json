@@ -399,6 +399,10 @@
       {
         "n": "Department of Lands and Surveys (Cyprus)",
         "u": "https://portal.dls.moi.gov.cy/"
+      },
+      {
+        "n": "Migration Department (Cyprus) — Immigration Permits for Investors, 4th revision (2 May 2023)",
+        "u": "https://www.gov.cy/mip-md/en/documents/companies-investors-permanent-residence-3/immigration-permits-for-investors/"
       }
     ],
     "dubai-golden-visa": [
@@ -629,16 +633,24 @@
     ],
     "buying-property-dominican-republic": [
       {
-        "n": "DGII — Dirección General de Impuestos Internos",
-        "u": "https://dgii.gov.do/"
-      },
-      {
-        "n": "Dirección General de Migración (Dominican Republic)",
-        "u": "https://www.migracion.gob.do/"
-      },
-      {
         "n": "DGII (hosting) — Ley No. 1683 sobre Naturalización, Art. 1 (six-month track for property owners)",
         "u": "https://dgii.gov.do/legislacion/leyesTributarias/Documents/Otras%20Leyes%20de%20Inter%C3%A9s/1683.pdf"
+      },
+      {
+        "n": "DGII — Impuesto al Patrimonio Inmobiliario, 1% above RD$10,695,494",
+        "u": "https://dgii.gov.do/cicloContribuyente/obligacionesTributarias/principalesImpuestos/Paginas/impuestoPatrimonioInmobiliario.aspx"
+      },
+      {
+        "n": "DGII — Resolución DDG-AR1-2026-00001, 2026 IPI exempt amount",
+        "u": "https://dgii.gov.do/legislacion/resoluciones/Documents/DDG-%20AR1-2026-00001.pdf"
+      },
+      {
+        "n": "DGII — implementation calendar for Ley núm. 30-26 of 18 June 2026",
+        "u": "https://dgii.gov.do/publicacionesOficiales/avisosInformativos/Documents/2026/10-26.pdf"
+      },
+      {
+        "n": "Banco Central — selling rate RD$62.2909 per US dollar on 11 December 2026",
+        "u": "https://www.bancentral.gov.do/SectorExterno/HistoricoTasas"
       }
     ],
     "buying-property-belize": [
@@ -1115,6 +1127,14 @@
       {
         "n": "26 U.S.C. § 1031(h) — foreign real property not like-kind to US real property",
         "u": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title26-section1031&num=0&edition=prelim"
+      },
+      {
+        "n": "IRS — 2026 Instructions for Form 8824 (45 days; earlier of 180 days or the return due date)",
+        "u": "https://www.irs.gov/instructions/i8824"
+      },
+      {
+        "n": "IRS — Publication 514, foreign tax credit carryback of 1 year and carryover of 10 years",
+        "u": "https://www.irs.gov/publications/p514"
       }
     ],
     "foreign-mortgage-currency-gain-tax": [
@@ -1235,6 +1255,18 @@
       {
         "n": "IRS — Publication 527, Residential Rental Property",
         "u": "https://www.irs.gov/publications/p527"
+      },
+      {
+        "n": "IRS — correction to the 2026 Form 1040-ES, SALT limit $40,400",
+        "u": "https://www.irs.gov/forms-pubs/correction-to-state-and-local-income-tax-deduction-amount-in-the-2026-form-1040-es"
+      },
+      {
+        "n": "IRS — Publication 514 (2025), foreign real property taxes are not creditable income taxes",
+        "u": "https://www.irs.gov/publications/p514"
+      },
+      {
+        "n": "IRS — 2026 draft Instructions for Schedule A, foreign real property taxes excluded (8 December 2026)",
+        "u": "https://www.irs.gov/pub/irs-dft/i1040sca--dft.pdf"
       }
     ],
     "closing-costs-property-abroad": [
@@ -2913,6 +2945,28 @@
       {
         "n": "InfoLEG — vigencia de 60 días del certificado de habilitación de tierras rurales",
         "u": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/210000-214999/212008/norma.htm"
+      }
+    ],
+    "due-diligence-checklist-buying-abroad": [
+      {
+        "n": "Ministerio de Justicia — Registro de la Propiedad (nota simple, certification, tracto sucesivo, 15 days, four-year annotations)",
+        "u": "https://www.mjusticia.gob.es/ciudadania/registros/propiedad-mercantiles/registro-propiedad"
+      },
+      {
+        "n": "gov.pt — certidão permanente do registo predial (Instituto dos Registos e do Notariado, updated 19 October 2026)",
+        "u": "https://www.gov.pt/servicos/pedir-uma-certidao-permanente-do-registo-predial"
+      },
+      {
+        "n": "IRS — Publication 551, Basis of Assets (revised December 2025)",
+        "u": "https://www.irs.gov/publications/p551"
+      },
+      {
+        "n": "IRS — Publication 523 (2025), Selling Your Home (basis records kept three years after the sale-year return)",
+        "u": "https://www.irs.gov/publications/p523"
+      },
+      {
+        "n": "Migration Department (Cyprus) — Search Certificate of Immovable Property when the contract or title is more than a year old",
+        "u": "https://www.gov.cy/mip-md/en/documents/companies-investors-permanent-residence-3/immigration-permits-for-investors/"
       }
     ]
   },
