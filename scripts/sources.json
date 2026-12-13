@@ -1355,28 +1355,28 @@
     ],
     "best-golden-visa-for-americans": [
       {
-        "n": "AIMA — Portal ARI (Portugal)",
-        "u": "https://aima.gov.pt/pt/viver/autorizacao-de-residencia-para-investimento-art-90-o-a/portal-ari"
+        "n": "PGDL — Decreto Regulamentar n.º 84/2007, artigo 65.º-C (7 days in year 1; 14 days in each later two-year period)",
+        "u": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?artigo_id=940A0065C&ficha=1&nid=940&nversao=&pagina=1&so_miolo=&tabela=leis"
       },
       {
-        "n": "Agenzia delle Entrate — opzione per i neo residenti (€200,000 / €300,000)",
+        "n": "Ministry of Migration — Circular 9 of 24 September 2024 (Greek golden-visa zones)",
+        "u": "https://migration.gov.gr/wp-content/uploads/2024/10/9%CE%95%CE%B3%CE%BA%CF%8D%CE%BA%CE%BB%CE%B9%CE%BF%CF%82-Golden-24.9.2024-FINAL.pdf"
+      },
+      {
+        "n": "Migration Department (Cyprus) — Immigration permits for investors, 4th revision, in force 2 May 2023",
+        "u": "https://www.gov.cy/mip-md/en/documents/companies-investors-permanent-residence-3/immigration-permits-for-investors/"
+      },
+      {
+        "n": "Agenzia delle Entrate — opzione per i neo residenti (€200,000 / €300,000; family €50,000 from 1 January 2026)",
         "u": "https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/opzione-per-i-neo-residenti/infogen-opzionale-neo-residenti"
-      },
-      {
-        "n": "Investor Visa for Italy — official programme site",
-        "u": "https://investorvisa.mise.gov.it/index.php/en/"
-      },
-      {
-        "n": "Residency Malta Agency — MPRP legal framework",
-        "u": "https://residencymalta.gov.mt/legal-framework-mprp-2/"
       },
       {
         "n": "Ministerio de Inclusión — inversores (Golden Visa closed to new applicants, 3 April 2025)",
         "u": "https://www.inclusion.gob.es/web/unidadgrandesempresas/inversores"
       },
       {
-        "n": "IRS — Publication 54, US citizens and resident aliens abroad",
-        "u": "https://www.irs.gov/publications/p54"
+        "n": "AIMA — Portal ARI (Portugal)",
+        "u": "https://aima.gov.pt/pt/viver/autorizacao-de-residencia-para-investimento-art-90-o-a/portal-ari"
       }
     ],
     "ultimate-guide-golden-visa": [
@@ -1433,8 +1433,20 @@
     ],
     "best-countries-buy-property-abroad": [
       {
-        "n": "U.S. Department of State — country information pages",
-        "u": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages.html"
+        "n": "Ministry of Economy and Finance (Greece) — Capital taxation (3% transfer tax; 15% from 1 July 2027)",
+        "u": "https://minfin.gov.gr/en/tax-policy/tax-guide/capital-taxation/"
+      },
+      {
+        "n": "Ministry of Migration — Circular 9 of 24 September 2024 (Greek golden-visa zones)",
+        "u": "https://migration.gov.gr/wp-content/uploads/2024/10/9%CE%95%CE%B3%CE%BA%CF%8D%CE%BA%CE%BB%CE%B9%CE%BF%CF%82-Golden-24.9.2024-FINAL.pdf"
+      },
+      {
+        "n": "ICP — Golden Residency guide (real estate, 10 years, AED 2,000,000; updated 10 September 2026)",
+        "u": "https://icp.gov.ae/en/services/uae-golden-residency/"
+      },
+      {
+        "n": "u.ae — Golden visa (real estate printed as 5 years; public investments 10 years; updated 28 July 2026)",
+        "u": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa"
       },
       {
         "n": "IRS — Publication 54, US citizens and resident aliens abroad",
@@ -2245,8 +2257,8 @@
         "u": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/diplomas_legislativos/Documents/Decreto_Lei_76_2024.pdf"
       },
       {
-        "n": "Autoridade Tributária — Informação Vinculativa PIV 29225 (verba 2.27 Lista I CIVA: 6% VAT on residential renovation works)",
-        "u": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/informacoes_vinculativas/despesa/civa/Documents/PIV_29225.pdf"
+        "n": "Autoridade Tributária — CIMT artigo 17.º n.º 10 (7,5% for a non-resident's residential purchase; Decreto-Lei n.º 97/2026)",
+        "u": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cimt/Pages/cimt17.aspx"
       }
     ],
     "buying-property-puerto-vallarta": [
@@ -2967,6 +2979,50 @@
       {
         "n": "Migration Department (Cyprus) — Search Certificate of Immovable Property when the contract or title is more than a year old",
         "u": "https://www.gov.cy/mip-md/en/documents/companies-investors-permanent-residence-3/immigration-permits-for-investors/"
+      }
+    ],
+    "belize-guides": [
+      {
+        "n": "Belize Tourism Board — Qualified Retired Persons program (age 40, US$2,000 a month or US$24,000 a year, 30 consecutive days, annual card)",
+        "u": "https://www.belizetourismboard.org/programs-events/retirement-program/"
+      },
+      {
+        "n": "IRS — Report of Foreign Bank and Financial Accounts (FBAR), $10,000 aggregate",
+        "u": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar"
+      },
+      {
+        "n": "IRS — United States income tax treaties A to Z (no Belize entry; reviewed 3 January 2026)",
+        "u": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z"
+      },
+      {
+        "n": "Attorney General's Ministry — Stamp Duties (Amendment) Act, 2025 (amends section 69 only; does not restate conveyance rates)",
+        "u": "https://agm.gov.bz/uploads/laws/67fe7b9cbe743_Act_No._07_of_2025_Stamp_Duties__Amendment__Act__2025.pdf"
+      }
+    ],
+    "selling-property-dubai-us-citizen": [
+      {
+        "n": "Dubai Land Department — Property Sale Registration (seller 2%, buyer 2%, and the unassigned fixed fees)",
+        "u": "https://dubailand.gov.ae/en/eservices/property-sale-registration"
+      },
+      {
+        "n": "Federal Tax Authority — Real Estate Investment for Natural Persons (corporate-tax exclusion; Cabinet Decision No. 49 of 2023)",
+        "u": "https://tax.gov.ae/Datafolder/Files/Pdf/2024/Real-Estate-Investment-for-natural-persons-22-10-2024.pdf"
+      },
+      {
+        "n": "IRS — Topic no. 409, Capital gains and losses (reviewed 9 November 2026; 2025 rate thresholds)",
+        "u": "https://www.irs.gov/taxtopics/tc409"
+      },
+      {
+        "n": "IRS — Topic no. 701, Sale of your home ($250,000 / $500,000; reviewed 9 November 2026)",
+        "u": "https://www.irs.gov/taxtopics/tc701"
+      },
+      {
+        "n": "ICP — Golden Residency guide (real estate at AED 2,000,000; 10 years; updated 10 September 2026)",
+        "u": "https://icp.gov.ae/en/services/uae-golden-residency/"
+      },
+      {
+        "n": "IRS — Report of Foreign Bank and Financial Accounts (FBAR)",
+        "u": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar"
       }
     ]
   },
