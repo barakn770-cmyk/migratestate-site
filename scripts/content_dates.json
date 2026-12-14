@@ -56,8 +56,8 @@
     "hash": "9c42f4098b9723c5"
   },
   "buying-property-costa-del-sol": {
-    "date": "2026-11-25",
-    "hash": "445d4f1b317e261f"
+    "date": "2026-12-14",
+    "hash": "666ada3b899ea0b6"
   },
   "buying-property-costa-rica": {
     "date": "2026-12-05",
@@ -76,8 +76,8 @@
     "hash": "c294d78d804ec6b4"
   },
   "buying-property-dubai": {
-    "date": "2026-10-19",
-    "hash": "b1a825124dcd8cfc"
+    "date": "2026-12-14",
+    "hash": "635d1b0595b33d35"
   },
   "buying-property-ecuador": {
     "date": "2026-12-01",
@@ -544,8 +544,12 @@
     "hash": "49b215bb5b979a68"
   },
   "uruguay-guides": {
-    "date": "2026-12-02",
-    "hash": "662196a9738f1d76"
+    "date": "2026-12-14",
+    "hash": "822d3e6a3409665a"
+  },
+  "uruguay-residency-us-citizens": {
+    "date": "2026-12-14",
+    "hash": "3cb34f15db1954fc"
   },
   "us-estate-tax-foreign-property": {
     "date": "2026-11-25",
