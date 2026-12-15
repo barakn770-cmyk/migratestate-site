@@ -239,20 +239,28 @@
     ],
     "buying-property-greece": [
       {
-        "n": "Ministry of Finance — capital taxation guide (3% transfer tax under Law 5219/2025)",
+        "n": "Ministry of Finance — capital taxation (3% of taxable value; 15% on a dwelling for a non-EU/EEA tax resident from 1 July 2027; Law 5219/2025)",
         "u": "https://minfin.gov.gr/en/tax-policy/tax-guide/capital-taxation/"
       },
       {
-        "n": "Υπουργείο Οικονομικών — φορολογία κεφαλαίου (same guide, Greek)",
-        "u": "https://minfin.gov.gr/forologiki-politiki/forologikos-odigos/forologia-kefalaiou/"
+        "n": "Ministry of Finance — VAT guide (24% on a new building; suspension until 31 December 2027 on a builder's request)",
+        "u": "https://minfin.gov.gr/en/tax-policy/tax-guide/value-added-tax-vat/"
       },
       {
-        "n": "AADE — Law 5246/2025, FEK A 198/2025 extract (new-build VAT suspension extended for 2026)",
-        "u": "https://www.aade.gr/sites/default/files/2025-11/ΑΠΟΣΠΑΣΜΑ%20ΦΕΚ%20Α%20198_2025%20Ν%205246_2025.pdf"
+        "n": "Ministry of Finance — income taxation (capital-gains suspension until 31 December 2027, article 13 of Law 5355/2026; 15% rate)",
+        "u": "https://minfin.gov.gr/en/tax-policy/tax-guide/income-taxation/"
       },
       {
-        "n": "AADE library — Law 5219/2025, Property Tax Code",
-        "u": "http://elib.aade.gr/elib/DesktopModules/ViewModule/Documents/gr-act-2025-5219-5219_2025.pdf"
+        "n": "Ministry of Migration — Circular 9 of 24 September 2024 (Golden Visa zones, Evia, 120 m², €250,000 cases)",
+        "u": "https://migration.gov.gr/wp-content/uploads/2024/10/9%CE%95%CE%B3%CE%BA%CF%8D%CE%BA%CE%BB%CE%B9%CE%BF%CF%82-Golden-24.9.2024-FINAL.pdf"
+      },
+      {
+        "n": "IRS — Publication 54 (worldwide income of a US citizen)",
+        "u": "https://www.irs.gov/publications/p54"
+      },
+      {
+        "n": "IRS — income-tax treaties A to Z (Greece listed; saving clause; reviewed 3 January 2026)",
+        "u": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z"
       }
     ],
     "selling-property-greece-us-citizen": [
@@ -327,28 +335,28 @@
     ],
     "buying-property-italy": [
       {
+        "n": "Agenzia delle Entrate — taxes on buying a home (9% and €50/€50, or VAT 10%/22% and €200 each; prezzo-valore)",
+        "u": "https://www.agenziaentrate.gov.it/portale/acquisto-di-una-casa-le-imposte"
+      },
+      {
+        "n": "Agenzia delle Entrate — moving tax residence (substitute tax €300,000; €200,000 through 31 December 2025; updated 27 March 2026)",
+        "u": "https://www.agenziaentrate.gov.it/portale/agevolazioni-per-chi-trasferisce-la-residenza-in-italia-cittadini"
+      },
+      {
+        "n": "Agenzia delle Entrate — new-resident scheda (updated 16 January 2026; €100,000 until 10 August 2024; family banner €50,000)",
+        "u": "https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/opzione-per-i-neo-residenti/infogen-opzionale-neo-residenti"
+      },
+      {
         "n": "MEF — IMU aliquote (Legge 160/2019, commi 754–755: base 0.86%, range 0–1.06%, optional 1.14%)",
         "u": "https://www.finanze.gov.it/it/fiscalita/fiscalita-regionale-e-locale/Imposta-municipale-propria-IMU/disciplina-del-tributo/aliquote/"
       },
       {
-        "n": "Agenzia delle Entrate — regime opzionale per i pensionati esteri (7%, 30,000 inhabitants, updated 8 May 2026)",
+        "n": "Agenzia delle Entrate — foreign-pensioner regime (7%, 30,000 inhabitants, updated 8 May 2026)",
         "u": "https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/regime-opzionale-per-i-pensionati-esteri-che-cose"
       },
       {
-        "n": "Gazzetta Ufficiale — Legge 11 marzo 2026, n. 34 (art. 26 raises the pensioner-municipality cap to 30,000 from 7 April 2026)",
-        "u": "https://www.gazzettaufficiale.it/eli/id/2026/03/23/26G00050/sg"
-      },
-      {
-        "n": "Normattiva — Legge 11 marzo 2026, n. 34, original text",
-        "u": "https://www.normattiva.it/eli/id/2026/03/23/26G00050/ORIGINAL"
-      },
-      {
-        "n": "Agenzia delle Entrate — opzione per i neo residenti (€300,000 from 1 January 2026)",
-        "u": "https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/opzione-per-i-neo-residenti/infogen-opzionale-neo-residenti"
-      },
-      {
-        "n": "Agenzia delle Entrate — Circolare n. 2/E of 21 Feb 2014 (fixed registration, cadastral and mortgage taxes)",
-        "u": "https://def.finanze.it/DocTribFrontend/getContent.do?id=%7BD7052B6C-5E69-4D06-B2DE-F46E77840BDB%7D"
+        "n": "Agenzia delle Entrate — prima casa forfeiture (residence in the municipality within 18 months)",
+        "u": "https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/scheda-acquisto-prima-casa/acquisto-prima-casa-quando-si-decade"
       }
     ],
     "malta-golden-visa": [
@@ -887,12 +895,28 @@
     ],
     "buying-property-malaysia": [
       {
-        "n": "Malaysia My Second Home (MM2H) — official portal",
-        "u": "https://www.mm2h.gov.my/"
+        "n": "LHDN — Finance Act 2025, Act 874 (stamp-duty amendments in force 1 January 2026; item 32(ab))",
+        "u": "https://www.hasil.gov.my/wp-content/uploads/Akta-Kewangan-2025-Akta-874.pdf"
       },
       {
-        "n": "LHDN — Inland Revenue Board of Malaysia",
-        "u": "https://www.hasil.gov.my/"
+        "n": "Attorney General's Chambers reprint via LHDN — Stamp Act 1949 as at 1 January 2026 (item 32(a), 32(aa), 32(ab))",
+        "u": "https://www.hasil.gov.my/wp-content/uploads/Stamp-Act-Act-378-online-version-as-at-1-January-2026.pdf"
+      },
+      {
+        "n": "LHDN — Real Property Gains Tax rates (Part III 30% through year five, 10% from year six; updated 23 June 2026)",
+        "u": "https://www.hasil.gov.my/en/ckht/kadar-cukai-keuntungan-harta-tanah/"
+      },
+      {
+        "n": "LHDN — acquirer duties, section 21B (Part III retention 7%, within 60 days; updated 26 June 2026)",
+        "u": "https://www.hasil.gov.my/en/ckht/tanggungjawab-pelupus-dan-pemeroleh/"
+      },
+      {
+        "n": "LHDN — joint memorandum reply of 11 December 2025 (foreign company; joint-owner split of item 32(a) and 32(ab))",
+        "u": "https://www.hasil.gov.my/wp-content/uploads/maklum-balas-joint-memorandum-on-issues-arising-from-the-budget-2026-and-tax-bills-2025.pdf"
+      },
+      {
+        "n": "IRS — Report of Foreign Bank and Financial Accounts (FBAR), reviewed 30 July 2026",
+        "u": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar"
       }
     ],
     "buying-property-bali": [
@@ -3057,6 +3081,32 @@
       {
         "n": "IRS — Report of Foreign Bank and Financial Accounts (FBAR)",
         "u": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar"
+      }
+    ],
+    "italy-flat-tax-regime-us-citizens": [
+      {
+        "n": "Agenzia delle Entrate — tax relief on a transfer of residence (€300,000; €200,000 through 31 December 2025; updated 27 March 2026)",
+        "u": "https://www.agenziaentrate.gov.it/portale/agevolazioni-per-chi-trasferisce-la-residenza-in-italia-cittadini"
+      },
+      {
+        "n": "Agenzia delle Entrate — new-resident scheda (banner €300,000 and €50,000 from 1 January 2026; €100,000 until 10 August 2024; updated 16 January 2026)",
+        "u": "https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/opzione-per-i-neo-residenti/infogen-opzionale-neo-residenti"
+      },
+      {
+        "n": "Agenzia delle Entrate — payment calendar for 30 July 2026 (article 24-bis; €300,000 and €50,000)",
+        "u": "https://www1.agenziaentrate.gov.it/servizi/scadenzario/main.php?entroil=30-07-2026&op=3&tipologia=a9&vista=0"
+      },
+      {
+        "n": "Agenzia delle Entrate — foreign-pensioner regime, article 24-ter (7%, 30,000 inhabitants, updated 8 May 2026)",
+        "u": "https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/regime-opzionale-per-i-pensionati-esteri-che-cose"
+      },
+      {
+        "n": "IRS — Publication 54 (worldwide income of a US citizen)",
+        "u": "https://www.irs.gov/publications/p54"
+      },
+      {
+        "n": "IRS — income-tax treaties A to Z (Italy listed; saving clause; reviewed 3 January 2026)",
+        "u": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z"
       }
     ]
   },

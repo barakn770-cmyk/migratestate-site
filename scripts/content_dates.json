@@ -92,12 +92,12 @@
     "hash": "0a8049c3c07d84d9"
   },
   "buying-property-greece": {
-    "date": "2026-10-27",
-    "hash": "c8e77da71e6f14ca"
+    "date": "2026-12-15",
+    "hash": "efca7eb7786d05df"
   },
   "buying-property-italy": {
-    "date": "2026-11-23",
-    "hash": "d04f1db408aef5bc"
+    "date": "2026-12-15",
+    "hash": "de2ec0e22319c5fe"
   },
   "buying-property-japan": {
     "date": "2026-10-27",
@@ -112,8 +112,8 @@
     "hash": "f979e87ab4ee6d1b"
   },
   "buying-property-malaysia": {
-    "date": "2026-10-27",
-    "hash": "0b93b9781da93409"
+    "date": "2026-12-15",
+    "hash": "3714a546a02d9cf3"
   },
   "buying-property-montenegro": {
     "date": "2026-12-09",
@@ -351,13 +351,17 @@
     "date": "2026-11-29",
     "hash": "93fcaa2b27ec4996"
   },
+  "italy-flat-tax-regime-us-citizens": {
+    "date": "2026-12-15",
+    "hash": "2f5832a9dea8d319"
+  },
   "italy-golden-visa": {
     "date": "2026-11-29",
     "hash": "a4dec4956f8e5a01"
   },
   "italy-guides": {
-    "date": "2026-11-17",
-    "hash": "29101c925e64c8ae"
+    "date": "2026-12-15",
+    "hash": "72ce243c69fcf07a"
   },
   "japan-guides": {
     "date": "2026-11-30",
