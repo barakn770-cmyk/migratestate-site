@@ -120,8 +120,8 @@
     "hash": "97e90de995214928"
   },
   "buying-property-panama": {
-    "date": "2026-10-27",
-    "hash": "e0374cb488a4d75c"
+    "date": "2026-12-16",
+    "hash": "23c123c173341efd"
   },
   "buying-property-philippines": {
     "date": "2026-10-30",
@@ -132,8 +132,8 @@
     "hash": "70eda09cacfbe7db"
   },
   "buying-property-portugal": {
-    "date": "2026-10-22",
-    "hash": "cca0f38e4cc8f123"
+    "date": "2026-12-16",
+    "hash": "bea8ab53bac4959b"
   },
   "buying-property-puerto-vallarta": {
     "date": "2026-10-27",
@@ -144,8 +144,8 @@
     "hash": "d4d8b09efba6176b"
   },
   "buying-property-spain": {
-    "date": "2026-11-12",
-    "hash": "c579a4b21434c9fd"
+    "date": "2026-12-16",
+    "hash": "b91ba8c5902cdbf8"
   },
   "buying-property-thailand": {
     "date": "2026-12-06",
@@ -239,6 +239,10 @@
     "date": "2026-11-25",
     "hash": "6fcc6dadc1dd8707"
   },
+  "financing-vs-cash-buying-abroad": {
+    "date": "2026-12-16",
+    "hash": "13e2e933fd178149"
+  },
   "foreign-bank-account-americans": {
     "date": "2026-11-11",
     "hash": "08553210bf0046e4"
@@ -248,8 +252,8 @@
     "hash": "bba9d59e3b9a568e"
   },
   "foreign-mortgages-us-citizens": {
-    "date": "2026-10-19",
-    "hash": "99806b23ad3342c8"
+    "date": "2026-12-16",
+    "hash": "f6b4007ec865c00d"
   },
   "foreign-rental-income-us-tax": {
     "date": "2026-11-30",
@@ -272,8 +276,8 @@
     "hash": "07f0cbe313959374"
   },
   "general-guides": {
-    "date": "2026-12-12",
-    "hash": "39cf57672d72d4ed"
+    "date": "2026-12-16",
+    "hash": "19d20927a16b1378"
   },
   "germany-guides": {
     "date": "2026-11-25",

@@ -482,7 +482,8 @@
     "hub": "general-guides.html",
     "template": "foreign-mortgages-us-citizens.html",
     "keywords": "cash vs mortgage buying property abroad",
-    "angle": "Negotiation power, developer terms, cross-collateral/HELOC on US home, Section 988 currency-gain trap on foreign mortgages."
+    "angle": "Negotiation power, developer terms, cross-collateral/HELOC on US home, Section 988 currency-gain trap on foreign mortgages.",
+    "status": "done"
   },
   {
     "slug": "buying-property-morocco",

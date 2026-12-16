@@ -69,28 +69,28 @@
     ],
     "buying-property-portugal": [
       {
-        "n": "Diário da República — Lei n.º 74/98, de 11 de novembro, artigo 2.º, n.os 2 e 4 (vacatio legis: o 5.º dia após a publicação)",
+        "n": "Autoridade Tributária — CIMT artigo 17.º n.º 10 (7.5% for a non-resident residential purchase; Decreto-Lei n.º 97/2026)",
+        "u": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cimt/Pages/cimt17.aspx"
+      },
+      {
+        "n": "Portal das Finanças — Decreto-Lei n.º 97/2026 (artigo 2.º moderate rent at 2.5 times the 2026 minimum wage)",
+        "u": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/diplomas_legislativos/Documents/decreto-lei-97-2026.pdf"
+      },
+      {
+        "n": "Diário da República — Decreto-Lei n.º 139/2025 (mainland minimum wage €920 from 1 January 2026)",
+        "u": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2025-992879809"
+      },
+      {
+        "n": "Diário da República — Lei n.º 74/98, artigo 2.º (entry into force on the fifth day after publication)",
         "u": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1998-34448175"
       },
       {
-        "n": "IRN — Registo Predial (land registry)",
-        "u": "https://irn.justica.gov.pt/"
+        "n": "Portal das Finanças — NHR repealed from 1 January 2024",
+        "u": "https://info.portaldasfinancas.gov.pt/en/tax-information/getting-started-in-portugal/non-habitual-resident/register-as-a-non-habitual-resident/Pages/default.aspx"
       },
       {
-        "n": "ePortugal — NIF for a natural person",
-        "u": "https://eportugal.gov.pt/en/servicos/pedir-o-numero-de-identificacao-fiscal-para-pessoa-singular"
-      },
-      {
-        "n": "Diário da República — Lei n.º 9-A/2026, de 6 de março, artigo 2.º, alínea p) (autorização da taxa de IMT de 7,5%; aprovada em 20 de fevereiro de 2026)",
+        "n": "Diário da República — Lei n.º 9-A/2026, artigo 2.º, alínea p)",
         "u": "https://files.diariodarepublica.pt/1s/2026/03/04601/0000200005.pdf"
-      },
-      {
-        "n": "Diário da República — Decreto-Lei n.º 97/2026, de 20 de maio, artigo 6.º (adita o n.º 10 ao artigo 17.º do CIMT: taxa de 7,5%). O artigo 18.º n.º 1 fixa 1 de setembro de 2026 só para a revogação e os regimes CIA e RSAA",
-        "u": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2026-1124493227"
-      },
-      {
-        "n": "Autoridade Tributária — Ofício-Circulado n.º 40131/2026 (âmbito do n.º 10 do artigo 17.º do CIMT; não fixa a data de entrada em vigor)",
-        "u": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio-circulado-40131-2026.pdf"
       }
     ],
     "selling-property-portugal-us-citizen": [
@@ -187,28 +187,28 @@
     ],
     "buying-property-spain": [
       {
-        "n": "Colegio de Registradores — Registro de la Propiedad",
-        "u": "https://www.registradores.org/"
+        "n": "BOE — Real Decreto 806/2026 (dissolution of the Cortes, in force 6 October 2026)",
+        "u": "https://www.boe.es/eli/es/rd/2026/10/05/806"
       },
       {
-        "n": "Ministerio del Interior — NIE / extranjería",
-        "u": "https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/tramites-y-gestiones/extranjeria/"
+        "n": "BOE — Congress standing orders, article 207 (pending business lapses on dissolution)",
+        "u": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196"
       },
       {
-        "n": "La Moncloa — Fin del Golden Visa en España (comunicado oficial, 3 abril 2025)",
+        "n": "26 U.S.C. § 988 — foreign currency transactions, including subsection (e)",
+        "u": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title26-section988&num=0&edition=prelim"
+      },
+      {
+        "n": "Agencia Tributaria — IRNR rates without a permanent establishment (19% on a gain from a transmission; updated 18 June 2025)",
+        "u": "https://sede.agenciatributaria.gob.es/Sede/no-residentes/irnr-sin-establecimiento-permanente/tipos-gravamen-irnr-sin-establecimiento-permanente.html"
+      },
+      {
+        "n": "La Moncloa — end of the investor residence visa, 3 April 2025",
         "u": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/paginas/2025/020425-fin-golden-visa.aspx"
       },
       {
-        "n": "BOE — Ley Orgánica 1/2025, de 2 de enero (deroga el visado de residencia por inversión)",
+        "n": "BOE — Ley Orgánica 1/2025",
         "u": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-76"
-      },
-      {
-        "n": "Agencia Tributaria — IRNR, renta imputada de inmueble urbano de uso propio",
-        "u": "https://sede.agenciatributaria.gob.es/Sede/no-residentes/irnr-sin-establecimiento-permanente/cuestiones-especificas-sobre-tributacion-inmuebles/renta-imputada-inmueble-urbano-uso-propio.html"
-      },
-      {
-        "n": "BOE — STS 19 May 2026 (BOE-A-2026-12300), annulling parts of Real Decreto 1312/2024 (national rental registry)",
-        "u": "https://www.boe.es/boe/dias/2026/06/08/pdfs/BOE-A-2026-12300.pdf"
       }
     ],
     "greece-golden-visa": [
@@ -587,28 +587,28 @@
     ],
     "buying-property-panama": [
       {
-        "n": "Servicio Nacional de Migración (Panama)",
-        "u": "https://www.migracion.gob.pa/"
+        "n": "DGI — Impuesto de inmuebles (primary-residence and general rate tables)",
+        "u": "https://dgi.mef.gob.pa/INM/INM"
       },
       {
-        "n": "Dirección General de Ingresos (Panama tax)",
-        "u": "https://dgi.mef.gob.pa/"
+        "n": "DGI — Instructivo Formulario 106, versión 4, actualizado 2026 (2% base; Ley 546 of 31 August 2026)",
+        "u": "https://dgi.mef.gob.pa/TI/nuevostramites/INSTRUCTIVO-F106%20V4-ACTUALIZADO2026.pdf"
       },
       {
-        "n": "Registro Público de Panamá",
-        "u": "https://www.registro-publico.gob.pa/"
+        "n": "DGI — Ley 49 de 17 de septiembre de 2009 (10% of the taxable gain; 3% advance)",
+        "u": "https://dgi.mef.gob.pa/INM/LDR/Ley49-de-2009-sep-17-2009.pdf"
       },
       {
-        "n": "Constitución Política de la República de Panamá (Art. 20)",
-        "u": "https://ministeriopublico.gob.pa/wp-content/uploads/2016/09/constitucion-politica-con-indice-analitico.pdf"
+        "n": "Migración — Decreto Ejecutivo No. 17 de 8 de septiembre de 2026",
+        "u": "https://www.migracion.gob.pa/wp-content/uploads/2026/09/Decreto-Ejecutivo-No.-17-de-8-9-2026.pdf"
       },
       {
-        "n": "MEF Panamá — Ley 546 of 2026 (ITBI relief on new housing)",
+        "n": "MEF — Ley 546 of 2026, note on the new-housing transfer-tax relief",
         "u": "https://www.mef.gob.pa/2026/08/presidente-mulino-sanciona-ley-que-exonera-el-2-del-itbi-para-facilitar-el-acceso-a-viviendas-nuevas/"
       },
       {
-        "n": "Migración — Decreto Ejecutivo No. 17 de 8 de septiembre de 2026 (Gaceta Oficial No. 30613, 16 September 2026)",
-        "u": "https://www.migracion.gob.pa/wp-content/uploads/2026/09/Decreto-Ejecutivo-No.-17-de-8-9-2026.pdf"
+        "n": "Constitución Política — texto vigente",
+        "u": "https://constitucion.te.gob.pa/constitucion-vigente/"
       }
     ],
     "panama-friendly-nations-visa": [
@@ -2311,12 +2311,12 @@
         "u": "https://congresoweb.congresojal.gob.mx/bibliotecavirtual/legislacion/Ingresos/Documentos_PDF-Ingresos/Ley%20de%20Ingresos%20del%20Estado%20de%20Jalisco-240226.pdf"
       },
       {
-        "n": "Ley de Ingresos del Estado de Nayarit para el ejercicio fiscal 2026, artículo 4 (impuesto sobre hospedaje, 5%)",
-        "u": "https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes_ingresos_presupuesto/2026/ley_de_ingresos_del_estado_libre_y_soberano_de_nayarit_2026.pdf"
-      },
-      {
         "n": "IRS Revenue Ruling 2013-14 — a standard Mexican fideicomiso holding a personal residence is not a trust",
         "u": "https://www.irs.gov/pub/irs-drop/rr-13-14.pdf"
+      },
+      {
+        "n": "Diario Oficial — Ley Federal de Derechos, anexo 2026 (artículo 25, fracción V: $21,650, $9,740, $10,615)",
+        "u": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfd/LFD_cant24_28dic25.pdf"
       }
     ],
     "buying-property-costa-del-sol": [
@@ -3105,8 +3105,30 @@
         "u": "https://www.irs.gov/publications/p54"
       },
       {
-        "n": "IRS — income-tax treaties A to Z (Italy listed; saving clause; reviewed 3 January 2026)",
-        "u": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z"
+        "n": "IRS — FBAR (aggregate over $10,000; due 15 April, automatic extension to 15 October; reviewed 30 July 2026)",
+        "u": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar"
+      }
+    ],
+    "financing-vs-cash-buying-abroad": [
+      {
+        "n": "IRS — draft Publication 936 for 2026 (home mortgage interest; $750,000 and $1,000,000 caps)",
+        "u": "https://www.irs.gov/pub/irs-dft/p936--dft.pdf"
+      },
+      {
+        "n": "IRS — Publication 936 (2025), substantial improvement and the secured-home test",
+        "u": "https://www.irs.gov/publications/p936"
+      },
+      {
+        "n": "26 U.S.C. § 988 — foreign currency transactions, including subsection (e)",
+        "u": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title26-section988&num=0&edition=prelim"
+      },
+      {
+        "n": "IRS — home-equity loan interest FAQ (funds must buy, build, or substantially improve the home that secures the loan)",
+        "u": "https://www.irs.gov/faqs/itemized-deductions-standard-deduction/real-estate-taxes-mortgage-interest-points-other-property-expenses/real-estate-taxes-mortgage-interest-points-other-property-expenses-2"
+      },
+      {
+        "n": "IRS — FBAR (reviewed 30 July 2026)",
+        "u": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar"
       }
     ]
   },
