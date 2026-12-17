@@ -885,12 +885,12 @@
         "u": "https://pra.gov.ph/SRRVisa"
       },
       {
-        "n": "Bureau of Internal Revenue",
-        "u": "https://www.bir.gov.ph/"
+        "n": "BIR Ruling OT-029-2024 — section 24(D)(1) final 6% on the higher of gross selling price and current fair market value; section 196 documentary stamp tax",
+        "u": "https://bir-cdn.bir.gov.ph/BIR/pdf/OT-029-2024.pdf"
       },
       {
-        "n": "Bureau of Immigration (Philippines)",
-        "u": "https://immigration.gov.ph/"
+        "n": "BIR Form 1706 instructions — buyer withholds 6% from the price, using selling price, zonal value, or assessor's fair market value, whichever is higher",
+        "u": "https://bir-cdn.bir.gov.ph/local/pdf/1706%20Jan%202018%20ENCS%20Guidelines%20Final.pdf"
       }
     ],
     "buying-property-malaysia": [
@@ -1523,6 +1523,14 @@
       {
         "n": "IRS — Comparison of Form 8938 and FBAR requirements",
         "u": "https://www.irs.gov/businesses/comparison-of-form-8938-and-fbar-requirements"
+      },
+      {
+        "n": "IRS — Instructions for Form 8938 (revised December 2026): thresholds, tax-home test, Part IV forms including Form 3520-A, and the $10,000 / $50,000 penalties",
+        "u": "https://www.irs.gov/instructions/i8938"
+      },
+      {
+        "n": "IRS — Basic questions and answers on Form 8938 (foreign real estate is not a specified foreign financial asset), reviewed 17 August 2026",
+        "u": "https://www.irs.gov/businesses/corporations/basic-questions-and-answers-on-form-8938"
       }
     ],
     "fideicomiso": [
@@ -2351,20 +2359,20 @@
         "u": "https://www.boe.es/eli/es-vc/l/2025/05/30/5"
       },
       {
-        "n": "ATV — He comprat un immoble (9% from 1 June 2026, 11% above €1 million)",
+        "n": "ATV — He comprat un immoble (9% from 1 June 2026, 11% above €1 million, three-year aggregation)",
         "u": "https://atv.gva.es/va/he-comprat-un-inmoble"
+      },
+      {
+        "n": "ATV — ITPAJD tariff (general AJD 1.4%, habitual-residence AJD 0.1% clave DA1, young-buyer and public-housing keys at 8%)",
+        "u": "https://atv.gva.es/va/itpajd"
+      },
+      {
+        "n": "Agencia Tributaria — Compro una vivienda, updated 2 December 2026 (10% VAT in general, 4% for special-regime or public-promotion official housing)",
+        "u": "https://sede.agenciatributaria.gob.es/Sede/iva/iva-operaciones-inmobiliarias/compro-vivienda-tengo-que-pagar-itp.html"
       },
       {
         "n": "BOE — Decreto-ley 9/2024, viviendas de uso turístico (DOGV)",
         "u": "https://www.boe.es/buscar/doc.php?id=DOGV-r-2024-90168"
-      },
-      {
-        "n": "BOE — STS 19 May 2026 (BOE-A-2026-12300, publ. 8 June 2026), annulling parts of Real Decreto 1312/2024",
-        "u": "https://www.boe.es/boe/dias/2026/06/08/pdfs/BOE-A-2026-12300.pdf"
-      },
-      {
-        "n": "Ministerio de Vivienda — Valor tasado de la vivienda libre, serie VDP006 (CSV, Q2 2026)",
-        "u": "https://cdn.mivau.gob.es/portal-web-mivau/Datos_MIVAU/CSV/VDP006_01.csv"
       },
       {
         "n": "Agencia Tributaria — IRNR, renta imputada de inmueble urbano de uso propio",
@@ -3128,6 +3136,32 @@
       },
       {
         "n": "IRS — FBAR (reviewed 30 July 2026)",
+        "u": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar"
+      }
+    ],
+    "buying-property-morocco": [
+      {
+        "n": "Direction Générale des Impôts — droits d'enregistrement (4% built premises, 5% bare land, extra 2% above 300,000 dirhams, 30-day deadline)",
+        "u": "https://tax.gov.ma/wps/portal/DGI/Vos-impots-procedures/Droits-d_enregistrement/"
+      },
+      {
+        "n": "ANCFCC — conservation-fee tariff (1.5% on a transfer of real rights; 1% on a first registration)",
+        "u": "https://www.ancfcc.gov.ma/media/32893/tarifcf23.pdf"
+      },
+      {
+        "n": "Ministry of Justice legal portal — Dahir 1.73.213 of 2 March 1973, consolidated text noted through 22 July 2021 (agricultural land outside urban perimeters)",
+        "u": "https://adala.justice.gov.ma/api/uploads/2026/04/13/%D8%B8%D9%87%D9%8A%D8%B1%20%D8%B4%D8%B1%D9%8A%D9%81%20%D8%A8%D9%85%D8%AB%D8%A7%D8%A8%D8%A9%20%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%201.73.213%20%D8%AA%D9%86%D9%82%D9%84%20%D8%A8%D9%85%D9%88%D8%AC%D8%A8%D9%87%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9%20%D9%85%D9%84%D9%83%D9%8A%D8%A9-1776076083432.pdf"
+      },
+      {
+        "n": "Office des Changes — foreign investment in Morocco, article 171 convertibility of foreign-currency financing",
+        "u": "https://www.oc.gov.ma/fr/etrangers-non-residents/realisation-de-l-investissement-etranger-au-maroc"
+      },
+      {
+        "n": "IRS — United States income tax treaties A to Z, reviewed 15 December 2026 (Morocco is listed)",
+        "u": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z"
+      },
+      {
+        "n": "IRS — FBAR, reviewed 30 July 2026",
         "u": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar"
       }
     ]
