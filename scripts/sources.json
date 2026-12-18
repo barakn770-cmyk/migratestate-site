@@ -965,28 +965,28 @@
     ],
     "fbar-foreign-property-owners": [
       {
-        "n": "IRS — FBAR overview and filing requirements",
+        "n": "IRS — Report of Foreign Bank and Financial Accounts, reviewed 30 July 2026",
         "u": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar"
       },
       {
-        "n": "FinCEN — inflation adjustment of civil monetary penalties, effective 17 January 2025 (non-willful $16,536; willful minimum $165,353)",
-        "u": "https://www.federalregister.gov/documents/2025/01/17/2025-01374/financial-crimes-enforcement-network-inflation-adjustment-of-civil-monetary-penalties"
+        "n": "eCFR — 31 CFR 1010.821, as of 16 December 2026 (non-willful $16,536; willful minimum $165,353, for penalties assessed on or after 17 January 2025)",
+        "u": "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1010/subpart-H/section-1010.821"
       },
       {
-        "n": "Supreme Court — Bittner v. United States (non-willful FBAR penalty is per report)",
-        "u": "https://www.supremecourt.gov/opinions/22pdf/21-1195_h3ci.pdf"
-      },
-      {
-        "n": "Federal Register — OMB M-26-11 cancelled the 2026 civil-penalty inflation adjustment (FTC notice, 15 September 2026)",
+        "n": "Federal Trade Commission — Civil Penalty Inflation Adjustments, 15 September 2026 (OMB Memorandum M-26-11 cancelled the 2026 adjustment)",
         "u": "https://www.federalregister.gov/documents/2026/09/15/2026-18853/civil-penalty-inflation-adjustments"
       },
       {
-        "n": "IRS — Comparison of Form 8938 and FBAR requirements",
-        "u": "https://www.irs.gov/businesses/comparison-of-form-8938-and-fbar-requirements"
+        "n": "FinCEN — inflation adjustment of civil monetary penalties, effective 17 January 2025",
+        "u": "https://www.federalregister.gov/documents/2025/01/17/2025-01374/financial-crimes-enforcement-network-inflation-adjustment-of-civil-monetary-penalties"
       },
       {
-        "n": "eCFR — 31 CFR 1010.821 (FBAR civil penalty inflation adjustment table)",
-        "u": "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1010/subpart-H/section-1010.821"
+        "n": "IRS — Instructions for Form 8938 (December 2026): tax-home test and the dollar thresholds",
+        "u": "https://www.irs.gov/instructions/i8938"
+      },
+      {
+        "n": "FinCEN — Reporting Maximum Account Value (Treasury Financial Management Service rate for the last day of the calendar year; round up to the next whole dollar)",
+        "u": "https://www.fincen.gov/reporting-maximum-account-value"
       }
     ],
     "owning-property-abroad-tax-reporting": [
@@ -1491,28 +1491,28 @@
     ],
     "us-tax-foreign-property": [
       {
-        "n": "IRS — Comparison of Form 8938 and FBAR requirements",
-        "u": "https://www.irs.gov/businesses/comparison-of-form-8938-and-fbar-requirements"
+        "n": "IRS — Instructions for Form 8938 (December 2026)",
+        "u": "https://www.irs.gov/instructions/i8938"
       },
       {
-        "n": "IRS — Publication 527, Residential Rental Property",
-        "u": "https://www.irs.gov/publications/p527"
+        "n": "Cámara de Diputados — Ley del ISR, última reforma DOF 13 de noviembre de 2026, artículo 160",
+        "u": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf"
       },
       {
-        "n": "IRS — Publication 514, Foreign Tax Credit for Individuals",
-        "u": "https://www.irs.gov/publications/p514"
+        "n": "IRS — Yearly average currency exchange rates, reviewed 15 December 2026",
+        "u": "https://www.irs.gov/individuals/international-taxpayers/yearly-average-currency-exchange-rates"
       },
       {
-        "n": "IRS — Publication 523, Selling Your Home",
-        "u": "https://www.irs.gov/publications/p523"
+        "n": "IRS — Instructions for Form 1116 (2025): the election requires a qualified payee statement and no more than $300 ($600 joint)",
+        "u": "https://www.irs.gov/instructions/i1116"
       },
       {
-        "n": "IRS — About Form 3520 (foreign gifts and trusts)",
-        "u": "https://www.irs.gov/forms-pubs/about-form-3520"
+        "n": "IRS — 2026 Instructions for Form 8824 (identify within 45 days; receive by the earlier of 180 days or the return due date, including extensions)",
+        "u": "https://www.irs.gov/pub/irs-pdf/i8824.pdf"
       },
       {
-        "n": "eCFR — 31 CFR 1010.821 (FBAR civil penalty amounts)",
-        "u": "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1010/subpart-H/section-1010.821"
+        "n": "IRS — IR-2025-103, tax year 2026 inflation adjustments (basic estate exclusion $15,000,000; foreign earned income exclusion $132,900)",
+        "u": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill"
       }
     ],
     "form-8938-fatca-foreign-assets": [
@@ -3163,6 +3163,32 @@
       {
         "n": "IRS — FBAR, reviewed 30 July 2026",
         "u": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar"
+      }
+    ],
+    "schedule-e-foreign-rental-income": [
+      {
+        "n": "IRS — 2026 Instructions for Schedule E (Form 1040)",
+        "u": "https://www.irs.gov/instructions/i1040se"
+      },
+      {
+        "n": "IRS — Publication 527 (2025), Residential Rental Property, Table 2-1",
+        "u": "https://www.irs.gov/publications/p527"
+      },
+      {
+        "n": "IRS — Publication 946 (2025): ADS is required for tangible property used predominantly outside the United States, and no special depreciation allowance applies",
+        "u": "https://www.irs.gov/publications/p946"
+      },
+      {
+        "n": "IRS — Publication 925 (2025): the $25,000 special allowance and the phaseout",
+        "u": "https://www.irs.gov/publications/p925"
+      },
+      {
+        "n": "IRS — Yearly average currency exchange rates, reviewed 15 December 2026 (2025 euro average 0.886)",
+        "u": "https://www.irs.gov/individuals/international-taxpayers/yearly-average-currency-exchange-rates"
+      },
+      {
+        "n": "IRS — Instructions for Form 1116 (2025): the $300 / $600 election and the qualified payee statement",
+        "u": "https://www.irs.gov/instructions/i1116"
       }
     ]
   },

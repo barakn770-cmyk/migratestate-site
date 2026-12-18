@@ -156,8 +156,8 @@
     "hash": "f4675bd36b4b1efc"
   },
   "buying-property-tulum": {
-    "date": "2026-11-25",
-    "hash": "a545c4901bd35d10"
+    "date": "2026-12-18",
+    "hash": "4497a8d0fea2a96f"
   },
   "buying-property-turkey": {
     "date": "2026-10-19",
@@ -236,8 +236,8 @@
     "hash": "7fbdc512af0e6f67"
   },
   "fbar-foreign-property-owners": {
-    "date": "2026-10-30",
-    "hash": "c30222ca1194e2b2"
+    "date": "2026-12-18",
+    "hash": "1464b83393a69c9b"
   },
   "fideicomiso": {
     "date": "2026-11-25",
@@ -260,8 +260,8 @@
     "hash": "f6b4007ec865c00d"
   },
   "foreign-rental-income-us-tax": {
-    "date": "2026-11-30",
-    "hash": "022d0052f9998f89"
+    "date": "2026-12-18",
+    "hash": "9fcad69d5437629c"
   },
   "foreign-tax-credit-property-abroad": {
     "date": "2026-07-24",
@@ -280,8 +280,8 @@
     "hash": "07f0cbe313959374"
   },
   "general-guides": {
-    "date": "2026-12-17",
-    "hash": "faac0abd6afa96fe"
+    "date": "2026-12-18",
+    "hash": "9491b8ab9ba4faa7"
   },
   "germany-guides": {
     "date": "2026-11-25",
@@ -467,6 +467,10 @@
     "date": "2026-11-25",
     "hash": "3d16475066916912"
   },
+  "schedule-e-foreign-rental-income": {
+    "date": "2026-12-18",
+    "hash": "c3f07d0c7bb71677"
+  },
   "section-121-exclusion-foreign-home-sale": {
     "date": "2026-12-09",
     "hash": "0fedae273ba83aa1"
@@ -568,8 +572,8 @@
     "hash": "35d2a047ea858467"
   },
   "us-tax-foreign-property": {
-    "date": "2026-11-30",
-    "hash": "02f0848be51fd8c2"
+    "date": "2026-12-18",
+    "hash": "f4e5e2b15d27def0"
   },
   "us-taxes-property-mexico": {
     "date": "2026-09-21",
