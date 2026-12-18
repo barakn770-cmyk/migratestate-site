@@ -500,7 +500,8 @@
     "hub": "general-guides.html",
     "template": "foreign-rental-income-us-tax.html",
     "keywords": "schedule e foreign rental property",
-    "angle": "Income conversion rates, deductible foreign costs, ADS depreciation entry, passive-loss limits, pairing with Form 1116."
+    "angle": "Income conversion rates, deductible foreign costs, ADS depreciation entry, passive-loss limits, pairing with Form 1116.",
+    "status": "done"
   },
   {
     "slug": "inheritance-forced-heirship-europe",
