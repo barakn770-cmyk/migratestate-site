@@ -707,6 +707,18 @@
       {
         "n": "Dirección Nacional de Migración (Uruguay)",
         "u": "https://www.gub.uy/ministerio-interior/direccion-nacional-migracion"
+      },
+      {
+        "n": "Dirección Nacional de Migración — residencia legal permanente, updated 19 February 2026, income sufficient for maintenance and no dollar minimum",
+        "u": "https://www.gub.uy/tramites/residencia-legal-permanente"
+      },
+      {
+        "n": "Corte Electoral — carta de ciudadanía, article 75, three years with family or five years without",
+        "u": "https://www.gub.uy/tramites/carta-ciudadania-ciudadania-legal-uruguaya"
+      },
+      {
+        "n": "IRS — income tax treaties A to Z (no Uruguay entry)",
+        "u": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z"
       }
     ],
     "buying-property-brazil": [
@@ -817,6 +829,18 @@
       {
         "n": "GIB — real-estate purchase and sale guide (title-deed fee 2% buyer and 2% seller; floor is the property-tax value)",
         "u": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv%2Fonceki-dokumanlar%2Fgayrimenkul_alimsatim_vergilendirilmesi.pdf"
+      },
+      {
+        "n": "Invest in Türkiye — property worth at least USD 400,000 and a three-year resale restriction",
+        "u": "https://www.invest.gov.tr/en/investmentguide/pages/acquiring-property-and-citizenship.aspx"
+      },
+      {
+        "n": "IRS — United States income tax treaties A to Z (Turkey is listed)",
+        "u": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z"
+      },
+      {
+        "n": "IRS — FBAR, $10,000 aggregate threshold",
+        "u": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar"
       }
     ],
     "buying-property-japan": [
@@ -1307,24 +1331,24 @@
         "u": "https://www.agenziaentrate.gov.it/portale/acquisto-di-una-casa-le-imposte"
       },
       {
-        "n": "Ministry of Economy and Finance (Greece) — capital taxation, transfer tax 3% under Law 5219/2025",
+        "n": "Ministry of Economy and Finance (Greece) — capital taxation, 3% and 15% from 1 July 2027",
         "u": "https://minfin.gov.gr/en/tax-policy/tax-guide/capital-taxation/"
       },
       {
-        "n": "IRS — Publication 551, Basis of Assets (capitalising closing costs)",
-        "u": "https://www.irs.gov/publications/p551"
+        "n": "Ministry of Economy and Finance (Greece) — VAT guide, suspension until 31 December 2027",
+        "u": "https://minfin.gov.gr/en/tax-policy/tax-guide/value-added-tax-vat/"
       },
       {
-        "n": "Diário da República — Decreto-Lei n.º 97/2026, de 20 de maio, artigo 6.º (IMT 7,5% no residentes)",
+        "n": "Diário da República — Decreto-Lei n.º 97/2026 (IMT 7.5% for non-residents)",
         "u": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2026-1124493227"
       },
       {
-        "n": "Dubai Land Department — Investor Visa (Taskeen) eligibility, no property-value floor",
-        "u": "https://dubailand.gov.ae/en/eservices/request-for-investor-visa/"
+        "n": "Agència Tributària Valenciana — ITP 9% from 1 June 2026, 11% above €1 million",
+        "u": "https://atv.gva.es/va/he-comprat-un-inmoble"
       },
       {
-        "n": "Comunidad de Madrid — Transmisiones Patrimoniales Onerosas (ITP rate)",
-        "u": "https://www.comunidad.madrid/servicios/atencion-contribuyente/transmisiones-patrimoniales-onerosas"
+        "n": "Dubai Land Department — Property Sale Registration, seller 2% and buyer 2%",
+        "u": "https://dubailand.gov.ae/en/eservices/property-sale-registration/"
       }
     ],
     "short-term-rental-rules-abroad": [
@@ -3189,6 +3213,28 @@
       {
         "n": "IRS — Instructions for Form 1116 (2025): the $300 / $600 election and the qualified payee statement",
         "u": "https://www.irs.gov/instructions/i1116"
+      }
+    ],
+    "inheritance-forced-heirship-europe": [
+      {
+        "n": "EUR-Lex — Regulation (EU) No 650/2012, articles 21, 22 and 23, and recitals 82 and 83",
+        "u": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32012R0650"
+      },
+      {
+        "n": "Service-Public — F2529, reserved share of half, two-thirds or three-quarters for children",
+        "u": "https://www.service-public.fr/particuliers/vosdroits/F2529"
+      },
+      {
+        "n": "BOE — Código Civil, artículo 808 (two-thirds reserved for children and descendants)",
+        "u": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763"
+      },
+      {
+        "n": "PGD Lisboa — Código Civil, artigos 2156.º a 2161.º (legítima)",
+        "u": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=775&tabela=leis"
+      },
+      {
+        "n": "Normattiva — Codice civile, chapter on rights reserved to forced heirs, from article 536",
+        "u": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262"
       }
     ]
   },

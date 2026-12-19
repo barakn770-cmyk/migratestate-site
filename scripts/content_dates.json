@@ -164,8 +164,8 @@
     "hash": "78fb48b93a2bea68"
   },
   "buying-property-uruguay": {
-    "date": "2026-11-01",
-    "hash": "78e591a2b0cf54d8"
+    "date": "2026-12-19",
+    "hash": "4444e12aceb23939"
   },
   "buying-property-valencia": {
     "date": "2026-12-17",
@@ -176,12 +176,12 @@
     "hash": "120d228df6e12847"
   },
   "capital-gains-property-abroad": {
-    "date": "2026-11-23",
-    "hash": "5634a3e614434e05"
+    "date": "2026-12-19",
+    "hash": "9aff0ba891e73a00"
   },
   "closing-costs-property-abroad": {
-    "date": "2026-11-01",
-    "hash": "d323f8d5cc992b13"
+    "date": "2026-12-19",
+    "hash": "ce391f6f9f9e1017"
   },
   "colombia-guides": {
     "date": "2026-11-21",
@@ -280,8 +280,8 @@
     "hash": "07f0cbe313959374"
   },
   "general-guides": {
-    "date": "2026-12-18",
-    "hash": "9491b8ab9ba4faa7"
+    "date": "2026-12-19",
+    "hash": "a07b870283860171"
   },
   "germany-guides": {
     "date": "2026-11-25",
@@ -343,9 +343,13 @@
     "date": "2026-11-29",
     "hash": "509603b2fb67916e"
   },
+  "inheritance-forced-heirship-europe": {
+    "date": "2026-12-19",
+    "hash": "5d4e954a2f4ca38e"
+  },
   "inheritance-tax-property-abroad": {
-    "date": "2026-11-29",
-    "hash": "60ea1d00a34bda80"
+    "date": "2026-12-19",
+    "hash": "08585d03e1057866"
   },
   "is-portugal-golden-visa-worth-it": {
     "date": "2026-12-09",
