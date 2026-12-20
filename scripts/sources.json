@@ -429,6 +429,10 @@
       {
         "n": "Dubai Land Department — Investor Visa (Taskeen) eligibility, no property-value floor",
         "u": "https://dubailand.gov.ae/en/eservices/request-for-investor-visa/"
+      },
+      {
+        "n": "Dubai Land Department — Property Sale Registration, 2% seller and 2% buyer",
+        "u": "https://dubailand.gov.ae/en/eservices/property-sale-registration/"
       }
     ],
     "buying-property-ecuador": [
@@ -2461,8 +2465,8 @@
         "u": "https://congreso-gto.s3.amazonaws.com/uploads/reforma/pdf/3726/570933a8-6d12-441c-b35e-73ae32f354d0.pdf"
       },
       {
-        "n": "SRE — costos y tiempos, convenio de renuncia fuera de la zona restringida (MXN 5,250 desde el 1 de enero de 2026)",
-        "u": "https://portales.sre.gob.mx/tramites-dgaj/art-27-constitucional/costos-y-tiempos"
+        "n": "Ley Federal de Derechos, artículo 25, fracción XV — convenio fuera de la zona restringida, MXN 8,000 tras la reforma del 13 de noviembre de 2026",
+        "u": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFD.pdf"
       },
       {
         "n": "Constitución Política, artículo 27 — zona restringida y convenio de renuncia",
@@ -3235,6 +3239,32 @@
       {
         "n": "Normattiva — Codice civile, chapter on rights reserved to forced heirs, from article 536",
         "u": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262"
+      }
+    ],
+    "buying-new-construction-abroad": [
+      {
+        "n": "BOE — Ley 38/1999, disposición adicional primera (cantidades a cuenta; garantía y cuenta especial)",
+        "u": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-21567"
+      },
+      {
+        "n": "Légifrance — Code de la construction, articles R261-17 à R261-24 (garanties d'achèvement et de remboursement)",
+        "u": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074096/LEGISCTA000006177481/"
+      },
+      {
+        "n": "Dubai Land Department — Law No. 8 of 2007, escrow accounts for off-plan sales",
+        "u": "https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf"
+      },
+      {
+        "n": "FBI IC3 — 2025 Internet Crime Report (real estate and business email compromise)",
+        "u": "https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf"
+      },
+      {
+        "n": "IRS — Report of Foreign Bank and Financial Accounts (FBAR)",
+        "u": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar"
+      },
+      {
+        "n": "ICP — UAE Golden Residency, off-plan purchase from an approved local company",
+        "u": "https://icp.gov.ae/en/services/uae-golden-residency/"
       }
     ]
   },
