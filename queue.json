@@ -518,7 +518,8 @@
     "hub": "general-guides.html",
     "template": "property-scams-buying-abroad.html",
     "keywords": "buying off plan property abroad risks",
-    "angle": "Bank-guarantee regimes, escrow/stage payments, completion-risk red flags, snagging and delivery disputes by country."
+    "angle": "Bank-guarantee regimes, escrow/stage payments, completion-risk red flags, snagging and delivery disputes by country.",
+    "status": "done"
   },
   {
     "slug": "greece-non-dom-regime",
