@@ -244,24 +244,24 @@
     "hash": "1464b83393a69c9b"
   },
   "fideicomiso": {
-    "date": "2026-11-25",
-    "hash": "6fcc6dadc1dd8707"
+    "date": "2026-12-21",
+    "hash": "012674865e7ffe81"
   },
   "financing-vs-cash-buying-abroad": {
     "date": "2026-12-17",
     "hash": "c6c0e89fd8612698"
   },
   "foreign-bank-account-americans": {
-    "date": "2026-11-11",
-    "hash": "08553210bf0046e4"
+    "date": "2026-12-21",
+    "hash": "1be8ab22df43b982"
   },
   "foreign-mortgage-currency-gain-tax": {
-    "date": "2026-07-20",
-    "hash": "bba9d59e3b9a568e"
+    "date": "2026-12-21",
+    "hash": "2635ca211c97f051"
   },
   "foreign-mortgages-us-citizens": {
-    "date": "2026-12-16",
-    "hash": "f6b4007ec865c00d"
+    "date": "2026-12-21",
+    "hash": "e04d280e44eb0765"
   },
   "foreign-rental-income-us-tax": {
     "date": "2026-12-18",
@@ -312,16 +312,20 @@
     "hash": "fa628d3402d6f3a8"
   },
   "greece-fip-visa": {
-    "date": "2026-11-27",
-    "hash": "674a65dccea47b9b"
+    "date": "2026-12-21",
+    "hash": "1218a4cdb0bab626"
   },
   "greece-golden-visa": {
-    "date": "2026-11-27",
-    "hash": "38d130bc7ad84d82"
+    "date": "2026-12-21",
+    "hash": "049b4ea145838bdd"
   },
   "greece-guides": {
-    "date": "2026-11-28",
-    "hash": "7664c26e0eac4a59"
+    "date": "2026-12-21",
+    "hash": "f5a4ff3dfa8b8c47"
+  },
+  "greece-non-dom-regime": {
+    "date": "2026-12-21",
+    "hash": "2c98ec809e169a81"
   },
   "greece-vs-portugal-golden-visa": {
     "date": "2026-11-27",
