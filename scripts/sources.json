@@ -989,6 +989,14 @@
       {
         "n": "31 CFR 1010.821 — FBAR penalty inflation adjustment table (eCFR)",
         "u": "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1010/subpart-H/section-1010.821"
+      },
+      {
+        "n": "IRS — Instructions for Form 8938, December 2026 (tax home and presence-abroad tests)",
+        "u": "https://www.irs.gov/instructions/i8938"
+      },
+      {
+        "n": "IRS — Comparison of Form 8938 and FBAR requirements, reviewed 19 September 2026",
+        "u": "https://www.irs.gov/businesses/comparison-of-form-8938-and-fbar-requirements"
       }
     ],
     "fbar-foreign-property-owners": [
@@ -1213,6 +1221,14 @@
       {
         "n": "IRS — 2026 tax inflation adjustments (incl. One Big Beautiful Bill amendments, top rate 37%)",
         "u": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill"
+      },
+      {
+        "n": "GovInfo — 26 U.S.C. § 988, including subsection (e) personal transactions",
+        "u": "https://www.govinfo.gov/content/pkg/USCODE-2023-title26/html/USCODE-2023-title26-subtitleA-chap1-subchapN-partIII-subpartJ-sec988.htm"
+      },
+      {
+        "n": "IRS — Publication 523, home-sale exclusion $250,000 / $500,000",
+        "u": "https://www.irs.gov/publications/p523"
       }
     ],
     "foreign-mortgages-us-citizens": [
@@ -1231,6 +1247,14 @@
       {
         "n": "Alpha Bank (Greece) — Mortgage Loan for Foreigners: LTV, rate and documentation terms",
         "u": "https://www.alpha.gr/en/retail/alpha-bank-your-premier-banking-partner-in-greece/banking-with-us/mortgage-loan-for-foreigners"
+      },
+      {
+        "n": "GovInfo — 26 U.S.C. § 988(e), personal transactions",
+        "u": "https://www.govinfo.gov/content/pkg/USCODE-2023-title26/html/USCODE-2023-title26-subtitleA-chap1-subchapN-partIII-subpartJ-sec988.htm"
+      },
+      {
+        "n": "UAE Central Bank — mortgage LTV regulations",
+        "u": "https://rulebook.centralbank.ae/en/rulebook/regulations-regarding-mortgage-loans"
       }
     ],
     "transfer-money-abroad-property": [
@@ -1563,28 +1587,28 @@
     ],
     "fideicomiso": [
       {
-        "n": "Constitución Política — Artículo 27 (zona restringida)",
+        "n": "Ley Federal de Derechos — article 25, last reform 13 November 2026 (fideicomiso permit MXN 27,000; convenio MXN 8,000)",
+        "u": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFD.pdf"
+      },
+      {
+        "n": "Constitución Política — Artículo 27, last reform 7 October 2026 (100 km border / 50 km coast)",
         "u": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf"
       },
       {
-        "n": "Ley de Inversión Extranjera — Arts. 10, 11, 13 (fideicomiso, término de 50 años)",
+        "n": "Ley de Inversión Extranjera — Arts. 11 and 13, last reform 19 November 2026",
         "u": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIE.pdf"
       },
       {
-        "n": "SRE — Costos y tiempos 2026 (permiso de fideicomiso MXN 21,650; convenio MXN 5,250)",
-        "u": "https://portales.sre.gob.mx/tramites-dgaj/art-27-constitucional/costos-y-tiempos"
+        "n": "DOF — Acuerdo SRE, 16 June 2026 (fideicomiso permit reduced from 5 to 3 business days)",
+        "u": "https://dof.gob.mx/nota_detalle.php?codigo=5790679&fecha=16/06/2026"
       },
       {
-        "n": "SRE — Permiso para constitución de fideicomiso (trámite oficial)",
-        "u": "https://portales.sre.gob.mx/tramites-dgaj/art-27-constitucional/permiso-para-constitucion-de-fideicomiso-sobre-inmuebles-localizados-dentro-de-la-zona-restringida"
-      },
-      {
-        "n": "DOF — Acuerdo de simplificación de trámites SRE, 16 de junio de 2026 (plazo de 3 días hábiles)",
-        "u": "https://sidof.segob.gob.mx/notas/5790679"
-      },
-      {
-        "n": "IRS — Revenue Ruling 2013-14 (Mexican land trust not a trust for US tax purposes)",
+        "n": "IRS — Revenue Ruling 2013-14",
         "u": "https://www.irs.gov/pub/irs-drop/rr-13-14.pdf"
+      },
+      {
+        "n": "SRE — Permiso para constitución de fideicomiso",
+        "u": "https://portales.sre.gob.mx/tramites-dgaj/art-27-constitucional/permiso-para-constitucion-de-fideicomiso-sobre-inmuebles-localizados-dentro-de-la-zona-restringida"
       }
     ],
     "mexico-temporary-resident-visa": [
@@ -3265,6 +3289,32 @@
       {
         "n": "ICP — UAE Golden Residency, off-plan purchase from an approved local company",
         "u": "https://icp.gov.ae/en/services/uae-golden-residency/"
+      }
+    ],
+    "greece-non-dom-regime": [
+      {
+        "n": "AADE — Tax incentives for new tax residents, articles 5A, 5B and 5C, manual dated 7 December 2026",
+        "u": "https://www.aade.gr/sites/default/files/2026-12/Enallaktiki-manual.pdf"
+      },
+      {
+        "n": "AADE — Decision A.1147/2026 on the article 5A procedure",
+        "u": "https://www.aade.gr/egkyklioi-kai-apofaseis/1147-17-07-2026"
+      },
+      {
+        "n": "Ministry of Finance — income taxation (articles 5A, 5B and 5C)",
+        "u": "https://minfin.gov.gr/en/tax-policy/tax-guide/income-taxation/"
+      },
+      {
+        "n": "IRS — United States income tax treaties A to Z, reviewed 15 December 2026 (Greece listed)",
+        "u": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z"
+      },
+      {
+        "n": "IRS — Report of Foreign Bank and Financial Accounts, reviewed 30 July 2026",
+        "u": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar"
+      },
+      {
+        "n": "IRS — Instructions for Form 8938, December 2026",
+        "u": "https://www.irs.gov/instructions/i8938"
       }
     ]
   },
