@@ -204,8 +204,8 @@
     "hash": "fe846421e510726e"
   },
   "croatia-guides": {
-    "date": "2026-11-12",
-    "hash": "9ee32e6f009144d5"
+    "date": "2026-12-22",
+    "hash": "773706173485069b"
   },
   "currency-exchange-buying-property-abroad": {
     "date": "2026-12-01",
@@ -264,12 +264,12 @@
     "hash": "e04d280e44eb0765"
   },
   "foreign-rental-income-us-tax": {
-    "date": "2026-12-18",
-    "hash": "9fcad69d5437629c"
+    "date": "2026-12-22",
+    "hash": "92d74c85c513614f"
   },
   "foreign-tax-credit-property-abroad": {
-    "date": "2026-07-24",
-    "hash": "d2b88945559f28cb"
+    "date": "2026-12-22",
+    "hash": "5df53f5db4972de9"
   },
   "form-8938-fatca-foreign-assets": {
     "date": "2026-12-17",
@@ -284,8 +284,8 @@
     "hash": "07f0cbe313959374"
   },
   "general-guides": {
-    "date": "2026-12-20",
-    "hash": "7a1aa5f8e71a84f5"
+    "date": "2026-12-22",
+    "hash": "17e094e1e5eb4e86"
   },
   "germany-guides": {
     "date": "2026-11-25",
@@ -474,6 +474,10 @@
   "power-of-attorney-buying-property-abroad": {
     "date": "2026-12-09",
     "hash": "e6e412bd0dee1988"
+  },
+  "property-management-abroad-us-owners": {
+    "date": "2026-12-22",
+    "hash": "1764b07362a494a5"
   },
   "property-scams-buying-abroad": {
     "date": "2026-12-20",

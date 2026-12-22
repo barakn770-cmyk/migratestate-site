@@ -536,7 +536,8 @@
     "hub": "general-guides.html",
     "template": "short-term-rental-rules-abroad.html",
     "keywords": "property management abroad absentee owner",
-    "angle": "Manager vetting, contract clauses, fee benchmarks, POA scope, banking and tax-agent setup per country."
+    "angle": "Manager vetting, contract clauses, fee benchmarks, POA scope, banking and tax-agent setup per country.",
+    "status": "done"
   },
   {
     "slug": "paraguay-residency-us-citizens",
