@@ -1053,8 +1053,8 @@
         "u": "https://www.irs.gov/publications/p527"
       },
       {
-        "n": "IRS — About Schedule E (Form 1040)",
-        "u": "https://www.irs.gov/forms-pubs/about-schedule-e-form-1040"
+        "n": "IRS — Yearly average currency exchange rates, reviewed 15 December 2026",
+        "u": "https://www.irs.gov/individuals/international-taxpayers/yearly-average-currency-exchange-rates"
       },
       {
         "n": "IRS — Publication 946, How to Depreciate Property (ADS for foreign property)",
@@ -1111,6 +1111,10 @@
       {
         "n": "26 U.S.C. §164(b)(6) — foreign real property tax exclusion (US Code, House Office of the Law Revision Counsel)",
         "u": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title26-section164"
+      },
+      {
+        "n": "IRS — Publication 551, Basis of Assets (transfer taxes in basis)",
+        "u": "https://www.irs.gov/publications/p551"
       }
     ],
     "capital-gains-property-abroad": [
@@ -2571,6 +2575,26 @@
       {
         "n": "Porezna uprava (Croatian Tax Administration) — Real Estate Tax, official rate range €0.60–€8.00/m²",
         "u": "https://porezna-uprava.gov.hr/en/real-estate-tax/7372"
+      },
+      {
+        "n": "Croatian Tax Administration — Real Estate Transfer Tax, 3%",
+        "u": "https://porezna-uprava.gov.hr/en/real-estate-transfer-tax-7368/7368"
+      },
+      {
+        "n": "Ministry of Justice — reciprocity list, USA by state",
+        "u": "https://mpudt.gov.hr/useful-information/acquisition-of-ownership-rights-in-real-estate-by-foreign-nationals/25361"
+      },
+      {
+        "n": "gov.hr — Real estate purchase for foreign nationals",
+        "u": "https://www.gov.hr/en/real-estate-purchase-for-foreign-nationals/1290"
+      },
+      {
+        "n": "Ministry of Foreign Affairs — temporary residence, including enjoyment of own property",
+        "u": "https://mvep.gov.hr/consular-information-116326/temporary-residence-116328/116328"
+      },
+      {
+        "n": "Croatian Tax Administration — VAT rates 0%, 5%, 13% and 25%",
+        "u": "https://porezna-uprava.gov.hr/en/vat/7362"
       }
     ],
     "spain-digital-nomad-visa": [
@@ -3315,6 +3339,32 @@
       {
         "n": "IRS — Instructions for Form 8938, December 2026",
         "u": "https://www.irs.gov/instructions/i8938"
+      }
+    ],
+    "property-management-abroad-us-owners": [
+      {
+        "n": "IRS — Publication 527, Residential Rental Property",
+        "u": "https://www.irs.gov/publications/p527"
+      },
+      {
+        "n": "IRS — 2026 Instructions for Schedule E, management fees and foreign address",
+        "u": "https://www.irs.gov/instructions/i1040se"
+      },
+      {
+        "n": "IRS — Report of Foreign Bank and Financial Accounts, reviewed 30 July 2026",
+        "u": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar"
+      },
+      {
+        "n": "IRS — Instructions for Form 8938, December 2026",
+        "u": "https://www.irs.gov/instructions/i8938"
+      },
+      {
+        "n": "IRS — Yearly average currency exchange rates, reviewed 15 December 2026",
+        "u": "https://www.irs.gov/individuals/international-taxpayers/yearly-average-currency-exchange-rates"
+      },
+      {
+        "n": "IRS — About Form 2848, Power of Attorney, reviewed 11 September 2026",
+        "u": "https://www.irs.gov/forms-pubs/about-form-2848"
       }
     ]
   },
