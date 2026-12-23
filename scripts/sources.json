@@ -151,8 +151,8 @@
         "u": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-10074"
       },
       {
-        "n": "Ministerio de Inclusión, Seguridad Social y Migraciones — Migraciones",
-        "u": "https://www.inclusion.gob.es/en/web/migraciones"
+        "n": "Ministerio de Inclusión — Sheet 6, non-lucrative residence, 400% of IPREM",
+        "u": "https://www.inclusion.gob.es/en/web/migraciones/w/autorizacion-inicial-de-residencia-temporal-no-lucrativa"
       },
       {
         "n": "Consulado General de España en Washington — Telework (Digital Nomad) Visa income requirements (2026)",
@@ -161,6 +161,14 @@
       {
         "n": "BOE — Real Decreto 126/2026, de 18 de febrero (Salario Mínimo Interprofesional 2026: €1,221/month)",
         "u": "https://www.boe.es/eli/es/rd/2026/02/18/126/con"
+      },
+      {
+        "n": "BOE — Ley Orgánica 1/2025, disposición final 21, investor visas left without content",
+        "u": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-76"
+      },
+      {
+        "n": "Real Decreto 806/2026 — dissolution of Congress and Senate, in force 6 October 2026",
+        "u": "https://www.boe.es/eli/es/rd/2026/10/05/806"
       }
     ],
     "spain-non-lucrative-visa": [
@@ -1153,12 +1161,20 @@
         "u": "https://www.irs.gov/instructions/i8949"
       },
       {
-        "n": "IRS — About Schedule D (Form 1040)",
-        "u": "https://www.irs.gov/forms-pubs/about-schedule-d-form-1040"
+        "n": "IRS — Yearly average currency exchange rates, reviewed 15 December 2026",
+        "u": "https://www.irs.gov/individuals/international-taxpayers/yearly-average-currency-exchange-rates"
       },
       {
         "n": "IRS — Rev. Proc. 2025-32 (2026 capital gains rate thresholds)",
         "u": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf"
+      },
+      {
+        "n": "26 USC 988 — foreign currency transactions, including subsection (e)",
+        "u": "https://www.govinfo.gov/content/pkg/USCODE-2023-title26/html/USCODE-2023-title26-subtitleA-chap1-subchapN-partIII-subpartJ-sec988.htm"
+      },
+      {
+        "n": "IRS — Publication 523, Selling Your Home",
+        "u": "https://www.irs.gov/publications/p523"
       }
     ],
     "section-121-exclusion-foreign-home-sale": [
@@ -1767,6 +1783,18 @@
       {
         "n": "UAE Government Portal (u.ae) — Golden Visa residence permit, Investors category durations",
         "u": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa"
+      },
+      {
+        "n": "Dubai Land Department — Property Sale Registration, seller 2% and buyer 2%",
+        "u": "https://dubailand.gov.ae/en/eservices/property-sale-registration/"
+      },
+      {
+        "n": "ICP — Golden Residency Guide, updated 16 December 2026",
+        "u": "https://icp.gov.ae/en/services/uae-golden-residency/"
+      },
+      {
+        "n": "Dubai Land Department — investor residence, sole owner regardless of value",
+        "u": "https://dubailand.gov.ae/en/eservices/request-for-investor-visa/"
       }
     ],
     "portugal-vs-spain-property-residency": [
@@ -2519,8 +2547,8 @@
         "u": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/irs/Pages/irs16.aspx"
       },
       {
-        "n": "Governo Regional da Madeira — official mirror of Lei Orgânica 1/2026 (nationality law)",
-        "u": "https://www.madeira.gov.pt//Portals/25/Documentos/Legislacao/Lei_Organica_1_2026.pdf"
+        "n": "Portal das Finanças — NHR repealed as of 1 January 2024",
+        "u": "https://info.portaldasfinancas.gov.pt/en/tax-information/getting-started-in-portugal/non-habitual-resident/register-as-a-non-habitual-resident/Pages/default.aspx"
       },
       {
         "n": "IRS — Foreign Earned Income Exclusion",
@@ -2531,8 +2559,8 @@
         "u": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill"
       },
       {
-        "n": "DGERT / Diário da República — Decreto-Lei fixing the 2026 national minimum wage (RMMG) at €920/month",
-        "u": "https://www.dgert.gov.pt/retribuicao-minima-mensal-garantida-para-2026"
+        "n": "Lei n.º 23/2007, artigo 61.º-B — visto de residência para trabalho remoto",
+        "u": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?artigo_id=920A0061B&nid=920&tabela=leis&pagina=1&ficha=1&so_miolo=&nversao="
       }
     ],
     "colombia-guides": [
@@ -3365,6 +3393,32 @@
       {
         "n": "IRS — About Form 2848, Power of Attorney, reviewed 11 September 2026",
         "u": "https://www.irs.gov/forms-pubs/about-form-2848"
+      }
+    ],
+    "paraguay-residency-us-citizens": [
+      {
+        "n": "Dirección Nacional de Migraciones — Residencia Temporal, Ley 6984/2022",
+        "u": "https://migraciones.gov.py/residencia-temporal/"
+      },
+      {
+        "n": "Dirección Nacional de Migraciones — cambio a Residencia Permanente, Ley 6984/2022",
+        "u": "https://migraciones.gov.py/residencia-permanente-para-el-cambio-de-categoria-de-residente-temporal/"
+      },
+      {
+        "n": "DNIT — Impuesto a la Renta Personal, rentas de fuente paraguaya",
+        "u": "https://www.dnit.gov.py/web/portal-institucional/irp"
+      },
+      {
+        "n": "IRS — United States income tax treaties A to Z, reviewed 15 December 2026",
+        "u": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z"
+      },
+      {
+        "n": "IRS — Report of Foreign Bank and Financial Accounts, reviewed 30 July 2026",
+        "u": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar"
+      },
+      {
+        "n": "IRS — IR-2025-103, 2026 foreign earned income exclusion $132,900",
+        "u": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill"
       }
     ]
   },
