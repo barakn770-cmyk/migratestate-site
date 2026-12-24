@@ -64,8 +64,8 @@
     "hash": "666ada3b899ea0b6"
   },
   "buying-property-costa-rica": {
-    "date": "2026-12-05",
-    "hash": "780495f39068d2c7"
+    "date": "2026-12-24",
+    "hash": "2e47169c5c71d476"
   },
   "buying-property-croatia": {
     "date": "2026-12-11",
@@ -188,8 +188,8 @@
     "hash": "ce391f6f9f9e1017"
   },
   "colombia-guides": {
-    "date": "2026-11-21",
-    "hash": "db90173d99629dec"
+    "date": "2026-12-24",
+    "hash": "37d322ba6e2bdd22"
   },
   "contact": {
     "date": "2026-09-05",
@@ -240,8 +240,8 @@
     "hash": "7fbdc512af0e6f67"
   },
   "fbar-foreign-property-owners": {
-    "date": "2026-12-18",
-    "hash": "1464b83393a69c9b"
+    "date": "2026-12-24",
+    "hash": "3e795c67fb6d8070"
   },
   "fideicomiso": {
     "date": "2026-12-21",
@@ -284,8 +284,8 @@
     "hash": "07f0cbe313959374"
   },
   "general-guides": {
-    "date": "2026-12-23",
-    "hash": "fd2edf58f5c98b0e"
+    "date": "2026-12-24",
+    "hash": "89593468bf86deaf"
   },
   "germany-guides": {
     "date": "2026-11-25",
@@ -555,6 +555,10 @@
     "date": "2026-12-10",
     "hash": "ca3eca13f316b117"
   },
+  "streamlined-filing-foreign-property": {
+    "date": "2026-12-24",
+    "hash": "ed1ee0870e0d10b3"
+  },
   "tax-residency-183-day-rule": {
     "date": "2026-12-02",
     "hash": "7458f7b6bbbccefe"
@@ -568,8 +572,8 @@
     "hash": "72bdea812a5215b6"
   },
   "transfer-money-abroad-property": {
-    "date": "2026-11-29",
-    "hash": "9e4a48a6d07f870a"
+    "date": "2026-12-24",
+    "hash": "3edc57dcb14be0f3"
   },
   "turkey-guides": {
     "date": "2026-12-01",
@@ -596,7 +600,7 @@
     "hash": "f4e5e2b15d27def0"
   },
   "us-taxes-property-mexico": {
-    "date": "2026-09-21",
-    "hash": "fe66e5723e6013a7"
+    "date": "2026-12-24",
+    "hash": "20b117b091d5f05d"
   }
 }

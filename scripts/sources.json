@@ -549,16 +549,24 @@
         "u": "https://www.irs.gov/pub/irs-drop/rr-13-14.pdf"
       },
       {
-        "n": "IRS — About Form 3520 (foreign trusts)",
-        "u": "https://www.irs.gov/forms-pubs/about-form-3520"
+        "n": "Ley del ISR, articles 158 and 160, last reform 13 November 2026",
+        "u": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf"
       },
       {
-        "n": "SAT — Servicio de Administración Tributaria",
-        "u": "https://www.sat.gob.mx/"
+        "n": "SAT — Anexo 8, RMF 2026, article 152 tariff maximum 35%",
+        "u": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/anexos/Anexo-8-RMF-2026_DOF-28122025.pdf"
       },
       {
-        "n": "IRS — US–Mexico income tax treaty (treaties A to Z)",
-        "u": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z"
+        "n": "Constitución, article 27 — 100 km borders and 50 km coasts",
+        "u": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf"
+      },
+      {
+        "n": "IRS — Instructions for Form 8938, December 2026",
+        "u": "https://www.irs.gov/instructions/i8938"
+      },
+      {
+        "n": "IRS — Publication 946, 30-year ADS for foreign residential rental property",
+        "u": "https://www.irs.gov/publications/p946"
       }
     ],
     "selling-property-mexico-us-citizen": [
@@ -581,20 +589,28 @@
     ],
     "buying-property-costa-rica": [
       {
-        "n": "Dirección General de Migración y Extranjería (Costa Rica)",
-        "u": "https://www.migracion.go.cr/"
+        "n": "Ministerio de Hacienda — Impuesto Solidario 2026, ₡143 million",
+        "u": "https://www.hacienda.go.cr/docs/Aviso_informativo_vencimiento_Impuesto_Solidario_2026.pdf"
       },
       {
-        "n": "Ministerio de Hacienda (Costa Rica)",
-        "u": "https://www.hacienda.go.cr/"
+        "n": "Ley 7509, article 23 — property tax 0.25%",
+        "u": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?nValor1=1&nValor2=26598&nValor3=89982&param1=NRTC"
       },
       {
-        "n": "Registro Nacional (Costa Rica property registry)",
-        "u": "https://www.rnpdigital.com/"
+        "n": "Ministerio de Hacienda — transfer tax 1.5%",
+        "u": "https://www.hacienda.go.cr/docs/ProyectoresImpuestogananciasytraspasoBI.pdf"
       },
       {
-        "n": "SCIJ — Sistema Costarricense de Información Jurídica (statutes)",
-        "u": "https://www.pgrweb.go.cr/scij/"
+        "n": "Ley del Impuesto sobre la Renta, article 31 ter — 15% and 2.25%",
+        "u": "http://www.pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?nValor1=1&nValor2=10969&nValor3=128396&param1=NRTC&strTipM=TC"
+      },
+      {
+        "n": "26 USC 988(e) — personal transactions",
+        "u": "https://www.govinfo.gov/content/pkg/USCODE-2023-title26/html/USCODE-2023-title26-subtitleA-chap1-subchapN-partIII-subpartJ-sec988.htm"
+      },
+      {
+        "n": "IRS — Instructions for Form 5471, $10,000 penalty",
+        "u": "https://www.irs.gov/instructions/i5471"
       }
     ],
     "buying-property-panama": [
@@ -1279,28 +1295,28 @@
     ],
     "transfer-money-abroad-property": [
       {
-        "n": "FinCEN — Bank Secrecy Act requirements (currency transaction reporting)",
-        "u": "https://www.fincen.gov/"
+        "n": "26 USC 4475 — remittance transfer tax, cash and similar instruments",
+        "u": "https://uscode.house.gov/us/usc/t26/s4475/"
       },
       {
-        "n": "IRS — About Form 3520 (reporting large foreign gifts)",
-        "u": "https://www.irs.gov/forms-pubs/about-form-3520"
+        "n": "31 CFR 1010.311 — currency transaction reports over $10,000",
+        "u": "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1010/subpart-C/section-1010.311"
       },
       {
-        "n": "IRS — FBAR requirements for accounts used in the purchase",
+        "n": "IRS — FBAR requirements, reviewed 30 July 2026",
         "u": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar"
       },
       {
-        "n": "OFAC — Sanctions programs and country information",
-        "u": "https://ofac.treasury.gov/sanctions-programs-and-country-information"
+        "n": "IRS — Instructions for Form 8938, December 2026",
+        "u": "https://www.irs.gov/instructions/i8938"
       },
       {
-        "n": "IRS — Remittance Transfer Excise Tax (One Big Beautiful Bill, effective Jan. 1, 2026)",
+        "n": "IRS — IR-2026-48, proposed remittance-tax regulations",
         "u": "https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-on-the-new-remittance-transfer-tax-established-under-the-one-big-beautiful-bill"
       },
       {
-        "n": "Federal Register — FinCEN Inflation Adjustment of FBAR Civil Monetary Penalties",
-        "u": "https://www.federalregister.gov/documents/2025/01/17/2025-01374/financial-crimes-enforcement-network-inflation-adjustment-of-civil-monetary-penalties"
+        "n": "31 CFR 1010.821 — FBAR penalty amounts",
+        "u": "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1010/subpart-H/section-1010.821"
       }
     ],
     "inheritance-tax-property-abroad": [
@@ -2565,8 +2581,28 @@
     ],
     "colombia-guides": [
       {
-        "n": "Presidencia de Colombia — Decreto 0159 de 19 de febrero de 2026 (salario mínimo transitorio COP 1.750.905)",
-        "u": "https://dapre.presidencia.gov.co/normativa/normativa/DECRETO%20No.%200159%20DEL%2019%20DE%20FEBRERO%20DE%202026.pdf"
+        "n": "Presidencia — Decreto 1469 de 29 de diciembre de 2025, salario mínimo 2026 COP 1.750.905",
+        "u": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_1469_2025.htm"
+      },
+      {
+        "n": "Consejo de Estado — 17 July 2026 notice, December 2025 decree remains in force",
+        "u": "https://www.consejodeestado.gov.co/noticias/index.php"
+      },
+      {
+        "n": "Cancillería — Visa M Inversionista, 350 SMLMV",
+        "u": "https://www.cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/visa/tipos-de-visa"
+      },
+      {
+        "n": "DIAN — Resolución 238 de 2025, UVT 2026 COP 52,374",
+        "u": "https://normograma.dian.gov.co/dian/compilacion/docs/resolucion_dian_0238_2025.htm"
+      },
+      {
+        "n": "DIAN — comunicado 128 de 2025, patrimonio 72,000 UVT = COP 3,770,928,000",
+        "u": "https://www.dian.gov.co/Prensa/Paginas/NG-Comunicado-de-Prensa-128-2025.aspx"
+      },
+      {
+        "n": "IRS — United States income tax treaties A to Z, reviewed 15 December 2026",
+        "u": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z"
       }
     ],
     "cyprus-guides": [
@@ -3419,6 +3455,32 @@
       {
         "n": "IRS — IR-2025-103, 2026 foreign earned income exclusion $132,900",
         "u": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill"
+      }
+    ],
+    "streamlined-filing-foreign-property": [
+      {
+        "n": "IRS — Streamlined filing compliance procedures, reviewed 11 July 2026",
+        "u": "https://www.irs.gov/individuals/international-taxpayers/streamlined-filing-compliance-procedures"
+      },
+      {
+        "n": "IRS — Streamlined foreign offshore procedures, reviewed 11 July 2026",
+        "u": "https://www.irs.gov/individuals/international-taxpayers/u-s-taxpayers-residing-outside-the-united-states"
+      },
+      {
+        "n": "IRS — Streamlined domestic offshore procedures, reviewed 10 July 2026",
+        "u": "https://www.irs.gov/individuals/international-taxpayers/u-s-taxpayers-residing-in-the-united-states"
+      },
+      {
+        "n": "IRS — FBAR requirements, reviewed 30 July 2026",
+        "u": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar"
+      },
+      {
+        "n": "IRS — Instructions for Form 8938, December 2026",
+        "u": "https://www.irs.gov/instructions/i8938"
+      },
+      {
+        "n": "IRS — Basic questions and answers on Form 8938, reviewed 17 August 2026",
+        "u": "https://www.irs.gov/businesses/corporations/basic-questions-and-answers-on-form-8938"
       }
     ]
   },
