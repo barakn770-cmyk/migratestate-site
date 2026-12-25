@@ -2119,12 +2119,12 @@
     ],
     "mexico-vs-costa-rica-vs-panama-property": [
       {
-        "n": "IRS — Revenue Ruling 2013-14 (Mexican fideicomiso not a foreign trust)",
-        "u": "https://www.irs.gov/pub/foia/ig/wi/wi-21-0720-0808_redacted.pdf"
+        "n": "IRS — Revenue Ruling 2013-14, Mexican land trust is not a trust",
+        "u": "https://www.irs.gov/pub/irs-drop/rr-13-14.pdf"
       },
       {
-        "n": "Panama — Ley 66 de 2017 (IBI property-tax exemption up to $120,000)",
-        "u": "https://www.gacetaoficial.gob.pa/"
+        "n": "DGI Panama — impuesto de inmueble, primary-residence and general scales",
+        "u": "https://dgi.mef.gob.pa/INM/INM"
       },
       {
         "n": "Costa Rica — SCIJ (Sistema Costarricense de Información Jurídica), Ley del Impuesto sobre la Renta (territorial principle)",
@@ -2133,6 +2133,14 @@
       {
         "n": "Código Fiscal de la Federación, Artículo 9 — Cámara de Diputados",
         "u": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf"
+      },
+      {
+        "n": "Constitución Política de los Estados Unidos Mexicanos, artículo 27 — Cámara de Diputados",
+        "u": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf"
+      },
+      {
+        "n": "Servicio Nacional de Migración — requisitos jubilado pensionado, B/.1,000 and B/.750",
+        "u": "https://www.migracion.gob.pa/wp-content/uploads/2026/04/PE2.pdf"
       }
     ],
     "dubai-vs-cyprus-property-residency": [
@@ -2607,8 +2615,24 @@
     ],
     "cyprus-guides": [
       {
-        "n": "Department of the Registrar of Companies — repeal of stamp duty from 1 January 2026, Law 239(I)/2025",
-        "u": "https://www.companies.gov.cy/en/knowledgebase/news/repeal-of-the-stamp-usies-laws-of-1963-to-2025-law-no-239-i-2025"
+        "n": "Cyprus Registrar of Companies — stamp duty laws repealed from 1 January 2026, Law 239(I)/2025",
+        "u": "https://www.companies.gov.cy/en/knowledgebase/news/repeal-of-the-stamp-duties-laws-of-1963-to-2025-law-no-239-i-2025"
+      },
+      {
+        "n": "Department of Lands and Surveys — sale transfer fees 3%, 5% and 8%, and the 50% discount",
+        "u": "https://portal.dls.moi.gov.cy/en/application_forms/polisi-antallagi/"
+      },
+      {
+        "n": "Tax Department — capital gains 20% and 2026 lifetime exemptions €30,000 / €50,000 / €150,000",
+        "u": "https://www.gov.cy/mof-tax/documents/kefalaioychika-kerdi/"
+      },
+      {
+        "n": "Tax Department — immovable property tax abolished from 1 January 2017",
+        "u": "https://www.gov.cy/mof-tax/documents/foros-akinitis-idioktisias/"
+      },
+      {
+        "n": "Migration Department — Immigration Permits for Investors, 4th revision, May 2023",
+        "u": "https://www.gov.cy/mip-md/en/documents/companies-investors-permanent-residence-3/immigration-permits-for-investors/"
       }
     ],
     "dominican-republic-guides": [
@@ -2619,6 +2643,22 @@
       {
         "n": "DGII — Ley 30-26",
         "u": "https://dgii.gov.do/legislacion/leyesTributarias/Documents/Codigo%20Tributario%20y%20Leyes%20que%20lo%20modifican%20y%20complementan/30-26.pdf"
+      },
+      {
+        "n": "DGII — Impuesto al Patrimonio Inmobiliario, 1% above RD$10,695,494",
+        "u": "https://dgii.gov.do/cicloContribuyente/obligacionesTributarias/principalesImpuestos/Paginas/impuestoPatrimonioInmobiliario.aspx"
+      },
+      {
+        "n": "Banco Central — selling rate RD$61.1326 on 24 December 2026",
+        "u": "https://www.bancentral.gov.do/"
+      },
+      {
+        "n": "Dirección General de Migración — investor residence, minimum US$200,000",
+        "u": "https://migracion.gob.do/servicio/solicitud-de-residencia-en-calidad-de-inversionista/"
+      },
+      {
+        "n": "DGII — transfer tax 3%",
+        "u": "https://dgii.gov.do/publicacionesOficiales/bibliotecaVirtual/registrados/otros/Documents/Brochure%20Transferencia%20de%20Inmueble.pdf"
       }
     ],
     "costa-rica-guides": [
@@ -2633,6 +2673,18 @@
       {
         "n": "SCIJ — Decreto Ejecutivo 43926, artículo 4 (inversión mínima US$150,000)",
         "u": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?nValor1=1&nValor2=98909&nValor3=134910&param1=NRTC&strTipM=TC"
+      },
+      {
+        "n": "Imprenta Nacional — La Gaceta, Alcance 28, 23 February 2023, Decreto Ejecutivo 43926 articles 4 and 7",
+        "u": "https://www.imprentanacional.go.cr/pub/2023/02/23/ALCA28_23_02_2023.pdf"
+      },
+      {
+        "n": "Ministerio de Hacienda — Impuesto Solidario 2026, ₡143 million",
+        "u": "https://www.hacienda.go.cr/docs/Aviso_informativo_vencimiento_Impuesto_Solidario_2026.pdf"
+      },
+      {
+        "n": "26 USC 988 — personal-transaction exclusion",
+        "u": "https://www.govinfo.gov/content/pkg/USCODE-2023-title26/html/USCODE-2023-title26-subtitleA-chap1-subchapN-partIII-subpartJ-sec988.htm"
       }
     ],
     "croatia-guides": [
@@ -3481,6 +3533,32 @@
       {
         "n": "IRS — Basic questions and answers on Form 8938, reviewed 17 August 2026",
         "u": "https://www.irs.gov/businesses/corporations/basic-questions-and-answers-on-form-8938"
+      }
+    ],
+    "retiring-abroad-property-checklist": [
+      {
+        "n": "Medicare.gov — Travel outside the U.S.",
+        "u": "https://www.medicare.gov/coverage/travel-outside-the-u.s."
+      },
+      {
+        "n": "Social Security — Your Payments While You Are Outside the United States, Publication 05-10137",
+        "u": "https://www.ssa.gov/pubs/EN-05-10137.pdf"
+      },
+      {
+        "n": "IRS — FBAR requirements, reviewed 30 July 2026",
+        "u": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar"
+      },
+      {
+        "n": "IRS — Instructions for Form 8938, December 2026",
+        "u": "https://www.irs.gov/instructions/i8938"
+      },
+      {
+        "n": "CDC — Bringing a Dog into the U.S.",
+        "u": "https://www.cdc.gov/importation/dogs/index.html"
+      },
+      {
+        "n": "IRS — Publication 523, Selling Your Home",
+        "u": "https://www.irs.gov/publications/p523"
       }
     ]
   },
