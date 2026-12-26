@@ -59,12 +59,24 @@
         "u": "https://eportugal.gov.pt/en/servicos/pedir-o-numero-de-identificacao-fiscal-para-pessoa-singular"
       },
       {
-        "n": "Portal das Finanças (Autoridade Tributária e Aduaneira)",
-        "u": "https://www.portaldasfinancas.gov.pt/"
+        "n": "Autoridade Tributária — representação fiscal, 15-day choice after a tax relationship",
+        "u": "https://info.portaldasfinancas.gov.pt/pt/apoio_ao_contribuinte/Cidadaos/Dados_pessoais_familia/Dados_pessoais/Representacao/Paginas/default.aspx"
       },
       {
         "n": "Portal das Finanças — Imposto anual: IMI e AIMI (rates and brackets)",
         "u": "https://info.portaldasfinancas.gov.pt/pt/apoio_ao_contribuinte/Cidadaos/Casa_e_propriedades/Imposto_anual/Paginas/default.aspx"
+      },
+      {
+        "n": "Autoridade Tributária — NIF leaflet for non-resident foreign citizens",
+        "u": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/Folhetos_informativos/Documents/Atribuicao_de_NIF_a_cidadaos_estrangeiros_nao_residentes.pdf"
+      },
+      {
+        "n": "Autoridade Tributária — Sistema Fiscal Português, taxas aplicáveis 2026 (AIMI after the €600,000 deduction)",
+        "u": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/Folhetos_informativos/Documents/SFP-Taxas-2026.pdf"
+      },
+      {
+        "n": "Portal das Finanças — NHR repealed as of 1 January 2024",
+        "u": "https://info.portaldasfinancas.gov.pt/en/tax-information/getting-started-in-portugal/non-habitual-resident/register-as-a-non-habitual-resident/Pages/default.aspx"
       }
     ],
     "buying-property-portugal": [
@@ -527,10 +539,6 @@
         "u": "https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-de-las-decisiones-de-politica-monetaria/%7B43236252-D06E-5231-27E8-058810A86A52%7D.pdf"
       },
       {
-        "n": "CONDUSEF — financial-consumer protection (mortgage comparison)",
-        "u": "https://www.condusef.gob.mx/"
-      },
-      {
         "n": "IRS — Publication 936, Home Mortgage Interest Deduction",
         "u": "https://www.irs.gov/publications/p936"
       },
@@ -541,6 +549,14 @@
       {
         "n": "Cámara de Diputados — Ley para la Transparencia y Ordenamiento de los Servicios Financieros",
         "u": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LTOSF.pdf"
+      },
+      {
+        "n": "Banco de México — monetary policy statement, 17 December 2026, target held at 6.25%",
+        "u": "https://www.banxico.org.mx/publications-and-press/announcements-of-monetary-policy-decisions/%7B2954585B-EE9C-3D26-2139-0C732DF119DE%7D.pdf"
+      },
+      {
+        "n": "26 USC 988 — foreign currency transactions, subsection (e)",
+        "u": "https://www.govinfo.gov/content/pkg/USCODE-2023-title26/html/USCODE-2023-title26-subtitleA-chap1-subchapN-partIII-subpartJ-sec988.htm"
       }
     ],
     "us-taxes-property-mexico": [
@@ -1903,8 +1919,8 @@
     ],
     "france-guides": [
       {
-        "n": "Direction générale des Finances publiques — IFI 2026 (formulaire 2042-IFI)",
-        "u": "https://www.impots.gouv.fr/sites/default/files/formulaires/2042-ifi/2026/2042-ifi_5480.pdf"
+        "n": "BOFiP — BOI-PAT-IFI-40-10, IFI scale under CGI article 977",
+        "u": "https://bofip.impots.gouv.fr/bofip/11319-PGP.html/identifiant=BOI-PAT-IFI-40-10-20180608"
       },
       {
         "n": "Légifrance — CGI art. 964 (IFI, threshold €1,300,000)",
@@ -1913,6 +1929,14 @@
       {
         "n": "BOFIP — ACTU-2025-00129 (departmental transfer-tax ceiling through 31 March 2028)",
         "u": "https://bofip.impots.gouv.fr/bofip/14771-PGP.html/ACTU-2025-00129"
+      },
+      {
+        "n": "Service-Public — IFI threshold €1,300,000, verified 6 March 2026",
+        "u": "https://www.service-public.fr/particuliers/vosdroits/F563"
+      },
+      {
+        "n": "European Commission — Schengen short stays of up to 90 days in 180",
+        "u": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas_en"
       }
     ],
     "germany-guides": [
@@ -2733,6 +2757,10 @@
       {
         "n": "BOE — Código Civil, Art. 22 (residency periods for Spanish naturalisation)",
         "u": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763"
+      },
+      {
+        "n": "Spanish Consulate in Washington — telework visa, 2026 income amounts",
+        "u": "https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Telework-visa.aspx"
       }
     ],
     "self-directed-ira-foreign-real-estate": [
@@ -3559,6 +3587,32 @@
       {
         "n": "IRS — Publication 523, Selling Your Home",
         "u": "https://www.irs.gov/publications/p523"
+      }
+    ],
+    "buying-property-albania": [
+      {
+        "n": "National Diaspora Agency — ownership, building plots, and the agricultural-land lease",
+        "u": "https://akd.gov.al/pronesia/"
+      },
+      {
+        "n": "Albanian Investment Development Agency — Albania Calls 2023",
+        "u": "https://aida.gov.al/wp-content/uploads/2024/01/Albania_Calls_2023.pdf"
+      },
+      {
+        "n": "Tax Administration — joint instruction no. 29, 15 percent tax on the transfer gain",
+        "u": "https://tatime.gov.al/wp-content/uploads/2026/09/UDHEZIM-I-PERBASHKET-Nr.-29-date-30.7.2018-PER-TATIMIN-E-KALIMIT-TE-SE-DREJTES-SE-PRONESISE-SE-PALUAJTSHME.pdf"
+      },
+      {
+        "n": "State Cadastre Agency — registration FAQ",
+        "u": "https://www.ashk.gov.al/pyetje-te-shpeshta/"
+      },
+      {
+        "n": "IRS — United States income tax treaties A to Z, reviewed 15 December 2026",
+        "u": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z"
+      },
+      {
+        "n": "IRS — Form 8938 questions, foreign real estate not reported",
+        "u": "https://www.irs.gov/businesses/corporations/basic-questions-and-answers-on-form-8938"
       }
     ]
   },
