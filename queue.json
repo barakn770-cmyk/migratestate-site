@@ -574,5 +574,41 @@
     "keywords": "buying property albania foreigner",
     "angle": "Apartment ownership open, land restrictions/workarounds, Riviera boom, title-verification caution (post-communist restitution).",
     "status": "done"
+  },
+  {
+    "slug": "buying-property-serbia",
+    "title": "Buying Property in Serbia as a Foreigner",
+    "hub": "general-guides.html",
+    "template": "buying-property-croatia.html",
+    "keywords": "buying property serbia foreigner",
+    "angle": "Reciprocity explanation from the Ministry of Justice, agricultural-land ownership rule, 2.5 percent transfer tax, cadastre passport number, US reporting.",
+    "status": "done"
+  },
+  {
+    "slug": "buying-property-bosnia",
+    "title": "Buying Property in Bosnia and Herzegovina as a Foreigner",
+    "hub": "general-guides.html",
+    "template": "buying-property-croatia.html",
+    "keywords": "buying property bosnia foreigner",
+    "angle": "Entity-level ownership rules, reciprocity, transfer tax, and US reporting. Cite official entity and state sources only.",
+    "status": "pending"
+  },
+  {
+    "slug": "buying-property-north-macedonia",
+    "title": "Buying Property in North Macedonia as a Foreigner",
+    "hub": "general-guides.html",
+    "template": "buying-property-croatia.html",
+    "keywords": "buying property north macedonia foreigner",
+    "angle": "Foreign ownership conditions, cadastre registration, transfer tax, and US reporting. Cite official sources only.",
+    "status": "pending"
+  },
+  {
+    "slug": "buying-property-bulgaria",
+    "title": "Buying Property in Bulgaria as a Foreigner",
+    "hub": "general-guides.html",
+    "template": "buying-property-croatia.html",
+    "keywords": "buying property bulgaria foreigner",
+    "angle": "EU ownership of buildings versus land, local tax, and US reporting. Cite official sources only.",
+    "status": "pending"
   }
 ]

@@ -1487,6 +1487,14 @@
       {
         "n": "IRS — Rev. Proc. 2025-32 (2026 inflation adjustments, §4.38 §877A exclusion)",
         "u": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf"
+      },
+      {
+        "n": "Federal Register — CLN fee reduced to $450, effective 13 April 2026",
+        "u": "https://www.federalregister.gov/documents/2026/03/13/2026-04931/schedule-of-fees-for-consular-services-fee-for-administrative-processing-of-request-for-certificate"
+      },
+      {
+        "n": "Antigua and Barbuda CIU — National Development Fund contribution US$230,000",
+        "u": "https://cip.gov.ag/investment-options/ndf/"
       }
     ],
     "best-golden-visa-for-americans": [
@@ -1941,24 +1949,28 @@
     ],
     "germany-guides": [
       {
-        "n": "Bundesfinanzhof — decision upholding the 2025 Grundsteuer reform (12 Nov 2025)",
-        "u": "https://www.bundesfinanzhof.de/en/entscheidungen/entscheidungen-online/decision-detail/STRE202620008/"
+        "n": "Make it in Germany — housing: purchase costs named, no nationality ban printed",
+        "u": "https://www.make-it-in-germany.com/en/arriving-living/getting-started/housing-registration"
       },
       {
-        "n": "Gesetze im Internet — EStG § 23 (private Veräußerungsgeschäfte)",
-        "u": "https://www.gesetze-im-internet.de/estg/__23.html"
+        "n": "Gesetze im Internet — GrdstVG § 2 (approval of agricultural and forestry transfers)",
+        "u": "https://www.gesetze-im-internet.de/grdstvg/__2.html"
+      },
+      {
+        "n": "Bundesministerium der Finanzen — Grundsteuer levied under the new rules from 1 January 2025",
+        "u": "https://www.bundesfinanzministerium.de/Content/DE/FAQ/faq-die-neue-grundsteuer.html"
       },
       {
         "n": "Gesetze im Internet — GrEStG § 11 (statutory 3.5% rate)",
         "u": "https://www.gesetze-im-internet.de/grestg_1983/__11.html"
       },
       {
-        "n": "Bayerisches Landesamt für Steuern — Grunderwerbsteuer 3.5%",
-        "u": "https://www.lfst.bayern.de/steuerinfos/haeufig-gestellte-fragen/grunderwerbsteuer"
-      },
-      {
         "n": "Finanzämter Nordrhein-Westfalen — Grunderwerbsteuer 6.5% from 1 January 2015",
         "u": "https://www.finanzamt.nrw.de/steuerinfos/privatpersonen/haus-und-grund/grunderwerbsteuer-wissenswertes-beim-grundstuecks-oder"
+      },
+      {
+        "n": "Gesetze im Internet — EStG § 23 (private Veräußerungsgeschäfte)",
+        "u": "https://www.gesetze-im-internet.de/estg/__23.html"
       }
     ],
     "thailand-ltr-visa": [
@@ -2803,8 +2815,8 @@
         "u": "https://www.agenziaentrate.gov.it/portale/imposta-sul-reddito-delle-persone-fisiche-irpef-/aliquote-e-calcolo-dell-irpef"
       },
       {
-        "n": "IRS — Topic no. 701, Sale of your home (Section 121)",
-        "u": "https://www.irs.gov/taxtopics/tc701"
+        "n": "26 USC 988(e) — personal-transaction exclusion",
+        "u": "https://www.govinfo.gov/content/pkg/USCODE-2023-title26/html/USCODE-2023-title26-subtitleA-chap1-subchapN-partIII-subpartJ-sec988.htm"
       }
     ],
     "us-estate-tax-foreign-property": [
@@ -3613,6 +3625,32 @@
       {
         "n": "IRS — Form 8938 questions, foreign real estate not reported",
         "u": "https://www.irs.gov/businesses/corporations/basic-questions-and-answers-on-form-8938"
+      }
+    ],
+    "buying-property-serbia": [
+      {
+        "n": "Ministry of Justice — reciprocity explanation for foreigners acquiring immovable property",
+        "u": "https://mpravde.gov.rs/medjunarodna-pravna-pomoc-1"
+      },
+      {
+        "n": "Administration for Agricultural Land — Law on Agricultural Land, foreign-owner rule",
+        "u": "https://upz.minpolj.gov.rs/sadrzaj/download/zakoni/zakon_o_poljoprivrednom_zemljistu_preciscen_tekst_cir1.pdf"
+      },
+      {
+        "n": "Tax Administration — transfer of absolute rights, September 2026 informer, 2.5%",
+        "u": "https://purs.gov.rs/upload/media/2026/9/8/760942/%D0%9F%D0%BE%D1%80%D0%B5%D0%B7_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B5%D0%BD%D0%BE%D1%81_%D0%B0%D0%BF%D1%81%D0%BE%D0%BB%D1%83%D1%82%D0%BD%D0%B8%D1%85_%D0%BF%D1%80%D0%B0%D0%B2%D0%B0_%D0%BA%D0%BE%D0%B4_%D0%BF%D1%80%D0%BE%D0%BC%D0%B5%D1%82%D0%B0_%D0%BD%D0%B5%D0%BF%D0%BE%D0%BA%D1%80%D0%B5%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%A1%D0%95%D0%9F%D0%A2%D0%95%D0%9C%D0%91%D0%90%D0%A0_2026.pdf"
+      },
+      {
+        "n": "Republic Geodetic Authority — cadastre registration law, foreigner identified by travel document",
+        "u": "https://www.rgz.gov.rs/content/docs/000/000/006/Zakon%20o%20postupku%20upisa%20u%20katastar%20nepokretnosti%20i%20vodova%2041_18.15_20.pdf"
+      },
+      {
+        "n": "Ministry of Finance — Law on Foreign Exchange Operations, article 12",
+        "u": "https://www.mfin.gov.rs/upload/media/KamiGh_62d6602ea0f3f.pdf"
+      },
+      {
+        "n": "IRS — United States income tax treaties A to Z, reviewed 15 December 2026",
+        "u": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z"
       }
     ]
   },
