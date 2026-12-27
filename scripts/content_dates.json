@@ -36,8 +36,8 @@
     "hash": "8eb34f5cb9d1d816"
   },
   "buying-property-albania": {
-    "date": "2026-12-26",
-    "hash": "83b0923a845ba705"
+    "date": "2026-12-27",
+    "hash": "140c0e7f0832a6fa"
   },
   "buying-property-algarve": {
     "date": "2026-12-11",
@@ -72,8 +72,8 @@
     "hash": "2e47169c5c71d476"
   },
   "buying-property-croatia": {
-    "date": "2026-12-26",
-    "hash": "324520727441661e"
+    "date": "2026-12-27",
+    "hash": "06b824524a7bd136"
   },
   "buying-property-cyprus": {
     "date": "2026-12-12",
@@ -154,6 +154,10 @@
   "buying-property-san-miguel-de-allende": {
     "date": "2026-12-20",
     "hash": "ae397b4fba185c72"
+  },
+  "buying-property-serbia": {
+    "date": "2026-12-27",
+    "hash": "8b17abfbf0be78b5"
   },
   "buying-property-spain": {
     "date": "2026-12-16",
@@ -288,12 +292,12 @@
     "hash": "ca1dbe74bb493735"
   },
   "general-guides": {
-    "date": "2026-12-26",
-    "hash": "66ef99c0bd2e4769"
+    "date": "2026-12-27",
+    "hash": "2b1d6976e0b05019"
   },
   "germany-guides": {
-    "date": "2026-11-25",
-    "hash": "41cba5d84a86b031"
+    "date": "2026-12-27",
+    "hash": "45bc5d54b660623d"
   },
   "get-started": {
     "date": "2026-11-12",
@@ -524,8 +528,8 @@
     "hash": "6ef77f38478656b6"
   },
   "selling-property-italy-us-citizen": {
-    "date": "2026-11-25",
-    "hash": "4ef0abb0149eea36"
+    "date": "2026-12-27",
+    "hash": "6c037835201e4724"
   },
   "selling-property-mexico-us-citizen": {
     "date": "2026-12-09",
