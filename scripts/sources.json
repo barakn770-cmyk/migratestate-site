@@ -245,8 +245,8 @@
         "u": "https://minfin.gov.gr/en/tax-policy/tax-guide/income-taxation/"
       },
       {
-        "n": "AADE — Tax incentives for new tax residents, 12 November 2025 (Art. 5A and 5B)",
-        "u": "https://www.aade.gr/sites/default/files/2025-11/forologika_kinitra_ENG.pdf"
+        "n": "Ministry of Interior — Citizenship Code compilation, seven continuous years of lawful residence",
+        "u": "https://www.ypes.gr/special-secr-for-citizenship/geniki-diefthynsi-ithageneias-nomiko-plaisio/kodikas-ellinikis-ithageneias"
       },
       {
         "n": "Ministry of Migration — English Golden Visa page (last modified 2 September 2022; €2,000 and €16 still printed)",
@@ -303,8 +303,8 @@
     ],
     "greece-vs-portugal-golden-visa": [
       {
-        "n": "Ministry of Migration and Asylum (Greece)",
-        "u": "https://migration.gov.gr/en/"
+        "n": "AIMA — investment residence, 7 days in the first year and 14 days thereafter",
+        "u": "https://aima.gov.pt/pt/viver/autorizacao-de-residencia-para-investimento-art-90-o-a"
       },
       {
         "n": "AIMA — Portal ARI (Portugal)",
@@ -1783,6 +1783,10 @@
       {
         "n": "Ministry of Economy and Finance — Income taxation (Greek rates and tax residency)",
         "u": "https://minfin.gov.gr/en/tax-policy/tax-guide/income-taxation/"
+      },
+      {
+        "n": "Ministry of Interior — Citizenship Code compilation, seven continuous years",
+        "u": "https://www.ypes.gr/special-secr-for-citizenship/geniki-diefthynsi-ithageneias-nomiko-plaisio/kodikas-ellinikis-ithageneias"
       }
     ],
     "malaysia-mm2h-visa": [
@@ -3647,6 +3651,32 @@
       {
         "n": "Ministry of Finance — Law on Foreign Exchange Operations, article 12",
         "u": "https://www.mfin.gov.rs/upload/media/KamiGh_62d6602ea0f3f.pdf"
+      },
+      {
+        "n": "IRS — United States income tax treaties A to Z, reviewed 15 December 2026",
+        "u": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z"
+      }
+    ],
+    "buying-property-bosnia": [
+      {
+        "n": "Federation of Bosnia and Herzegovina — Law on Real Rights, article 15",
+        "u": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/26bos.html"
+      },
+      {
+        "n": "Federal Ministry of Justice — reciprocity list, 27 July 2023, United States row",
+        "u": "https://fmp.gov.ba/wp-content/uploads/2025/10/Lista-zemalja-reciprocitet-u-sticanju-prava-vlasnistva-na-nekretninama-I_compressed.pdf"
+      },
+      {
+        "n": "Federation — Law on Agricultural Land, articles 7 and 99",
+        "u": "https://fbihvlada.gov.ba/bosanski/zakoni/2009/zakoni/32bos.htm"
+      },
+      {
+        "n": "National Assembly of Republika Srpska — Law on Real Rights, 2008 text, article 15",
+        "u": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-stvarnim-pravima"
+      },
+      {
+        "n": "Sarajevo Canton — real-estate transfer tax, 5 percent",
+        "u": "https://skupstina.ks.gov.ba/sites/default/files/2024-08/zakon_o_porezu_nekretnine.pdf"
       },
       {
         "n": "IRS — United States income tax treaties A to Z, reviewed 15 December 2026",
