@@ -399,20 +399,28 @@
     ],
     "hungary-golden-visa": [
       {
-        "n": "Enter Hungary — official electronic application portal (National Directorate-General for Aliens Policing)",
-        "u": "https://enterhungary.gov.hu/"
-      },
-      {
-        "n": "National Directorate-General for Aliens Policing (OIF)",
-        "u": "https://oif.gov.hu/"
-      },
-      {
-        "n": "Magyar Közlöny (Hungarian official gazette)",
-        "u": "https://magyarkozlony.hu/"
-      },
-      {
         "n": "IRS — Announcement 2024-5, termination of US-Hungary tax treaty effective 1 Jan 2024",
         "u": "https://www.irs.gov/pub/irs-drop/a-24-05.pdf"
+      },
+      {
+        "n": "OIF — visa for guest investors, EUR 250,000 fund or EUR 1,000,000 donation",
+        "u": "https://oif.gov.hu/en/visa-for-guest-investors"
+      },
+      {
+        "n": "OIF — guest investor FAQ, 10-year permit, no minimum stay",
+        "u": "https://oif.gov.hu/en/guest-investor-visa-and-permit-frequently-asked-questions-faq"
+      },
+      {
+        "n": "National Legislation Database — Act XC of 2023, time-state 1 October 2026",
+        "u": "https://njt.hu/jogszabaly/2023-90-00-00"
+      },
+      {
+        "n": "NAV — duty on acquisition of real property, 4% and 2%",
+        "u": "https://nav.gov.hu/ugyfeliranytu/adokulcsok_jarulekmertekek/illetekmertekek/visszterhes-vagyonatruhazasi-illetek"
+      },
+      {
+        "n": "IRS — Instructions for Form 8938",
+        "u": "https://www.irs.gov/instructions/i8938"
       }
     ],
     "buying-property-cyprus": [
@@ -2885,8 +2893,8 @@
         "u": "https://migration.gov.gr/wp-content/uploads/2024/10/3_%CE%9A%CE%A5%CE%91-%CE%95%CF%80%CE%B1%CF%81%CE%BA%CF%8E%CE%BD-%CF%80%CF%8C%CF%81%CF%89%CE%BD.pdf"
       },
       {
-        "n": "AADE — Tax incentives for new tax residents, 12 November 2025 (Articles 5A, 5B, 5C)",
-        "u": "https://www.aade.gr/sites/default/files/2025-11/forologika_kinitra_ENG.pdf"
+        "n": "AADE — alternative taxation manual, 7 December 2026, article 5A investment of EUR 500,000",
+        "u": "https://www.aade.gr/sites/default/files/2026-12/Enallaktiki-manual.pdf"
       },
       {
         "n": "Ministry of Economy and Finance — Income taxation (resident and non-resident; 2026 rental scale)",
@@ -2975,6 +2983,18 @@
       {
         "n": "Ministry of Economy and Finance — Capital taxation (transfer tax of 3% under Law 5219/2025)",
         "u": "https://minfin.gov.gr/en/tax-policy/tax-guide/capital-taxation/"
+      },
+      {
+        "n": "Ministry of Economy and Finance — VAT suspension until 31 December 2027",
+        "u": "https://minfin.gov.gr/en/tax-policy/tax-guide/value-added-tax-vat/"
+      },
+      {
+        "n": "AADE — circular O3055/2026, article 41 suspended until 31 December 2027",
+        "u": "https://www.aade.gr/sites/default/files/2026-11/ADA%20O3055.pdf"
+      },
+      {
+        "n": "Ministry of Interior — Citizenship Code, seven continuous years",
+        "u": "https://www.ypes.gr/special-secr-for-citizenship/geniki-diefthynsi-ithageneias-nomiko-plaisio/kodikas-ellinikis-ithageneias"
       }
     ],
     "airbnb-income-abroad-us-tax": [
@@ -2999,6 +3019,18 @@
       {
         "n": "Ministry of Migration — Circular 9 of 24 September 2024 (Golden Visa zones)",
         "u": "https://migration.gov.gr/wp-content/uploads/2024/10/9%CE%95%CE%B3%CE%BA%CF%8D%CE%BA%CE%BB%CE%B9%CE%BF%CF%82-Golden-24.9.2024-FINAL.pdf"
+      },
+      {
+        "n": "26 USC 988 — personal foreign-currency transactions excluded by subsection (e)",
+        "u": "https://www.govinfo.gov/content/pkg/USCODE-2023-title26/html/USCODE-2023-title26-subtitleA-chap1-subchapN-partIII-subpartJ-sec988.htm"
+      },
+      {
+        "n": "IRS — FBAR, $10,000 aggregate, reviewed 30 July 2026",
+        "u": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar"
+      },
+      {
+        "n": "IRS — Form 8938 questions, foreign real estate not reported",
+        "u": "https://www.irs.gov/businesses/corporations/basic-questions-and-answers-on-form-8938"
       }
     ],
     "tax-residency-183-day-rule": [
@@ -3677,6 +3709,32 @@
       {
         "n": "Sarajevo Canton — real-estate transfer tax, 5 percent",
         "u": "https://skupstina.ks.gov.ba/sites/default/files/2024-08/zakon_o_porezu_nekretnine.pdf"
+      },
+      {
+        "n": "IRS — United States income tax treaties A to Z, reviewed 15 December 2026",
+        "u": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z"
+      }
+    ],
+    "buying-property-north-macedonia": [
+      {
+        "n": "Ministry of Justice — Law on Ownership and Other Real Rights, articles 243 to 247",
+        "u": "https://portal.mdt.gov.mk/post-body-files/zakoni-justice-file-AjLz.pdf"
+      },
+      {
+        "n": "Ministry of Justice — Law on Real Estate Cadastre, articles 174 and 174-a",
+        "u": "https://portal.mdt.gov.mk/post-body-files/zakoni-justice-file-q9jT.pdf"
+      },
+      {
+        "n": "Ministry of Finance — property taxes, turnover tax 2% to 4%",
+        "u": "https://finance.gov.mk/en-GB/oblasti/danoci-na-imot"
+      },
+      {
+        "n": "Constitution of the Republic of North Macedonia, article 31",
+        "u": "https://slvesnik.com.mk/content/Ustav%20na%20RM%20-%20makedonski%20-%20FINALEN%202011.pdf"
+      },
+      {
+        "n": "OECD — United States, founding member",
+        "u": "https://www.oecd.org/en/countries/united-states.html"
       },
       {
         "n": "IRS — United States income tax treaties A to Z, reviewed 15 December 2026",
