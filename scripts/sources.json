@@ -1345,7 +1345,7 @@
     ],
     "inheritance-tax-property-abroad": [
       {
-        "n": "IRS — Instructions for Form 706 (2026 exclusion amount $15M, 40% top rate)",
+        "n": "IRS — Instructions for Form 706 (July 2026), $15,000,000 basic exclusion",
         "u": "https://www.irs.gov/instructions/i706"
       },
       {
@@ -1353,16 +1353,20 @@
         "u": "https://www.irs.gov/instructions/i706na"
       },
       {
-        "n": "IRS — Estate tax",
-        "u": "https://www.irs.gov/businesses/small-businesses-self-employed/estate-tax"
-      },
-      {
-        "n": "IRS — Estate and gift tax treaties (international)",
-        "u": "https://www.irs.gov/businesses/small-businesses-self-employed/estate-gift-tax-treaties-international"
-      },
-      {
         "n": "IRS — About Form 3520 (bequests from foreign persons)",
         "u": "https://www.irs.gov/forms-pubs/about-form-3520"
+      },
+      {
+        "n": "Service-Public — inheritance rules, verified 16 June 2026",
+        "u": "https://www.service-public.fr/particuliers/vosdroits/F2529"
+      },
+      {
+        "n": "Portal das Finanças — death, stamp-duty exemption for legitimários and 10 percent for others",
+        "u": "https://info.portaldasfinancas.gov.pt/pt/apoio_ao_contribuinte/Cidadaos/Dados_pessoais_familia/Familia/Obito/Paginas/default.aspx"
+      },
+      {
+        "n": "EUR-Lex — Regulation (EU) 650/2012, articles 21, 22 and 36",
+        "u": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32012R0650"
       }
     ],
     "holding-property-abroad-llc-vs-personal": [
@@ -2864,22 +2868,22 @@
       },
       {
         "n": "FTC — SAFE WEB Act report to Congress, October 2023 (Sanctuary Belize)",
-        "u": "https://www.ftc.gov/system/files/ftc_gov/pdf/ftc_safe_web_congressional_report_oct_2023.pdf"
+        "u": "https://search.ftc.gov/system/files/ftc_gov/pdf/ftc_safe_web_congressional_report_oct_2023.pdf"
       },
       {
-        "n": "U.S. Department of State — Scams",
-        "u": "https://travel.state.gov/en/international-travel/travel-advisories/scams.html"
-      },
-      {
-        "n": "Cámara de Diputados — Ley Agraria (Registro Agrario Nacional, dominio pleno, arts. 80–84)",
+        "n": "Cámara de Diputados — Ley Agraria, last reform DOF 14 November 2025, arts. 80–84",
         "u": "https://www.diputados.gob.mx/LeyesBiblio/pdf_mov/Ley_Agraria.pdf"
+      },
+      {
+        "n": "Cámara de Diputados — Constitución, article 27 restricted zone",
+        "u": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf"
       },
       {
         "n": "BOE — Ley 38/1999, disposición adicional primera (cantidades a cuenta; modificada por la Ley 20/2015)",
         "u": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-21567"
       },
       {
-        "n": "gov.pt — Consultar uma certidão permanente do registo predial (IRN)",
+        "n": "gov.pt — Consultar uma certidão permanente do registo predial (IRN), updated 19 October 2026",
         "u": "https://www.gov.pt/servicos/consultar-uma-certidao-permanente-do-registo-predial"
       }
     ],
@@ -2937,16 +2941,20 @@
     ],
     "indonesia-guides": [
       {
-        "n": "UU Nomor 1 Tahun 2022 — BPHTB capped at 5% (art. 47) and the acquisition base (art. 46)",
+        "n": "UU Nomor 1 Tahun 2022 — BPHTB capped at 5% (art. 47), PBB-P2 capped at 0.5%, acquisition base (art. 46)",
         "u": "https://peraturan.go.id/files/uu1-2022bt.pdf"
       },
       {
-        "n": "Direktorat Jenderal Pajak — PP 34 Tahun 2016, PPh final 2.5% on a land transfer",
-        "u": "https://pajak.go.id/id/peraturan/pajak-penghasilan-atas-penghasilan-dari-pengalihan-hak-atas-tanah-danatau-bangunan-dan"
+        "n": "Directorate General of Taxes — PP 34 of 2016, final tax 2.5 percent",
+        "u": "https://www.pajak.go.id/id/peraturan/A03RPvEdO9-34-tahun-2016"
       },
       {
-        "n": "PP Nomor 18 Tahun 2021 — Hak Pakai term (art. 52) and the immigration document for a foreign residence (art. 69)",
-        "u": "https://jdih.setkab.go.id/PUUdoc/176371/PP_Nomor_18_Tahun_2021.pdf"
+        "n": "PP 18 of 2021 — Hak Pakai term, article 52, and immigration document, article 69",
+        "u": "https://www.peraturan.go.id/files3/pp-no-18-tahun-2021_asli.pdf"
+      },
+      {
+        "n": "Law 5 of 1960 — Hak Milik limited to Indonesian citizens, articles 21 and 26",
+        "u": "https://jdih.atrbpn.go.id/peraturan/download/32/UU_05_1960.pdf"
       }
     ],
     "selling-property-france-us-citizen": [
@@ -3735,6 +3743,32 @@
       {
         "n": "OECD — United States, founding member",
         "u": "https://www.oecd.org/en/countries/united-states.html"
+      },
+      {
+        "n": "IRS — United States income tax treaties A to Z, reviewed 15 December 2026",
+        "u": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z"
+      }
+    ],
+    "buying-property-bulgaria": [
+      {
+        "n": "State Gazette — Property Act amendment, issue 24 of 20 March 2007, article 29",
+        "u": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3424"
+      },
+      {
+        "n": "Registry Agency — Property Act text, article 29",
+        "u": "https://www.registryagency.bg/media/filer_public/2022/03/25/zakon_za_sobstvenostta_36.pdf"
+      },
+      {
+        "n": "Ministry of Agriculture — agricultural-land act, articles 3, 3b and 3v",
+        "u": "https://www.mzh.government.bg/odz-blagoevgrad/Libraries/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%D0%B8/ZSPZZ_2024.sflb.ashx"
+      },
+      {
+        "n": "Ministry of Finance — Local Taxes and Fees Act, articles 22, 45, 46 and 47",
+        "u": "https://www.minfin.bg/upload/57055/ZAKON_za_mestnite_danaci_i_taksi.pdf"
+      },
+      {
+        "n": "ECB — Bulgaria joined the euro area on 1 January 2026",
+        "u": "https://www.ecb.europa.eu/euro/changeover/bulgaria/html/index.en.html"
       },
       {
         "n": "IRS — United States income tax treaties A to Z, reviewed 15 December 2026",
