@@ -1759,10 +1759,6 @@
         "u": "https://consnewyork.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/visas-to-enter-italy/elective-residency/"
       },
       {
-        "n": "Ambasciata d'Italia a Washington — La rete consolare negli Stati Uniti",
-        "u": "https://ambwashingtondc.esteri.it/it/chi-siamo/la-rete-consolare/"
-      },
-      {
         "n": "Ambasciata d'Italia a Washington — tabella diritti consolari, 1 Oct–31 Dec 2026 (national visa €116)",
         "u": "https://ambwashingtondc.esteri.it/wp-content/uploads/2026/09/20261001-20261231-Estratto-tabella-consolare-IV-trimestre-2026_dal-01.10.2026-al-31.12.2026_POS.pdf"
       },
@@ -1775,8 +1771,12 @@
         "u": "https://www.irs.gov/pub/irs-trty/italy.pdf"
       },
       {
-        "n": "IRS — Report of Foreign Bank and Financial Accounts (FBAR)",
-        "u": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar"
+        "n": "Agenzia delle Entrate — regime for pensionati esteri, 7% for nine tax periods, updated 8 May 2026",
+        "u": "https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/regime-opzionale-per-i-pensionati-esteri-che-cose"
+      },
+      {
+        "n": "Ministero degli Affari Esteri — D.Lgs. 286/1998, article 5, eight working days",
+        "u": "https://www.esteri.it/wp-content/uploads/2025/12/286_1998.pdf"
       }
     ],
     "greece-fip-visa": [
@@ -1939,6 +1939,14 @@
       {
         "n": "Investor Visa for Italy — official programme site (MIMIT)",
         "u": "https://investorvisa.mise.gov.it/index.php/en/"
+      },
+      {
+        "n": "MIMIT — Investor Visa, Nulla Osta within 30 days",
+        "u": "https://www.mimit.gov.it/it/impresa/competitivita-e-nuove-imprese/investor-visa"
+      },
+      {
+        "n": "MEF — IMU rates, Law 160/2019",
+        "u": "https://www.finanze.gov.it/it/fiscalita/fiscalita-regionale-e-locale/Imposta-municipale-propria-IMU/disciplina-del-tributo/aliquote/"
       }
     ],
     "france-guides": [
@@ -2959,10 +2967,6 @@
     ],
     "selling-property-france-us-citizen": [
       {
-        "n": "DGFiP — Plus-values immobilières des non-résidents (19% and 17.2%)",
-        "u": "https://www.impots.gouv.fr/international-particulier/plus-values-immobilieres"
-      },
-      {
         "n": "BOFIP — BOI-RFPI-PVI-20-20 (holding-period allowance, 22 and 30 years)",
         "u": "https://bofip.impots.gouv.fr/bofip/292-PGP.html/identifiant%3DBOI-RFPI-PVI-20-20-20230718"
       },
@@ -2977,6 +2981,10 @@
       {
         "n": "DGFiP — Représentant fiscal du non-résident (page modified 27 January 2026)",
         "u": "https://www.impots.gouv.fr/international-particulier/questions/je-vends-un-bien-immobilier-en-france-ou-je-suis-non-resident"
+      },
+      {
+        "n": "Service-Public — Plus-value immobilière, verified 15 April 2026 (19% and 17.2%)",
+        "u": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10864"
       },
       {
         "n": "IRS — US-France income-tax convention (Articles 13, 24, and 29)",
@@ -3763,8 +3771,8 @@
         "u": "https://www.mzh.government.bg/odz-blagoevgrad/Libraries/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%D0%B8/ZSPZZ_2024.sflb.ashx"
       },
       {
-        "n": "Ministry of Finance — Local Taxes and Fees Act, articles 22, 45, 46 and 47",
-        "u": "https://www.minfin.bg/upload/57055/ZAKON_za_mestnite_danaci_i_taksi.pdf"
+        "n": "Ministry of Finance — Local Taxes and Fees Act, amended through State Gazette issue 113 of 23 December 2025",
+        "u": "https://www.minfin.bg/upload/63165/ZAKON_za_mestnite_danaci_i_taksi.pdf"
       },
       {
         "n": "ECB — Bulgaria joined the euro area on 1 January 2026",
@@ -3773,6 +3781,32 @@
       {
         "n": "IRS — United States income tax treaties A to Z, reviewed 15 December 2026",
         "u": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z"
+      }
+    ],
+    "buying-property-romania": [
+      {
+        "n": "Ministry of Justice — Constitution, article 44",
+        "u": "https://legislatie.just.ro/Public/DetaliiDocument/1413"
+      },
+      {
+        "n": "Ministry of Justice — Law 312/2005 on foreign acquisition of land",
+        "u": "https://legislatie.just.ro/Public/DetaliiDocument/65858"
+      },
+      {
+        "n": "ANAF — Fiscal Code, Law 227/2015, article 111",
+        "u": "https://static.anaf.ro/static/10/Anaf/legislatie/Cod_fiscal_norme_2023.htm"
+      },
+      {
+        "n": "Ministry of Justice — Law 7/1996 on the cadastre and land book",
+        "u": "https://legislatie.just.ro/Public/DetaliiDocument/7798"
+      },
+      {
+        "n": "IRS — United States income tax treaties A to Z, reviewed 15 December 2026",
+        "u": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z"
+      },
+      {
+        "n": "IRS — Report of Foreign Bank and Financial Accounts, reviewed 30 July 2026",
+        "u": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar"
       }
     ]
   },
