@@ -64,8 +64,8 @@
     "hash": "efca4a697ee57330"
   },
   "buying-property-bulgaria": {
-    "date": "2026-12-30",
-    "hash": "8a8f4facf30ff5c9"
+    "date": "2026-12-31",
+    "hash": "eeeeb4c9fcd0d6f4"
   },
   "buying-property-colombia": {
     "date": "2026-12-10",
@@ -162,6 +162,10 @@
   "buying-property-puerto-vallarta": {
     "date": "2026-10-27",
     "hash": "2d06f0613288baf7"
+  },
+  "buying-property-romania": {
+    "date": "2026-12-31",
+    "hash": "3190cce8c02cbdfa"
   },
   "buying-property-san-miguel-de-allende": {
     "date": "2026-12-20",
@@ -304,8 +308,8 @@
     "hash": "ca1dbe74bb493735"
   },
   "general-guides": {
-    "date": "2026-12-30",
-    "hash": "7d8ed1bb8468b98f"
+    "date": "2026-12-31",
+    "hash": "d1955993f22c799e"
   },
   "germany-guides": {
     "date": "2026-12-27",
@@ -388,20 +392,20 @@
     "hash": "e835dce3f8e14abe"
   },
   "italy-elective-residence-visa": {
-    "date": "2026-11-29",
-    "hash": "93fcaa2b27ec4996"
+    "date": "2026-12-31",
+    "hash": "eda76a80ed8660b3"
   },
   "italy-flat-tax-regime-us-citizens": {
     "date": "2026-12-15",
     "hash": "2f5832a9dea8d319"
   },
   "italy-golden-visa": {
-    "date": "2026-11-29",
-    "hash": "a4dec4956f8e5a01"
+    "date": "2026-12-31",
+    "hash": "aa7d19b670db7b52"
   },
   "italy-guides": {
-    "date": "2026-12-15",
-    "hash": "72ce243c69fcf07a"
+    "date": "2026-12-31",
+    "hash": "4e1c4602f4648bf6"
   },
   "japan-guides": {
     "date": "2026-11-30",
@@ -532,8 +536,8 @@
     "hash": "e01707a9353159b4"
   },
   "selling-property-france-us-citizen": {
-    "date": "2026-11-28",
-    "hash": "40e183af05806bc4"
+    "date": "2026-12-31",
+    "hash": "4408fbfda31ab7d9"
   },
   "selling-property-greece-us-citizen": {
     "date": "2026-12-07",

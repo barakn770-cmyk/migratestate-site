@@ -610,5 +610,14 @@
     "keywords": "buying property bulgaria foreigner",
     "angle": "EU ownership of buildings versus land, local tax, and US reporting. Cite official sources only.",
     "status": "done"
+  },
+  {
+    "slug": "buying-property-romania",
+    "title": "Buying Property in Romania as a Foreigner",
+    "hub": "general-guides.html",
+    "template": "buying-property-bulgaria.html",
+    "keywords": "buying property romania foreigner",
+    "angle": "Land rule for a third-country buyer under the Constitution and Law 312/2005, the seller transfer tax, land-book registration, and US reporting. Cite official sources only.",
+    "status": "done"
   }
 ]
