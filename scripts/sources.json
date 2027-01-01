@@ -1895,12 +1895,16 @@
       {
         "n": "MM2H Centre (Ministry of Tourism, Arts and Culture Malaysia) — Silver tier requirements",
         "u": "https://www.mm2h.gov.my/category/silver"
+      },
+      {
+        "n": "LHDN — Stamp Act 1949 as at 1 January 2026, item 32(ab), RM8 per RM100",
+        "u": "https://www.hasil.gov.my/wp-content/uploads/Stamp-Act-Act-378-online-version-as-at-1-January-2026.pdf"
       }
     ],
     "japan-guides": [
       {
-        "n": "Ministry of Finance — FY2024 tax reform outline: 3% acquisition-tax rate and halved land tax base extended to 31 March 2027",
-        "u": "https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2024/06taikou_02.htm"
+        "n": "Ministry of Internal Affairs — fixed-asset tax, standard rate 1.4 percent and residential-land one-sixth reduction",
+        "u": "https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/150790_15.html"
       },
       {
         "n": "Ministry of Internal Affairs and Communications — 不動産取得税 (real-estate acquisition tax)",
@@ -2135,6 +2139,18 @@
       {
         "n": "Código Fiscal de la Federación, artículo 9 — Cámara de Diputados (casa habitación and centro de intereses vitales)",
         "u": "https://www.diputados.gob.mx/LeyesBiblio/doc/CFF.doc"
+      },
+      {
+        "n": "Cámara de Diputados — Constitution, article 27, 100 km border and 50 km beach strip",
+        "u": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf"
+      },
+      {
+        "n": "IRS — Revenue Ruling 2013-14, Mexican land trust",
+        "u": "https://www.irs.gov/pub/irs-drop/rr-13-14.pdf"
+      },
+      {
+        "n": "Cámara de Diputados — Código Fiscal de la Federación, article 9",
+        "u": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf"
       }
     ],
     "turkey-guides": [
@@ -3799,6 +3815,32 @@
       {
         "n": "Ministry of Justice — Law 7/1996 on the cadastre and land book",
         "u": "https://legislatie.just.ro/Public/DetaliiDocument/7798"
+      },
+      {
+        "n": "IRS — United States income tax treaties A to Z, reviewed 15 December 2026",
+        "u": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z"
+      },
+      {
+        "n": "IRS — Report of Foreign Bank and Financial Accounts, reviewed 30 July 2026",
+        "u": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar"
+      }
+    ],
+    "buying-property-hungary": [
+      {
+        "n": "National Legislation Database — Act LXXVIII of 1993, section 1/A and the definition of foreign natural person",
+        "u": "https://njt.hu/jogszabaly/1993-78-00-00"
+      },
+      {
+        "n": "Government of Hungary — Act CXXII of 2013 on agricultural and forestry land, consolidated text",
+        "u": "https://cdn.2020-2025.kormany.hu/uploads/document/5/5a/5a1/5a194d67cb9498b313d936b45a9fbfcdccb2af81.pdf"
+      },
+      {
+        "n": "NAV — buyer of real estate: 4 percent duty and 30-day payment",
+        "u": "https://nav.gov.hu/ado/ingatlan-adasvetel/vevo/"
+      },
+      {
+        "n": "IRS — Hungary tax treaty documents, reviewed 15 December 2026",
+        "u": "https://www.irs.gov/businesses/international-businesses/hungary-tax-treaty-documents"
       },
       {
         "n": "IRS — United States income tax treaties A to Z, reviewed 15 December 2026",
