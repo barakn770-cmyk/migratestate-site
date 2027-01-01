@@ -619,5 +619,14 @@
     "keywords": "buying property romania foreigner",
     "angle": "Land rule for a third-country buyer under the Constitution and Law 312/2005, the seller transfer tax, land-book registration, and US reporting. Cite official sources only.",
     "status": "done"
+  },
+  {
+    "slug": "buying-property-hungary",
+    "title": "Buying Property in Hungary as a Foreigner",
+    "hub": "general-guides.html",
+    "template": "buying-property-romania.html",
+    "keywords": "buying property hungary foreigner",
+    "angle": "Permit for a non-EU buyer of non-farm property under Act LXXVIII of 1993, the farm-land ban on a foreign natural person, the 4 percent duty, land-office filing, and US reporting after the treaty ended. Cite official sources only.",
+    "status": "done"
   }
 ]
