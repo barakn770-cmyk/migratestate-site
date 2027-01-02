@@ -628,5 +628,14 @@
     "keywords": "buying property hungary foreigner",
     "angle": "Permit for a non-EU buyer of non-farm property under Act LXXVIII of 1993, the farm-land ban on a foreign natural person, the 4 percent duty, land-office filing, and US reporting after the treaty ended. Cite official sources only.",
     "status": "done"
+  },
+  {
+    "slug": "buying-property-poland",
+    "title": "Buying Property in Poland as a Foreigner",
+    "hub": "general-guides.html",
+    "template": "buying-property-hungary.html",
+    "keywords": "buying property poland foreigner",
+    "angle": "Foreigner definition and permit under the 1920 Act, the independent-dwelling exemption outside the border zone, 2 percent civil-law tax, the 2026 notarial amendment, and US reporting. Cite official sources only.",
+    "status": "done"
   }
 ]

@@ -112,8 +112,8 @@
     "hash": "efca7eb7786d05df"
   },
   "buying-property-hungary": {
-    "date": "2027-01-01",
-    "hash": "875de58e26074406"
+    "date": "2027-01-02",
+    "hash": "81e441dcaa2f4529"
   },
   "buying-property-italy": {
     "date": "2026-12-15",
@@ -154,6 +154,10 @@
   "buying-property-philippines": {
     "date": "2026-12-17",
     "hash": "39c2d95310eb6cb6"
+  },
+  "buying-property-poland": {
+    "date": "2027-01-02",
+    "hash": "d732c7a2d55ae405"
   },
   "buying-property-porto": {
     "date": "2026-10-22",
@@ -312,8 +316,8 @@
     "hash": "ca1dbe74bb493735"
   },
   "general-guides": {
-    "date": "2027-01-01",
-    "hash": "2e5fe9a961e71e2f"
+    "date": "2027-01-02",
+    "hash": "6bafa62c99a2d8f6"
   },
   "germany-guides": {
     "date": "2026-12-27",
@@ -488,8 +492,8 @@
     "hash": "1db0357ec5cb66ad"
   },
   "portugal-guides": {
-    "date": "2026-12-07",
-    "hash": "858968cddc405609"
+    "date": "2027-01-02",
+    "hash": "f4aaeb86de12c4d9"
   },
   "portugal-ifici-nhr-2": {
     "date": "2026-12-07",
@@ -580,8 +584,8 @@
     "hash": "b4e6545e6295c33f"
   },
   "spain-guides": {
-    "date": "2026-12-03",
-    "hash": "48a2f1bd03f84d0c"
+    "date": "2027-01-02",
+    "hash": "7002f8e94b0f4865"
   },
   "spain-non-lucrative-visa": {
     "date": "2026-12-10",
